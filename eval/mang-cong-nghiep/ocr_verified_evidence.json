@@ -1,0 +1,10 @@
+{
+  "MCN-003": "Hình 2.42 (PDF trang 109) biểu diễn chiều dài tối đa của cáp xoắn AWG 24 theo tốc độ cho RS-422/RS-485. Đường đặc tính tại 100 kbit/s ở khoảng 1200 m và tại 10 Mbit/s ở khoảng 12 m.",
+  "MCN-125": "PDF trang 101. Trong RS-232, 3 V đến 15 V ứng với logic 0. Khoảng -15 V đến -3 V ứng với logic 1. Khoảng giữa -3 V và 3 V không được định nghĩa.",
+  "MCN-126": "PDF trang 101. Trong RS-232, 3 V đến 15 V ứng với logic 0. Khoảng -15 V đến -3 V ứng với logic 1. Khoảng giữa -3 V và 3 V không được định nghĩa.",
+  "MCN-163": "Bảng 4.1 (PDF trang 152), cáp STP loại A. Tốc độ 187.5 kbit/s: chiều dài tối đa 1000 m. Tốc độ 500 kbit/s: chiều dài tối đa 400 m. Tốc độ 1500 kbit/s: chiều dài tối đa 200 m. Tốc độ 3000/6000/12000 kbit/s: chiều dài tối đa 100 m.",
+  "MCN-200": "Bảng 4.5 (PDF trang 193). Các cột đầu ghi bit 10 rồi đến bit 9 của mã căn cước DeviceNet. Hàng nhóm 1 có bit 10 bằng 0, khoảng 000–3FF. Hàng nhóm 2 có bit 10 bằng 1 và bit 9 bằng 0, khoảng 400–5FF. Hàng nhóm 3 có hai bit đầu đều bằng 1, khoảng 600–7BF.",
+  "MCN-215": "Kiểm soát LRC (PDF trang 205). LRC dài 8 bit. Cộng đại số các byte nguồn, bỏ phần tràn của tổng và lấy bù hai của kết quả.",
+  "MCN-216": "Kiểm soát LRC (PDF trang 205). LRC dài 8 bit. Cộng đại số các byte nguồn, bỏ phần tràn của tổng và lấy bù hai của kết quả.",
+  "MCN-227": "PDF trang 223. Giữa lời gọi của trạm chủ và trả lời của trạm tớ có một khoảng nghỉ bằng 3–8 thời gian bit."
+}

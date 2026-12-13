@@ -1,0 +1,70 @@
+{
+  "version": "1.1-pilot.1",
+  "schema_version": "README 1.1",
+  "namespace": "CDX26R11",
+  "source_pdf": {
+    "file": "Data-AI4I-Hackathon.pdf",
+    "sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+    "pages": 271,
+    "ocr_pages": 256
+  },
+  "rules_sha256": "c201765c79305d40545ecbc98deb3dd19c30fe2fc6dd72978aa5025bac33ba4f",
+  "contest_pdf_sha256": "9ce798f9a70cf9c4aa03954db5efc1156fa0101fd0a5d1fd8f19812834aff1f8",
+  "generation": {
+    "agent": "Codex (GPT-6)",
+    "seed": 20261204,
+    "source": "PDF gốc và OCR mới",
+    "ocr": "Poppler 170 dpi + Tesseract 5.3.4 vie+eng PSM 6, đối chiếu trực tiếp scan khi cần",
+    "batch_sizes": {
+      "A": 20,
+      "B": 20,
+      "C": 20,
+      "D": 20,
+      "E": 20
+    },
+    "question_origin": "Independent authoring batches A–E under README 1.1"
+  },
+  "split_policy": "70/15/15 theo family/template, phân tầng mức độ. Holdout candidate có split=unassigned trước khi khóa.",
+  "counts": {
+    "core_candidates": 100,
+    "verified": 0,
+    "pending_review": 100,
+    "rejected": 0,
+    "cache_seeds": 2,
+    "cache_queries": 9,
+    "stress_cases": 5,
+    "math_checks": 22,
+    "ku": 96,
+    "ku_with_pending_question": 95
+  },
+  "coverage_cell_counts": {
+    "pending_review": 756,
+    "not_applicable": 83,
+    "missing": 1
+  },
+  "formats": {
+    "single_choice": 65,
+    "multiple_choice": 25,
+    "true_false": 10
+  },
+  "levels": {
+    "1": 25,
+    "2": 25,
+    "3": 25,
+    "4": 15,
+    "5": 10
+  },
+  "chapters": {
+    "1": 10,
+    "2": 25,
+    "3": 15,
+    "4": 33,
+    "5": 17
+  },
+  "splits": {
+    "build": 70,
+    "holdout_candidate": 15,
+    "validation": 15
+  },
+  "human_review": "pending. Full scan inventory is preliminary and is not exhaustive expert KU coverage."
+}

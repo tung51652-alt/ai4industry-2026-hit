@@ -1,0 +1,47 @@
+name: ai4industry
+services:
+  ui:
+    image: ai4industry-rag:offline
+    pull_policy: never
+    init: true
+    command: ["python", "/app/server.py", "--host", "0.0.0.0", "--internal-relay"]
+    ports:
+      - "127.0.0.1:8765:8765"
+    networks: [frontend, offline]
+    depends_on: [rag]
+  rag:
+    image: ai4industry-rag:offline
+    pull_policy: never
+    init: true
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    volumes:
+      - type: bind
+        source: ./assets
+        target: /assets
+        read_only: true
+        bind:
+          create_host_path: false
+      - cache:/cache
+    networks: [offline]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/ready', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+      start_period: 240s
+volumes:
+  cache:
+networks:
+  frontend:
+  offline:
+    internal: true

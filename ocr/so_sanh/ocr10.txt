@@ -1,0 +1,978 @@
+@@@GLM-OCR/p100.txt
+2.9 Ghi chú và tài liệu tham khảo
+
+Cơ số kỹ thuật truyền thông nói chung và truyèn dữ liệu nói riêng thước nhữngKIEN thúc tưởng dối chuán, có thể tìm thấy trong rát nhiều tài liệu khác nhau. Tuy nhiên, một tác gia thuông nhìn nh�n và trình bay theo quan điểm của phạm vi ứng dụng cu thể và vi vây huống trong tàm vào các ván để khác nhau. Đặc biên, các tài liệu nói thuông di vào các công nghề mang viên thông toc độ cao. Dáng tiéc ràng, khía cánh ứng dụng trong các hệ thống công nghiệp ít được để cấp hョン, và nếu có thì chù yêu ở các sách và tap chí tiénd Dúc⁴.
+
+Ví du,$\textcircled{1}$, độc gia có thể tìm thấy trong tác phạm kinh điện của Tanenbaum ([1], án bàn mói nhát năm 1998) tưởng dối day dù về các kỹ thuật truyèn dữ liệu trong các mạng máy tính. Tuy nhiên, những ván để ứng dụng công nghiệp như tính năng thối gian thực, một truyòng tác thù của công nghiệp, chuán giao tiếp công nghiệp chì được trình bay lé tế trong một số tap chí tiénd Anh như các truyèn táp báo cao hoại nghị về các hệ điện khiên phàn tán [5]. Trong khi đó, các phàn truybench trong hai tác phạm tiénd Dúc ([3] và [4]) kỹ luồng, bao quant và huống trong tàm vào ứng dụng trong kỹ thuật тư động hóa hョン cá.
+
+Tài liệu tham khảo
+
+[1] Andrew S. Tanenbaum: Computer Networks. 3th Edition, Prentice-Hall, 1998.
+
+⁴ Cho đến nay, châu Âu và các biên là Dúc văn luôn dl đâu trong công nghề bus truồng.
+@@@GLM-OCR/p103.txt
+đã chì ra ràng, toc độ truyèn bit tối da của một kênh truyèn dân có băng thông H (Hz) và tì lê tin hiếu-nhiêu S/N (signal-to-noise ratio) được tính theo công thức:
+
+$$T_{oc} \text{dô bít tối da} (\text{bits/s}) = H \log_2 (1 + S/N)$$
+
+Từ các phân tích trên đây, ta có thể thay ràng độ rông băng thông và khá năng kháng nhiều là hai yêu tố quyet định tối chát luông của duồng truyèn. Bên cánh đó, khoáng cách truyèn tối da phụ thuốc vào độ suy glâm của tin hiếu trên duồng truyèn.
+
+Trong ký thuật truyèn thông nól chung công như truyèn thông công nghiệp nól riêng, nguồn ta sử dụng các phuông tiện truyèn dân sau:
+
+• Cáp diên: Cáp dòng trúc, dôi day xoán, cáp trơn
+• Cáp quang: Cáp sqi thuy tinh (da ché dô, dôn ché dô), sqi chát dêo
+• Vô truyên: Sóng truyèn thanh (radio AM, FM), sóng truyèn hình (TV), vì sóng (microwave), tία hòng ngоài (UV).
+
+Đài tàn của một số phuông tiện truyèn dân tieu biêu duộc mô tả trên Hinh 3.1.
+
+Hinh 3.1: Đài tàn của các phuông tiện truyèn dân tieu biêu
+
+Loại cáp diên phổ biên nhát trong các hệ bus truòng là dôi day xoán. Dôi völ các ứng dụng có yêu c-au cao vè tốc độ truyèn và dôi bèn völ nhiều thì cáp dòng trúc là sự lúa chôn tôt hôn. Cáp quang cung duộc sù dung rông rai trong các ứng dụng có phạm vì dяла lý rông, mô truòng xung quanh nhiều manh hoặc dê xám thúc, hoặc có yêu c-au cao vè dôi tín cây cung như tốc độ truyèn dữ liệu.
+@@@GLM-OCR/p137.txt
+• Câu trúc đường thẳngKIЕU đường trúc/đường nhánh (trunk-line/drop-line) hoặc daisy-chain, trong đó các toc độ truyến từ 1,5 Mbit/s trộ lên yêu cầu cái trúc daisy-chain.
+
+• Cáp truyến được sử dụng là doi day xoán có báo về (STP). Hiêp hồi PI khuyến cao dung cáp loài A.
+
+• Trở két thúc có dạng tin cây (fail-safe biasing) với các diên trở là luật là 390Ω-220Ω-390Ω.
+
+• Chiêu dài tố da của một đoạn mạng tù 100 đến 1200m, phụ thuốc vào toc độ truyến được lúa chơn. Quan hệ giũa toc độ truyến và chiêu dài tố da của một đoạn mạng tóm tát trong báng 4.1.
+
+• Số lượng tố da các tràm trong một đoạn mạng là 32. Có thể dung tố da 9 bộ láp túc 10 đoạn mạng. Tổng số tràm tố da trong một mạng là 126.
+
+• Ché độ truyến tài không dòng bộ và hai chiêu không dòng th�i.
+
+• Phương pháp mã hóa bit NRZ.
+
+Bảng 4.1: Chiêu dài tố da của một đoạn mạng PROFIBUS (cáp STP loài A)
+
+Tốc độ (kbit/s) 9,6/19,2/45,45/93,75 187.5 500 1500 3000/6000/12000
+
+Chiper dài (mét) 1200 1000 400 200 100
+
+Về giaaq diên cơ học cho các bố nói, loài D-Sub 9 chân dioxide sử dụng phổ biên nhật với cáp bảo về IP20. Trong trường hợp yêu cầu cáp bảo về IP65/67, có thể sử dụng một trong các loài sau dây:
+
+• Bộ nói tròn M12 theo chuán IEC 947-5-2
+• Bộ nói Han-Brid theo khuyến cao của DESINA
+• Bộ nói kiêu lại của Siemens.
+
+Truyến đ�n với RS-485IS
+
+Một trong những uu diêm của RS-485 là cho phép truyến tốc độ cao, vì thế nó được phát triên để có thể phù h#p với một truyến dôi hói an toàn cháy no. Vối RS-485IS (IS : Intrinsically Safe), tổ chức PNO đã duda ra các chiper và các quì định ngăt nghèo về múc diên áp và múc dòng tieu thư của các thiệt bị làm cơ số cho các nhà cung cáp. Khác với một hình FISCO chiper một nguồn tích cuc an toàn riêng, ô day môi tràm dêu là một nguồn tích cuc. Khị ghép nói tát cá các nguồn tích cuc, dòng tóng công của
+@@@GLM-OCR/p157.txt
+Ché độ đăng thời
+
+Đối với một số ứng dụng như khién truyến đông diên, khién chuyến đông, cơ ché giao tiếp theo kiêu hội tuần tự hoặc giao tiếp trúc tiếp to-tó chúa thể dáp ứng được đối hối cao về tính năng thời gian thực. Vì vậy, phiên bản DP-V2 bộ sung ché độ đăng thời (tsochronous mode), cho phép trúc chien giao tiếp theo cơ ché chu/tó kết hợp với TDMA. Nhờ một thông báo chien toàn cuc güi đông loaat, toàn bố các tram trong mạng đông bố hóa thối gian với đó chính xác tổ micro-giây. Viéc giao tiếp đ嗽 trúc chien theo một lịch trình đắt trước, không phụ thuốc vào tài túc thời trên bus. Do han ché đ嗽 dô rung (jitter), cơ ché nay cho phép phối hopf hoát đông một cách chât chê và nhıp nhàng giUA các tram trên bus. Một ví缴 ứng dụng tiêu bieu là bài toán chien chuyến đông, trong đó tram chù đông vai trò bố chien khién vì trí và một số tram to là các biên tàn với chúc năng chien khién toc dô đông co.
+
+4.1.8 PROFIBUS-PA
+
+PROFIBUS-PA (Process Automation) là một thể loại bus trưởng thích hopf cho các hệ thống chien khién trong các ngành công nghiên cứu, các biên là trong hóa chât và hóa đAu. Thực chât, PROFIBUS-PA là một sự мо róng của PROFIBUS-DP với ký thuật truyèn dân MBP theo IEC 1158-2 cũ và một số qui định chuyến biет (profile) về thông số và đắc tính của cho các thiệt bị trưởng. Các qui định chuyến biет nay táo chieu kiên cho khá nạng tuông tác và thay thẻLAN nhau giUA các thiệt bị của nhieu nhà sán xuát khác nhau. Viéc một tả các chức năng và đắc tính hoát đ唿 của các thiệt bị dua mô hình khối chức năng quen thước. Xét về mật ký thuật, PROFIBUS-PA không nhưng hoàn toàn có thể thay thẻ các phương pháp truyèn tin hiêu vối 4-20 mA hoặc HART, mà còn dem lại nhieu uu thẻ của một hệ thống bus trưởng.
+
+Với khả nạng đ唿 tài nguồn, PROFIBUS-PA cho phép nối mạng các thiệt bị do luồng và chien khién tự động trong các ứng dụng công nghiên cứu chей biên bàng một cấp đối day xo�n duy nhật, sử dụng toc để truyèn có định là 31.25 kbit/s. PROFIBUS-PA cũng cho phép thước chien bao trì, bao duong cưng nhu thay thẻ các tram thiệt bị trong khi văn hành. Dặc biên, PRFIBUS-PA được phát triên để thích hopf sử dụng trong các khu vức nguy
+@@@GLM-OCR/p189.txt
+Bảng 4.8: Các hàm Modbus duộc các bổ dieu khiên Modicon hổ trơ
+
+| Mã | Tên hàm | 384 | 484 | 584 | 884 | M84 | 984 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 01 | Read Coil Status | X | X | X | X | X | X |
+| 02 | Read Input Status | X | X | X | X | X | X |
+| 03 | Read Holding Registers | X | X | X | X | X | X |
+| 04 | Read Input Registers | X | X | X | X | X | X |
+| 05 | Force Single Coil | X | X | X | X | X | X |
+| 06 | Preset Single Register | X | X | X | X | X | X |
+| 07 | Read Exception Status | X | X | X | X | X | X |
+| 08 | Diagnostics | X | X | X | X | X | X |
+| 09 | Program 484 | | X | | | | |
+| 10 | Poll 484 | | X | | | | |
+| 11 | Fetch Comm. Event Ctr. | X | | X | | | X |
+| 12 | Fetch Comm. Event Log | X | | X | | | X |
+| 13 | Program Controller | X | | X | | | X |
+| 14 | Poll Controller | X | | X | | | X |
+| 15 | Force Multiple Coils | X | X | X | X | X | X |
+| 16 | Preset Multiple Registers | X | X | X | X | X | X |
+| 17 | Report Slave ID | X | X | X | X | X | X |
+| 18 | Program 884/M84 | | | | X | X | |
+| 19 | Reset Comm. Link | | | | X | X | |
+| 20 | Read General Reference | | | X | | | X |
+| 21 | Write General Reference | | | X | | | X |
+| 22 | Mask Write 4X Register | | | | | | (1) |
+| 23 | Read/Write 4X Registers | | | | | | (1) |
+| 24 | Read FIFO Queue | | | | | | (1) |
+
+(1) Hàm chi duộc 984-785 hõ trơ
+
+4.4.4 Báo toàn dữ liệu
+
+Mảng Modbus chuán sù dung hai biên pháp báo toàn dữ liệu ô hai múc: kiêm soát khung thông báo và kiêm soát ký tủ khung. Đối với hai ché dộ truyèn ASCII hay RTU, có thể lúa chôn kiêm tra bit chăn/lé cho tùng ký tủ khung. Hơn thể nữa, cá khung thông báo lại duộc kiêm soát một làn nữa bàng mã LRC (ché dộ ASCII) hoặc mã CRC (ché dộ RTU).
+@@@GLM-OCR/p20.txt
+nhanh, mà quan trong hơn là phải có phần ứngkip thời dối với các yêu cầu, tác động bên ngoài. Như vây, một hệ thống truyèn thông có tính năng thời gian thực phải có khả năng truyèn tài thông tin một cách tin cây vàkip thời với yêu cầu của các dối tác truyèn thông. Tính năng th伯爵 gian thực của một hệ thống dlieu khién phân tán phụ truộc rát nhiều vào hệ thống bus truồng được dung.
+
+Để đàm báo tính năng th伯爵 gian thực, một hệ thống bus phải có những dác diêm sau dây:
+
+• Độnhanh nhagy: Tóc độ truyèn thông hũu ich phải du nhanh để dáp ứng nhu cầu trao dối dữ liệu trong một giài pháp cu thể.
+• Tính tiến dlinh: Dự đoán truộc được về th伯爵 gian ph án ứng châm nhật với yêu cầu của tùng tràm.
+• Độ tin cây,kip th伯爵: Đàm báo tổng th伯爵 gian can cho việcvn chuyén dữ liệu một cách tin cây giúa các tràm nám trong một khoäng xác định.
+• Tính benöt vùng: Có khả năng xử lý sự có một cách thích hợp để khônggado hai thêm cho toàn bổ hệ thông.
+
+Rồ ràng, khả năng thoa mân yêu cầu về th伯爵 gian thực phụ truộc vào bài toán ứng dụng cu thể. Một mang công nghiêp có tính năng th伯爵 gian thực không có nghị là sé thích ứng vớiMQ ung dung doi hội yêu cầu về th伯爵 gian thực. Nhiem vư của nguồn tích hợp hệ th伯爵 là phải lúa chơn và thiệt kể một giài pháp thích hợp để thoa mân yêu cầu nay trên có sò ph án thích các tính năng ký thuật liên quan, duối diếuKIEN ràng buộc là gia thành chi phí.
+
+2.2 Ché độ truyèn tài
+
+Ché độ truyèn tài được hiện là phương thúc các bit dữ liệu được chuyến giúa các dối tác truyèn thông. Nhìn nh�n tù các góc dộ khác nhau ta có thể phân biét các ché độ truyèn tài nhu sau:
+
+• Truyen bit song song hoạch truyèn bit noi tiép
+• Truyen đòng bổ hoạch không đòng bổ
+• Truyen một chiêu hay dôn công (simplex), hai chiêu toàn phàn, hai chiêu đòng th�i hay song công (duplex, full-duplex) hoạch hai chiêu gián doan hay bán song công (half-duplex)
+• Truyen tài dài cơ sổ, truyến tài dài mang và truyèn tài dài rông.
+@@@GLM-OCR/p240.txt
+pháp bus hệ thông và bus trưởng "ăn y" với nhau, như sẽ trình bay chi tiết trong mục 5.2.
+
+• Lúa chơn cơ chê giao tiếp: Cơ chê hội dáp tuàn tư, vào/ra tuàn hoàn hay không tuàn hoàn, chào hàng/dật hàng, láp lích hoặc không láp lích, vào/ra theo sựKIEN hoặc thông báo theo yêu cầu.
+
+• Lúa chơn thiét bì: Dánh glá hiêu suất làm việc của các thiét bì trên cơ sổ thôi gian cáp nhật dữ liệu vào/ra, đó rung của chu ky dileu khiên và hiêu suất thực hiện thuật toán điều khiển. Khảo sát các tính truyèn thông của các thiét bì như tốc độ truyèn, cơ chê giao thiét,KIEN giao thiét, chkung chi trương thích giao thúc.
+
+• Thiệt kê cấu trúc mạng: Sử dụng cấu trúc mạng thích hóp nuồng truce/duồng nhánh, mach vòng, hình sao hoặc cây, đàm báo duốc các yêu cầu về số tràm, toc do truyèn và khoàng cách truyèn.
+
+• Chgon cấu hình các bố nguồn cho mạng: Dánh glá và tính toán công suất cấu bố nguồn cáp sao cho phù hóp với số tràm,KIEN thiét bì và cáp noi/bộ noi cüng như thoa mân các yêu cầu về chóng nhiều, chóng cháy no.
+
+• Dật cấu hình mạng: Sử dụng cấu may tính với phàn mём cấu hình mạng, các công cu cấu hình chuyèn dung, các công tác và chôt tai thiét bì để dật dla chì, toc do truyèn, quan hệ giao thiép,... Dối với nhiều hệ thông, việc dật cấu hình mạng liên quan truce thiép tôi láp trinh ung dung.
+
+• TIép dát: Nối cấu duồng day trung tính của nguồn DC cüng nu vô bọc vối dát co trò kháng tháp. Nếu sử dụng nhiều nguồn cáp, chi sử dung duồng tiép dát tai một nguồn, tôt nhát là gàn vội trung tàm của mạng.
+
+• Chay thư: Kiem tra hoát dòng truyèn thông vối nhieu sách luộc thư khác nhau, có thể vối một số hoặc toàn bố các thiét bì bật nguồn. Lưu ý ràng hAu hét các lối truyèn thông liên quan tôi cáp truyèn, trộ dau cuối, tiép dát, nguồn cho mạng, dla chì và tốc do truyèn.
+
+• Chân doán lối: Lối thiét bì, lối hô mach, nhieu diên tù, tin hieu meo hoặc suy glâm có thể nh�n biét bàng nhieu phương pháp. Một số lối có thể phát hieu bàng cách tách một phàn mạng ra và quan sát phàn con lai. Có thể sử dung cấu cấu cu chuyèn dung núbus monitor hoặc cấu may láp trinh vối các phàn mём cAU hinh mạng để chán doán. Phân trinh bày trong chuông 2 chính là cácKIEN thúc cơ sỗ quan trong glúp ich cho việc phàn tích và chân doán lối.
+@@@GLM-OCR/p45.txt
+một mạng khác có thể qua nhiều duồng khác nhau, thời gian, quảng duồng văn chuyến và chát luồng duồng truyến vi thể cūng khác nhau. Lớp mạng có trách nhiem tim duồng di tôi uu (routing) cho việc văn chuyến dữ liệu, giái phóng sự phụ thuốc của các lóp bèn trên vào phường thực chuyến giao dữ liệu và công nghề chuyến mạch dung để kết nối các hệ thông khác nhau. Tiểu chuân tôi uu ở day hoàn toàn dúa trên yêu c<u>a</u> của các dối tác, ví d<u>y</u> y<u>e</u> c<u>a</u> v<u>e</u> thôi gian, quảng duồng, v<u>e</u> giá thành dich v<u>u</u> hay y<u>e</u> c<u>a</u> v<u>e</u> chát luồng dich v<u>u</u>. Viêc xây d<u>ng</u> và h<u>y</u> b<u>o</u> c<u>a</u> quan hệ liên kết gi<u>u</u>a c<u>a</u> nút mạng c<u>u</u>ng duồng trách nhiem của lóp mạng.
+
+Có thể nh�n tháy, lớp mạng không có ý nghị doi với một hệ thông truyến thông công nghiệp, bội ô day hoạch không có hu<u>c</u>au trao doi d<u>u</u> li<u>e</u> gi<u>u</u>a hai tràm thuốc hai mạng khác nhau, hoạc việc trao doi du<u>c</u>c thực hiện gian tiếp thông qua chu<u>n</u>ng trinh ung dung (không truyencode lóp nào trong mô hình OSI). Viêc thực hiện trao doi d<u>u</u> li<u>e</u> thuyong qua chu<u>n</u>ng trinh ung dung xuát phát tù lý do là nguồn s<u>u</u> dung (láp trinh) muôn có sự kiêm soát truce tiép tôi du<u>n</u>ng d<u>i</u> của một b<u>u</u>c diên để d<u>a</u>m b<u>a</u>o tính n<u>a</u>ng thôi gian truce, chú không muôn ph<u>u</u> truyencode v<u>a</u> thuyat toán tim du<u>n</u>ng d<u>i</u> tôi uu của c<u>a</u> c<u>a</u> b<u>o</u> router. C<u>u</u>ng v<u>i</u> v<u>a</u>y, c<u>a</u>c b<u>o</u> router thuyong trong liên kết mạng hoàn toàn không có vai trò g<u>i</u> trong c<u>a</u>c h<u>e</u> thuyong bus truong.
+
+Lớp liên kết dữ liệu (data link layer)
+
+Lớp liên kết dữ liệu có trách nhiem truyến dân d<u>u</u> li<u>e</u> một c<u>a</u>ch tin c<u>a</u>y trong qua môi liên kết vát lý, trong dó bao g<u>o</u>m việc dieu khiên viêc truy nháp môi truyến truyến dân v<u>a</u> b<u>a</u>o toàn d<u>u</u> li<u>e</u>. Lớp liên kết d<u>u</u> li<u>e</u> c<u>u</u>ng truyến du<u>c</u>c chia thành hai lóp con tu<u>n</u>ng ung v<u>u</u>i hai ch<u>u</u>c n<u>a</u>ng noi trên: Lớp dieu khiên truy nháp môi truyến (medium access control, MAC) và lớp dieu khiên liên kết logic (logical link control, LLC). Trong môt sô h<u>e</u> thuyong, lớp liên kết d<u>u</u> li<u>e</u> c<u>u</u>ng truyến du<u>c</u>c thành c<u>a</u>c b<u>u</u>c diên có chi<u>e</u> dài h<u>p</u> lý (frame). Các khung d<u>u</u> liêu nay ch<u>u</u>a c<u>a</u>c thông tin b<u>o</u> sung ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m lối, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m lối, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m lối, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>u</u>c ph<u>u</u>c v<u>u</u> m<u>u</u>c dích ki<u>e</u>m l歼, kiêm soát lu<u>u</u> thông v<u>a</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> li<u>e</u> b<u>
+@@@GLM-OCR/p58.txt
+duộc một cách tuông doi chac chăn. Đây chính là một trong những yêu tố thể hiện tính năng thời gian thực của hệ thống.
+
+Phương pháp chu/tó có một uu diêm là việc kết nối mạng các tram tố đơn giản, độ tôn kém bội gàn như toàn bổ "trí tuệ" táp trung tai tram chù. Một tram chu thuông lại là một thiét bị điều khiển, vi vây việc tích hợp thêm chức năng xử lý truyèn thuông là điều khổ khổ khăn.
+
+Một nhượng diêm của phương phápKIEM soát táp trung chu/tó là hiêu suất trao doi thông tin giua các tram tố bị giám do phải dữ liệu phải di qua khâu trung gian là tram chù, dan đến giám hiêu suất sử dụng duồng truyèn. Nếu hai tram tố can trao doi một biên dữ liệu dgon giàn với nhau (một PLC có thể là tram tố), thi trong truyèn hcp xAU nhật thôi gian dáp ứng vân có thể kéo dài tói hơn một chu ký bus. Một biên pháp để cái thiện tinh huông nay là cho phép các tram tố trao doi dữ liệu trúc tiệp trong một chkung muc duộc kiém soát, như Hinh 2.21 minh hòa. Tinh huông ô day là tram tố 2 muôngui dữ liệu cho tram tố 1, trong khi tram tố 2 lại duộc tram chù hội tói sau tram tố 1. Sau khi tram chù yêu cau tram tố 1 nh�n dữ liệu (receive_request) và tram tố 2 gửi dữ liệu (send_request), tram tố 2 có thể gửi trúc tiệp tôi tram tố 1 (send_data). Nhân duộc lênh kết thúc tù tram tố 2 (send_completed), tram tố 1 sẽ có trách nhiem thông báo nguốc trô lại tram chù (receive_completed). Như vây, việc truy nháp duồng truyèn cung không bị chông chéo lên nhau, mà hai tram tố vân trao doi duộc dữ liệu nối trong một chu ký bus.
+
+Hinh 2.21: Cái thiên trao doi dữ liệu giua hai tram tố
+@@@GLM-OCR/p64.txt
+Nhước điểm của CSMA/CD là tính bât định của thời gian phàn ứng. Các tram đeu binh đăng như nhau nèn qua trinh chỗ ở một tram có thể láp di láp lại, không xác định được tuôngdoi chính xác thời gian. Hiệu suất sử dụng đường truyèn vi thể cưng tháp. Rō ràng, nếu như không kết hợp thêm với các ky thuật khác thì phường pháp nay không thích hợp với các cáp tháp,doi hội trao doi dữ liệu định ky,thời gian thực.
+
+ĐiềuKIEN ràng buộc
+
+Khá năng thực hiện phường pháp CSMA/CD bị han ché bội một điềuKIEN ràng buộc giúa chiều dài day dân,toc độ truyèn thông và chiều dài búc diên. Chị khi một tram phát hiện được xung dột xây ra trong khi búc diên chúa güi xong mối có khá năng huy bò búc diên (có thể chì dgon gian bàng cách không güi tiép cò hiêu két thúc). Con néu búc diên dã được güi di xong rôi mối phát hiện xây ra xung dột thi đã qua muôn, một tram khác có thể đã nh�n được và xử lý búc diên với nội dung sai lêch.
+
+Trong truyèn hóp xâu nhát hai tram cùng güi thông tin có thể ó hai đau của day dân,tram thú hai chị güi diên truyèn khi tin hiêu tù tram thú nhát toi một chút. Tín hiêu bị xung dột xây ra ó day phải mát thêm một khoang thối gian núa dung bàng thối gian lan truyèn tin hiêu $T_s$ mối quay trò lại toi tram thú nhát. Như vây dieuKIEN truyèn phường pháp CSMA/CD là thối gian güi một búc diên phải lón hôn hai là thối gian lan truyèn tin hiêu, túc:
+
+$$\text{(Chiều dài búc diên } n / \text{Tóc độ truyèn } v) > 2T_s$$
+
+$$<=> n/v > 2l/(0.66*300.000.000),$$
+
+với $l$ là chiều dài day dân và hệ số $k = 0.67$
+
+$$<=> lv < 100.000.000n$$
+
+Dây chính là dieuKIEN ràng buộc trong việc nâng cao toc độ và tăng chiều dài day dân. Ví du đó với một mạng Fast Ethernet (100Mbit/s) có chiều dài 100m thi một búc diên không thể ngán hョン 100 bit. Hệ qua của dieuKIEN ràng buộc nay là hiêu suất truyèn thông sẽ rát tháp nếu như dữ liệu can trao doi không lón. Một nừa, ta thagy ràng phường pháp nay không thích hóp lám cho các hệ thông mạng cáp tháp.
+@@@GLM32/p100.txt
+2.9 Ghi chú và tài liệu tham khảo
+
+Cơ số kỹ thuật truyền thông nói chung và truyèn dữ liệu nói riêng thước nhữngKIEN thúc tưởng dối chuán, có thể tìm thấy trong rát nhiều tài liệu khác nhau. Tuy nhiên, một tác gia thuông nhìn nh�n và trình bay theo quan điểm của phạm vi ứng dụng cu thể và vi vây huống trong tàm vào các ván để khác nhau. Đặc biên, các tài liệu nói thuông di vào các công nghề mang viên thông toc độ cao. Dáng tiéc ràng, khía cánh ứng dụng trong các hệ thống công nghiệp ít được để cấp hョン, và nếu có thì chù yêu ở các sách và tap chí tiénd Dúc⁴.
+
+Ví du,$\textcircled{1}$, độc gia có thể tìm thấy trong tác phạm kinh điện của Tanenbaum ([1], án bàn mói nhát năm 1998) tưởng dối day dù về các kỹ thuật truyèn dữ liệu trong các mạng máy tính. Tuy nhiên, những ván để ứng dụng công nghiệp như tính năng thối gian thực, một truyòng tác thù của công nghiệp, chuán giao tiếp công nghiệp chì được trình bay lé tế trong một số tap chí tiénd Anh như các truyèn táp báo cao hoại nghị về các hệ điện khiên phàn tán [5]. Trong khi đó, các phàn truybench trong hai tác phạm tiénd Dúc ([3] và [4]) kỹ luồng, bao quant và huống trong tàm vào ứng dụng trong kỹ thuật тư động hóa hョン cá.
+
+Tài liệu tham khảo
+
+[1] Andrew S. Tanenbaum: Computer Networks. 3th Edition, Prentice-Hall, 1998.
+
+⁴ Cho đến nay, châu Âu và các biên là Dúc văn luôn dl đâu trong công nghề bus truồng.
+@@@GLM32/p103.txt
+đã chì ra ràng, toc độ truyèn bit tối da của một kênh truyèn dân có băng thông H (Hz) và tì lê tin hiếu-nhiêu S/N (signal-to-noise ratio) được tính theo công thức:
+
+$$T_{oc} \text{dô bít tối da} (\text{bits/s}) = H \log_2 (1 + S/N)$$
+
+Từ các phân tích trên đây, ta có thể thay ràng độ rông băng thông và khá năng kháng nhiều là hai yêu tố quyet định tối chát luông của duồng truyèn. Bên cánh đó, khoáng cách truyèn tối da phụ thuốc vào độ suy glâm của tin hiếu trên duồng truyèn.
+
+Trong ký thuật truyèn thông nól chung công như truyèn thông công nghiệp nól riêng, nguồn ta sử dụng các phuông tiện truyèn dân sau:
+
+• Cáp diên: Cáp dòng trúc, dôi day xoán, cáp trơn
+• Cáp quang: Cáp sqi thuy tinh (da ché dô, dôn ché dô), sqi chát dêo
+• Vô truyên: Sóng truyèn thanh (radio AM, FM), sóng truyèn hình (TV), vì sóng (microwave), tία hòng ngоài (UV).
+
+Đài tàn của một số phuông tiện truyèn dân tieu biêu duộc mô tả trên Hinh 3.1.
+
+Hinh 3.1: Đài tàn của các phuông tiện truyèn dân tieu biêu
+
+Loại cáp diên phổ biên nhát trong các hệ bus truòng là dôi day xoán. Dôi völ các ứng dụng có yêu c-au cao vè tốc độ truyèn và dôi bèn völ nhiều thì cáp dòng trúc là sự lúa chôn tôt hôn. Cáp quang cung duộc sù dung rông rai trong các ứng dụng có phạm vì dяла lý rông, mô truòng xung quanh nhiều manh hoặc dê xám thúc, hoặc có yêu c-au cao vè dôi tín cây cung như tốc độ truyèn dữ liệu.
+@@@GLM32/p137.txt
+• Câu trúc đường thẳngKIЕU đường trúc/đường nhánh (trunk-line/drop-line) hoặc daisy-chain, trong đó các toc độ truyến từ 1,5 Mbit/s trộ lên yêu cầu cái trúc daisy-chain.
+
+• Cáp truyến được sử dụng là doi day xoán có báo về (STP). Hiêp hồi PI khuyến cao dung cáp loài A.
+
+• Trở két thúc có dạng tin cây (fail-safe biasing) với các diên trở là luật là 390Ω-220Ω-390Ω.
+
+• Chiêu dài tố da của một đoạn mạng tù 100 đến 1200m, phụ thuốc vào toc độ truyến được lúa chơn. Quan hệ giũa toc độ truyến và chiêu dài tố da của một đoạn mạng tóm tát trong báng 4.1.
+
+• Số lượng tố da các tràm trong một đoạn mạng là 32. Có thể dung tố da 9 bộ láp túc 10 đoạn mạng. Tổng số tràm tố da trong một mạng là 126.
+
+• Ché độ truyến tài không dòng bộ và hai chiêu không dòng th�i.
+
+• Phương pháp mã hóa bit NRZ.
+
+Bảng 4.1: Chiêu dài tố da của một đoạn mạng PROFIBUS (cáp STP loài A)
+
+Tốc độ (kbit/s) 9,6/19,2/45,45/93,75 187.5 500 1500 3000/6000/12000
+
+Chiper dài (mét) 1200 1000 400 200 100
+
+Về giaaq diên cơ học cho các bố nói, loài D-Sub 9 chân dioxide sử dụng phổ biên nhật với cáp bảo về IP20. Trong trường hợp yêu cầu cáp bảo về IP65/67, có thể sử dụng một trong các loài sau dây:
+
+• Bộ nói tròn M12 theo chuán IEC 947-5-2
+• Bộ nói Han-Brid theo khuyến cao của DESINA
+• Bộ nói kiêu lại của Siemens.
+
+Truyến đ�n với RS-485IS
+
+Một trong những uu diêm của RS-485 là cho phép truyến tốc độ cao, vì thế nó được phát triên để có thể phù h#p với một truyến dôi hói an toàn cháy no. Vối RS-485IS (IS : Intrinsically Safe), tổ chức PNO đã duda ra các chiper và các quì định ngăt nghèo về múc diên áp và múc dòng tieu thư của các thiệt bị làm cơ số cho các nhà cung cáp. Khác với một hình FISCO chiper một nguồn tích cuc an toàn riêng, ô day môi tràm dêu là một nguồn tích cuc. Khị ghép nói tát cá các nguồn tích cuc, dòng tóng công của
+@@@GLM32/p157.txt
+Ché độ đăng thời
+
+Đối với một số ứng dụng như khién truyến đông diên, khién chuyến đông, cơ ché giao tiếp theo kiêu hội tuần tự hoạch giao tiếp trúc tiếp to-tó chúa thể dáp ứng được đối hối cao về tính năng thời gian thực. Vì vậy, phiên bản DP-V2 bộ sung ché độ đăng thời (tsochronous mode), cho phép trúc chien giao tiếp theo cơ ché chu/tó kết hợp với TDMA. Nhờ một thông báo chien toàn cuc güi đông loaat, toàn bố các tram trong mạng đông bố hóa thối gian với đó chính xác tổ micro-giây. Viéc giao tiếp đ嗽 trúc chien theo một lịch trình đắt trước, không phụ thuốc vào tài túc thời trên bus. Do han ché đ嗽 dô rung (jitter), cơ ché nay cho phép phối hopf hoát đông một cách chât chê và nhıp nhàng giUA các tram trên bus. Một ví缴 ứng dụng tiêu bieu là bài toán chien chuyến đông, trong đó tram chù đông vai trò bố chien khién vì trí và một số tram to là các biên tàn với chúc năng chien khién toc dô đông co.
+
+4.1.8 PROFIBUS-PA
+
+PROFIBUS-PA (Process Automation) là một thể loại bus trưởng thích hopf cho các hệ thống chien khién trong các ngành công nghiên cứu, các biên là trong hóa chât và hóa đAu. Thực chât, PROFIBUS-PA là một sự мо róng của PROFIBUS-DP với ký thuật truyèn dân MBP theo IEC 1158-2 cũ và một số qui định chuyến biет (profile) về thông số và đắc tính của cho các thiệt bị trưởng. Các qui định chuyến biет nay táo chieu kiên cho khá nạng tuông tác và thay thẻLAN nhau giUA các thiệt bị của nhieu nhà sân xuát khác nhau. Viéc một tả các chức năng và đắc tính hoạt đ唿 của các thiệt bị dua mô hình khối chức năng quen thước. Xét về mật ký thuật, PROFIBUS-PA không nhưng hoàn toàn có thể thay thể các phương pháp truyèn tin hiêu với 4-20 mA hoặc HART, mà còn dem lại nhieu utu thẻ của một hệ thống bus trưởng.
+
+Với khả nạng đ唿 tài nguồn, PROFIBUS-PA cho phép nối mạng các thiệt bị do luồng và chien khién tự động trong các ứng dụng công nghiên cứu chей biên bàng một cấp đối day xo�n duy nhật, sử dụng toc để truyèn có định là 31.25 kbit/s. PROFIBUS-PA cũng cho phép tructure biao trì, bao duong cưng nhu thay thẻ các tram thiệt bị trong khi văn hành. Dặc biên, PRFIBUS-PA được phát triên để thích hopf sử dụng trong các khu vức nguy
+@@@GLM32/p189.txt
+Bảng 4.8: Các hàm Modbus duộc các bổ dieu khiên Modicon hổ trơ
+
+| Mã | Tên hàm | 384 | 484 | 584 | 884 | M84 | 984 |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| 01 | Read Coil Status | X | X | X | X | X | X |
+| 02 | Read Input Status | X | X | X | X | X | X |
+| 03 | Read Holding Registers | X | X | X | X | X | X |
+| 04 | Read Input Registers | X | X | X | X | X | X |
+| 05 | Force Single Coil | X | X | X | X | X | X |
+| 06 | Preset Single Register | X | X | X | X | X | X |
+| 07 | Read Exception Status | X | X | X | X | X | X |
+| 08 | Diagnostics | X | X | X | X | X | X |
+| 09 | Program 484 | | X | | | | |
+| 10 | Poll 484 | | X | | | | |
+| 11 | Fetch Comm. Event Ctr. | X | | X | | | X |
+| 12 | Fetch Comm. Event Log | X | | X | | | X |
+| 13 | Program Controller | X | | X | | | X |
+| 14 | Poll Controller | X | | X | | | X |
+| 15 | Force Multiple Coils | X | X | X | X | X | X |
+| 16 | Preset Multiple Registers | X | X | X | X | X | X |
+| 17 | Report Slave ID | X | X | X | X | X | X |
+| 18 | Program 884/M84 | | | | X | X | |
+| 19 | Reset Comm. Link | | | | X | X | |
+| 20 | Read General Reference | | | X | | | X |
+| 21 | Write General Reference | | | X | | | X |
+| 22 | Mask Write 4X Register | | | | | | (1) |
+| 23 | Read/Write 4X Registers | | | | | | (1) |
+| 24 | Read FIFO Queue | | | | | | (1) |
+
+(1) Hàm chi duộc 984-785 hõ trơ
+
+4.4.4 Báo toàn dữ liệu
+
+Mảng Modbus chuán sù dung hai biên pháp báo toàn dữ liệu ô hai múc: kiêm soát khung thông báo và kiêm soát ký tủ khung. Đối với hai ché dộ truyèn ASCII hay RTU, có thể lúa chôn kiêm tra bit chăn/lé cho tùng ký tủ khung. Hơn thể nữa, cá khung thông báo lại duộc kiêm soát một làn nữa bàng mã LRC (ché dộ ASCII) hoặc mã CRC (ché dộ RTU).
+@@@GLM32/p20.txt
+nhanh, mà quan trong hơn là phải có phần ứngkip thời dối với các yêu cầu, tác động bên ngoài. Như vây, một hệ thống truyèn thông có tính năng thời gian thực phải có khả năng truyèn tài thông tin một cách tin cây vàkip thời với yêu cầu của các dối tác truyèn thông. Tính năng th伯爵 gian thực của một hệ thống dlieu khién phân tán phụ truộc rát nhiều vào hệ thống bus truồng được dung.
+
+Để đàm báo tính năng th伯爵 gian thực, một hệ thống bus phải có những dác diêm sau dây:
+
+• Độnhanh nhagy: Tóc độ truyèn thông hũu ich phải du nhanh để dáp ứng nhu cầu trao dối dữ liệu trong một giài pháp cu thể.
+• Tính tiến dlinh: Dự đoán truộc được về th伯爵 gian ph án ứng châm nhật với yêu cầu của tùng tràm.
+• Độ tin cây,kip th伯爵: Đàm báo tổng th伯爵 gian can cho việcvn chuyén dữ liệu một cách tin cây giùa các tràm nám trong một khoäng xác định.
+• Tính benöt vùng: Có khả năng xử lý sự có một cách thích hợp để khônggado hai thêm cho toàn bổ hệ thông.
+
+Rồ ràng, khả năng thoa mân yêu cầu về th伯爵 gian thực phụ truộc vào bài toán ứng dụng cu thể. Một mang công nghiêp có tính năng th伯爵 gian thực không có nghị là sé thích ứng vớiMQ ung dung doi hội yêu cầu về th伯爵 gian thực. Nhiem vư của nguồn tích hợp hệ th伯爵 là phải lúa chơn và thiệt kể một giài pháp thích hợp để thoa mân yêu cầu nay trên có sò ph án thích các tính năng ký thuật liên quan, duối diếuKIEN ràng buộc là gia thành chi phí.
+
+2.2 Ché độ truyèn tài
+
+Ché độ truyèn tài được hiện là phương thúc các bit dữ liệu được chuyến giúa các dối tác truyèn thông. Nhìn nh�n tù các góc dộ khác nhau ta có thể phân biét các ché độ truyèn tài nhu sau:
+
+• Truyen bit song song hoạch truyèn bit noi tiép
+• Truyen đòng bổ hoạch không đòng bổ
+• Truyen một chiêu hay dôn công (simplex), hai chiêu toàn phàn, hai chiêu đòng th�i hay song công (duplex, full-duplex) hoạch hai chiêu gián doan hay bán song công (half-duplex)
+• Truyen tài dài cơ sổ, truyến tài dài mang và truyèn tài dài rông.
+@@@GLM32/p240.txt
+pháp bus hệ thông và bus trưởng "ăn y" với nhau, như sẽ trình bay chi tiết trong mục 5.2.
+
+• Lúa chơn cơ chê giao tiếp: Cơ chê hội dáp tuàn tư, vào/ra tuàn hoàn hay không tuàn hoàn, chào hàng/dật hàng, láp lích hoặc không láp lích, vào/ra theo sựKIEN hoặc thông báo theo yêu cầu.
+
+• Lúa chơn thiét bì: Dánh glá hiêu suất làm việc của các thiét bì trên cơ sổ thôi gian cáp nhật dữ liệu vào/ra, đó rung của chu ky dileu khiên và hiêu suất thực hiện thuật toán điều khiển. Khảo sát các tính truyèn thông của các thiét bì như tốc độ truyèn, cơ chê giao thiét,KIEN giao thiét, chkung chi trương thích giao thúc.
+
+• Thiệt kê cấu trúc mạng: Sử dụng cấu trúc mạng thích hóp nuồng truce/duồng nhánh, mach vòng, hình sao hoặc cây, đàm báo duốc các yêu cầu về số tràm, toc do truyèn và khoàng cách truyèn.
+
+• Chgon cấu hình các bố nguồn cho mạng: Dánh glá và tính toán công suất cấu bố nguồn cáp sao cho phù hóp với số tràm,KIEN thiét bì và cáp noi/bộ noi cüng như thoa mân các yêu cầu về chóng nhiều, chóng cháy no.
+
+• Dật cấu hình mạng: Sử dụng cấu may tính với phàn mём cấu hình mạng, các công cu cấu hình chuyèn dung, các công tác và chôt tai thiét bì để dật dla chì, toc do truyèn, quan hệ giao thiép,... Dối với nhiều hệ thông, việc dật cấu hình mạng liên quan truce thiép tôi láp trinh ung dung.
+
+• TIép dát: Nối cấu duồng day trung tính của nguồn DC cüng nu vô bọc vối dát co trò kháng tháp. Nếu sử dụng nhiều nguồn cáp, chi sử dung duồng tiép dát tai một nguồn, tôt nhát là gàn vội trung tàm của mạng.
+
+• Chay thư: Kiem tra hoát dòng truyèn thông vối nhieu sách luộc thư khác nhau, có thể vối một số hoặc toàn bố các thiét bì bật nguồn. Lưu ý ràng hAu hét các lối truyèn thông liên quan tôi cáp truyèn, trộ dau cuối, tiép dát, nguồn cho mạng, dla chì và tốc do truyèn.
+
+• Chân doán lối: Lối thiét bì, lối hô mach, nhieu diên tù, tin hieu meo hoặc suy glâm có thể nh�n biét bàng nhieu phương pháp. Một số lối có thể phát hieu bàng cách tách một phàn mạng ra và quan sát phàn con lai. Có thể sử dung cấu cấu cu chuyèn dung núbus monitor hoặc cấu may láp trinh vối các phàn mём cAU hinh mạng để chán doán. Phân trinh bày trong chuông 2 chính là cácKIEN thúc cơ sỗ quan trong glúp ich cho việc phàn tích và chân doán lối.
+@@@GLM32/p45.txt
+một mạng khác có thể qua nhiều duồng khác nhau, thời gian, quảng duồng văn chuyến và chát luồng duồng truyến vi thể cūng khác nhau. Lớp mạng có trách nhiem tim duồng di tôi uu (routing) cho việc văn chuyến dữ liệu, giái phóng sự phụ thuốc của các lóp bèn trên vào phường thực chuyến giao dữ liệu và công nghề chuyến mạch dung để kết nối các hệ thông khác nhau. Tiểu chuân tôi uu ở day hoàn toàn dúa trên yêu c<u>a</u> của các dối tác, ví d<u>y</u> y<u>e</u> c<u>a</u> v<u>e</u> thôi gian, quảng duồng, v<u>e</u> giá thành dich v<u>u</u> hay y<u>e</u> c<u>a</u> v<u>e</u> chát luồng dich v<u>u</u>. Viếc xây d<u>ng</u> và h<u>y</u> b<u>o</u> c<u>a</u> quan hệ liên kết gi<u>u</u>a c<u>a</u> nút mạng c<u>u</u>ng duồng trách nhiem của lóp mạng.
+
+Có thể nh�n tháy, lớp mạng không có ý nghịa doi với một hệ thông truyến thông công nghiệp, bội ô day hoạch không có hu<u>c</u>au trao doi d<u>u</u> li<u>e</u> gi<u>u</u>a hai tràm thuốc hai mạng khác nhau, hoạc việc trao doi du<u>c</u>c thực hiện gian tiếp thông qua chu<u>n</u>ng trinh ung dung (không truyencode lóp nào trong mô hình OSI). Viếc thực hiện trao doi d<u>u</u> li<u>e</u> thuyong qua chu<u>n</u>ng trinh ung dung xuát phát tù lý do là nguồn s<u>u</u> dung (láp trinh) muôn có sự kiêm soát truce tiép toi du<u>n</u>ng di của một b<u>u</u>c diên để d<u>am</u> b<u>ao</u> tính n<u>n</u>ng thôi gian truce, chú không muôn ph<u>u</u> truyencode v<u>u</u> thuyat toán tim du<u>n</u>ng di toi uu của c<u>a</u> c<u>a</u> b<u>o</u> router. C<u>u</u>ng v<u>i</u> v<u>a</u>y, c<u>a</u> b<u>o</u> router thuyong trong liên kết mạng hoàn toàn không có vai trò g<u>i</u> trong c<u>a</u> c<u>a</u> thuyong bus truong.
+
+Lớp liên kết dữ liệu (data link layer)
+
+Lớp liên kết dữ liệu có trách nhiem truyến dân d<u>u</u> li<u>e</u> một c<u>a</u>ch tin c<u>a</u>y trong qua môi liên kết vát lý, trong dó bao g<u>o</u>m việc dieu khiên viếc truy nháp môi truyến dân v<u>a</u> b<u>o</u> toàn d<u>u</u> li<u>e</u>. Lớp liên kết d<u>u</u> liêu c<u>u</u>ng truyến du<u>c</u>c chia thành hai lóp con tu<u>n</u>ng ung v<u>u</u> hai ch<u>u</u>c n<u>n</u>i trên: Lớp dieu khiên truy nháp môi truyến (medium access control, MAC) và lóp dieu khiên liên kết logic (logical link control, LLC). Trong môt sô h<u>e</u> thuyong, lớp liên kết d<u>u</u> liêu c<u>u</u>thể d<u>am</u> nhiem thêm c<u>a</u>c ch<u>u</u>c n<u>n</u>g khác như kiêm soát l<u>u</u>u thông v<u>u</u> dòng b<u>o</u> h<u>o</u>a viêc chuyến giao c<u>a</u>c khung d<u>u</u> liêu.
+
+Để thực hiện chúc năng b<u>o</u> toàn d<u>u</u> li<u>e</u>, thông tin nh<u>n</u>n du<u>c</u>c t<u>u</u> lóp phía trên du<u>c</u>dòng g<u>o</u>i thành c<u>a</u>c ch<u>u</u>c diên c<u>o</u> chiều dài h<u>o</u>p lý (frame). Các khung d<u>u</u> liêu nay ch<u>u</u>a c<u>a</u>c thông tin b<u>o</u> sung ph<u>u</u> v<u>u</u> m<u>u</u>c dích kiêm lối, kiêm soát l<u>u</u>u thông v<u>u</u> dòng b<u>o</u> h<u>o</u>. Lớp liên kết d<u>u</u> liêu b<u>u</u>n phía nh<u>n</u>n thông tin s<u>u</u> d<u>u</u>a v<u>u</u> c<u>a</u>c thông tin nay d<u>e</u> x<u>a</u>c thính ch<u>i</u>nh x<u>a</u>c c<u>a</u>d<liu>u</u>u, s<u>a</u>p x<u>e</u>c khung lại theo d<u>u</u>ng trinh t<u>u</u> v<u>u</u> kh<u>o</u>i ph<u>u</u>c lái thông tin d<u>e</u> chuyến tiép lên lóp trên no.
+@@@GLM32/p58.txt
+duộc một cách tuông doi chac chăn. Đây chính là một trong những yêu tố thể hiện tính năng thời gian thực của hệ thống.
+
+Phương pháp chu/tó có một uu diêm là việc kết nối mạng các tram tố đơn giản, độ tôn kém bội gàn như toàn bổ "trí tuệ" táp trung tai tram chù. Một tram chu thuông lại là một thiét bị điều khiển, vi vây việc tích hợp thêm chức năng xử lý truyèn thuông là điều khổ khổ khăn.
+
+Một nhượng diêm của phương phápKIEM soát táp trung chu/tó là hiêu suất trao doi thông tin giua các tram tố bị giám do phải dữ liệu phải di qua khâu trung gian là tram chù, dan đến giám hiêu suất sử dụng duồng truyèn. Nếu hai tram tố can trao doi một biên dữ liệu dgon giàn với nhau (một PLC có thể là tram tố), thi trong truyèn hcp xAU nhật thôi gian dáp ứng vân có thể kéo dài tói hơn một chu ký bus. Một biên pháp để cái thiện tinh huông nay là cho phép các tram tố trao doi dữ liệu trúc tiệp trong một chkung muc duộc kiém soát, như Hinh 2.21 minh hòa. Tinh huông ô day là tram tố 2 muôngui dữ liệu cho tram tố 1, trong khi tram tố 2 lại duộc tram chù hội tói sau tram tố 1. Sau khi tram chù yêu cau tram tố 1 nh�n dữ liệu (receive_request) và tram tố 2 gửi dữ liệu (send_request), tram tố 2 có thể gửi trúc tiệp tôi tram tố 1 (send_data). Nhân duộc lênh kết thúc tù tram tố 2 (send_completed), tram tố 1 sẽ có trách nhiem thông báo nguốc trô lại tram chù (receive_completed). Như vây, việc truy nháp duồng truyèn cung không bị chông chéo lên nhau, mà hai tram tố vân trao doi duộc dữ liệu nối trong một chu ký bus.
+
+Hinh 2.21: Cái thiên trao doi dữ liệu giua hai tram tố
+@@@GLM32/p64.txt
+Nhước điểm của CSMA/CD là tính bât định của thời gian phàn ứng. Các tram đeu binh đăng như nhau nèn qua trinh chỗ ở một tram có thể láp di láp lại, không xác định được tuôngdoi chính xác thời gian. Hiệu suất sử dụng đường truyèn vi thể cưng tháp. Rō ràng, nếu như không kết hợp thêm với các ky thuật khác thì phường pháp nay không thích hợp với các cáp tháp,doi hội trao doi dữ liệu định ky,thời gian thực.
+
+ĐiềuKIEN ràng buộc
+
+Khá năng thực hiện phường pháp CSMA/CD bị han ché bội một điềuKIEN ràng buộc giúa chiều dài day dân,toc độ truyèn thông và chiều dài búc diên. Chị khi một tram phát hiện được xung dột xây ra trong khi búc diên chúa güi xong mối có khá năng huy bò búc diên (có thể chì dgon gian bàng cách không güi tiép cò hiêu két thúc). Con néu búc diên dã được güi di xong rôi mối phát hiện xây ra xung dột thi đã qua muôn, một tram khác có thể đã nh�n được và xử lý búc diên với nội dung sai lêch.
+
+Trong truyèn hóp xâu nhát hai tram cùng güi thông tin có thể ó hai đau của day dân,tram thú hai chị güi diên truyèn khi tin hiêu tù tram thú nhát toi một chút. Tín hiêu bị xung dột xây ra ó day phải mát thêm một khoang thối gian núa dung bàng thối gian lan truyèn tin hiêu $T_s$ mối quay trò lại toi tram thú nhát. Như vây dieuKIEN truyèn phường pháp CSMA/CD là thối gian güi một búc diên phải lón hôn hai là thối gian lan truyèn tin hiêu, túc:
+
+$$\text{(Chiều dài búc diên } n / \text{Tóc độ truyèn } v) > 2T_s$$
+
+$$<=> n/v > 2l/(0.66*300.000.000),$$
+
+với $l$ là chiều dài day dân và hệ số $k = 0.67$
+
+$$<=> lv < 100.000.000n$$
+
+Dây chính là dieuKIEN ràng buộc trong việc nâng cao toc độ và tăng chiều dài day dân. Ví du đó với một mạng Fast Ethernet (100Mbit/s) có chiều dài 100m thi một búc diên không thể ngán hョン 100 bit. Hệ qua của dieuKIEN ràng buộc nay là hiêu suất truyèn thông sẽ rát tháp nếu như dữ liệu can trao doi không lón. Một nừa, ta thagy ràng phường pháp nay không thích hóp lám cho các hệ thông mạng cáp tháp.
+@@@PaddleOCR-VL-1.6/p100.txt
+Chương 2: Cơ sở kỹ thuật
+
+Bảng 2.7: Chiếu dài cáp dẫn theo IEC 1158-2
+
+Bộ cung cấp nguồn
+Kiểu I
+Kiểu II
+Kiểu III
+Kiểu IV
+Kiểu IV
+Kiểu IV
+Điện thế (V)
+13,5
+13,5
+13,5
+13,5
+24
+24
+24
+24
+Tổng dòng tiêu hao
+tối da (mA)
+900
+110
+110
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+250
+2
+@@@PaddleOCR-VL-1.6/p103.txt
+3.1 Phương tiện truyền dẫn
+103
+
+đa chỉ ra rằng, tốc độ truyền bít tối đa của một kênh truyền dẫn có băng thông H (Hz) và tỉ lệ tín hiệu-nhiểu S/N (signal-to-noise ratio) được tính theo công thức:
+Tốc độ bất tối da (bits/s) = H log₂(1+S/N)
+Từ các phân tích trên đây, ta có thể thấy rằng độ rộng bằng thông và khả năng kháng nhiều là hai yếu tố quyết định tới chất lượng của đường truyền. Bên cạnh đó, khoảng cách truyền tối đa phụ thuộc vào độ suy giảm của tín hiệu trên đường truyền.
+Trong kỹ thuật truyền thông nói chung cũng như truyền thông công nghiệp nói riêng, người ta sử dụng các phương tiện truyền dẫn sau:
+• Cấp điện: Cấp đồng trực, đối dây xoắn, cấp trơn
+• Cấp quang: Cấp sợi thủy tính (đa chế độ, đơn chế độ), sợi chất dẻo
+• Vô tuyến: Sống truyền thanh (radio AM, FM), sóng truyền hình (TV), vì sóng (microwave), tia hồng ngoại (UV).
+Dải tần của một số phương tiện truyền dẫn tiêu biểu được mô tả trên Hình 3.1.
+
+f(Hz) 10⁴ 10⁵ 10⁶ 10⁷ 10⁸ 10⁹ 10¹⁰ 10¹¹ 10¹² 10¹³ 10¹⁴ 10¹⁵ 10¹⁶
+Đôi dây xoắn
+Vệ tinh
+Sợi quang
+Cấp đồng trực
+Vi sóng
+mặt đất
+Hồng ngoại
+AM radio FM radio
+TV
+Dải tần LF MF HF VHF UHF SHF EHF THF
+Hình 3.1: Dải tần của các phương tiện truyền dẫn tiêu biểu
+Loại cấp điện phổ biến nhất trong các hệ bus trường là đối dây xoắn. Đối với các ứng dụng có yêu cầu cao về tốc độ truyền và độ bền với nhiều thì cấp đồng trực là sự lựa chọn tốt hơn. Cấp quang cũng được sử dụng rộng rãi trong các ứng dụng có phạm vi địa lý rộng, môi trường xung quanh nhiều mạnh hoặc dễ xâm thức, hoặc có yêu cầu cao về độ tin cậy cũng như tốc độ truyền dũ liệu.
+@@@PaddleOCR-VL-1.6/p137.txt
+4.1 PROFIBUS
+137
+
+- Cấu trúc đường thẳng kiểu đường trục/dường nhánh (trunk-line/drop-line) hoặc daisy-chain, trong đó các tổc độ truyền từ 1,5 Mbit/s trở lên yêu cầu cấu trúc daisy-chain.
+- Cáp truyền được sử dụng là đối dây xoắn có bảo vệ (STP). Hiệp hội PI khuyến cáo dùng cấp loại A.
+- Trở kết thúc có dạng tin cậy (fail-safe biasing) với các điện trở lần lượt là 390Ω-220Ω-390Ω.
+- Chiều dài tối đa của một đoạn mạng từ 100 đến 1200m, phụ thuộc vào tốc độ truyền được lựa chọn. Quan hệ giữa tốc độ truyền và chiều dài tối đa của một đoạn mạng được tóm tắt trong bảng 4.1.
+- Số lượng tối đa các trạm trong mỗi đoạn mạng là 32. Có thể dùng tới đa 9 bộ lập tức 10 đoạn mạng. Tổng số trạm tối đa trong một mạng là 126.
+- Chế độ truyền tải không đồng bộ và hai chiều không đồng thời.
+- Phương pháp mã hóa bit NRZ.
+
+Bảng 4.1: Chiều dài tối đa của một đoạn mạng PROFIBUS (cáp STP loại A)
+Tốc độ (kbit/s) 9,6/19,2/45,45/93,75
+187.5 500 1500 3000/6000/12000
+Chiều dài (mét) 1200 1000 400 200 100
+Về giao diện cơ học cho các bộ nội, loại D-Sub 9 chân được sử dụng phổ biến nhất với cấp bảo vệ IP20. Trong trường hợp yêu cầu cấp bảo vệ IP65/67, có thể sử dụng một trong các loại sau đây:
+- Bộ nội tròn M12 theo chuẩn IEC 947-5-2
+- Bộ nội Han-Brid theo khuyến cáo của DESINA
+- Bộ nội kiểu lai của Siemens.
+
+Truyền dẫn với RS-485IS
+Một trong những ưu điểm của RS-485 là cho phép truyền tốc độ cao, vì thế nó được phát triển để có thể phù hợp với môi trường đòi hỏi an toàn cháy nổ. Với RS-485IS (IS : Intrinsically Safe), tổ chức PNO đã đưa ra các chỉ đản và các quả định ngặt nghèo về mức điện áp và mức dòng tiêu thụ của các thiết bị làm cơ sở cho các nhà cung cấp. Khác với mô hình FISCO chỉ cho phép một nguồn tích cực an toàn riêng, ở đây mới trạm đều là một nguồn tích cực. Khi ghép nội tất cả các nguồn tích cực, dòng tổng cộng của
+@@@PaddleOCR-VL-1.6/p137_table.txt
+<fcel>4.1 PROFIBUS<fcel>137<nl>
+@@@PaddleOCR-VL-1.6/p157.txt
+4.1 PROFIBUS
+157
+
+Chế độ đảng thời
+Đối với một số ứng dụng như điều khiển truyền động điện, điều khiển chuyển động, cơ chế giao tiếp theo kiểu hỏi tuần tự hoặc giao tiếp trực tiếp tố-tố chưa thể đáp ứng được đòi hỏi cao về tính năng thời gian thực. Vì vậy, phiên bản DP-V2 bổ sung chế độ đảng thời (tsochronous mode), cho phép thực hiện giao tiếp theo cơ chế chủ/tổ kết hợp với TDMA. Nhờ một thông báo điều khiển toàn cực gửi đồng loạt, toàn bộ các trạm trong mạng được đồng bộ hóa thời gian với độ chính xác tới micro-giấy. Việc giao tiếp được thực hiện theo một lịch trình đặt trước, không phụ thuộc vào tài tức thời trên bus. Do hạn chế được độ rung (jitter), cơ chế này cho phép phối hợp hoạt động một cách chặt chẽ và nhịp nhàng giữa các trạm trên bus. Một ví dụ ứng dụng tiêu biểu là bài toán điều khiển chuyển động, trong đó trạm chủ động vai trò bộ điều khiển vị trí và một số trạm tố là các biến tần với chức năng điều khiển tốc độ động cơ.
+
+4.1.8 PROFIBUS-PA
+PROFIBUS-PA (Process Automation) là một thể loại bus trường thích hợp cho các hệ thống điều khiển trong các ngành công nghiệp chế biến, đặc biệt là trong hóa chất và hóa dầu. Thực chất, PROFIBUS-PA là một sự mở rộng của PROFIBUS-DP với kỹ thuật truyền đản MBP theo IEC 1158-2 cũ và một số quí định chuyên biết (profile) về thông số và đặc tính của cho các thiết bị trường. Các quí định chuyên biết này tạo điều kiện cho khả năng tương tác và thay thế lẫn nhau giữa các thiết bị của nhiều nhà sản xuất khác nhau. Việc mô tả các chức năng và đặc tính hoạt động của các thiết bị dựa mô hình khối chức năng quen thuộc. Xét về mặt kỹ thuật, PROFIBUS-PA không những hoàn toàn có thể thay thế các phương pháp truyền tĩnh hiệu với 4-20 mA hoặc HART, mà còn đem lại nhiều ưu thế của một hệ thống bus trường.
+
+Với khả năng đồng tài nguồn, PROFIBUS-PA cho phép nói mạng các thiết bị đo lường và điều khiển tự động trong các ứng dụng công nghiệp chế biến bằng một cấp đổi dây xoắn duy nhất, sử dụng tổc độ truyền có định là 31.25 kbit/s. PROFIBUS-PA cũng cho phép thực hiện bảo trì, bảo dưỡng cũng như thay thế các trạm thiết bị trong khi vận hành. Đặc biệt, PROFIBUS-PA được phát triển để thích hợp sử dụng trong các khu vực nguy
+@@@PaddleOCR-VL-1.6/p189.txt
+4.4 Modbus 189
+
+Bảng 4.8: Các hàm Modbus được các bộ diệu khiến Modicon hỗ trợ
+
+Ma Tên hàm 384 484 584 884 M84 984
+01 Read Coil Status X X X X X X
+02 Read Input Status X X X X X X
+03 Read Holding Registers X X X X X X
+04 Read Input Registers X X X X X X
+05 Force Single Coil X X X X X X
+06 Preset Single Register X X X X X X
+07 Read Exception Status X X X X X X
+08 Diagnostics X X X X X X
+09 Program 484 X
+10 Poll 484 X
+11 Fetch Comm. Event Ctr. X
+12 Fetch Comm. Event Log X
+13 Program Controller X
+14 Poll Controller X
+15 Force Multiple Coils X X X X X X
+16 Preset Multiple Registers X X X X X X
+17 Report Slave ID X X X X X X
+18 Program 884/M84 X
+19 Reset Comm. Link X
+20 Read General Reference X
+21 Write General Reference X
+22 Mask Write 4X Register (1)
+23 Read/Write 4X Registers (1)
+24 Read FIFO Queue (1)
+
+(1) Hàm chi được 984-785 hỗ trợ
+
+4.4.4 Bảo toàn dữ liệu
+
+Mạng Modbus chuẩn sử dụng hai biện pháp bảo toàn dữ liệu ở hai mức: kiểm soát khung thông báo và kiểm soát ký tự khung. Đối với hai chế độ truyền ASCII hay RTU, có thể lựa chọn kiểm tra bit chắn/lé cho từng ký tự khung. Hơn thế nữa, cả khung thông báo lại được kiểm soát một lần nữa bằng mã LRC (chế độ ASCII) hoặc mà CRC (chế độ RTU).
+@@@PaddleOCR-VL-1.6/p189_table.txt
+<fcel>Ma<fcel>Tên hàm<fcel>384<fcel>484<fcel>584<fcel>884<fcel>M84<fcel>984<nl><fcel>01<fcel>Read Coil Status<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>02<fcel>Read Input Status<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>03<fcel>Read Holding Registers<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>04<fcel>Read Input Registers<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>05<fcel>Force Single Coil<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>06<fcel>Preset Single Register<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>07<fcel>Read Exception Status<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>08<fcel>Diagnostics<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>09<fcel>Program 484<ecel><fcel>X<ecel><ecel><ecel><ecel><nl><fcel>10<fcel>Poll 484<ecel><fcel>X<ecel><ecel><ecel><ecel><nl><fcel>11<fcel>Fetch Comm. Event Ctr.<fcel>X<ecel><fcel>X<ecel><ecel><fcel>X<nl><fcel>12<fcel>Fetch Comm. Event Log<fcel>X<ecel><fcel>X<ecel><ecel><fcel>X<nl><fcel>13<fcel>Program Controller<fcel>X<ecel><fcel>X<ecel><ecel><fcel>X<nl><fcel>14<fcel>Poll Controller<fcel>X<ecel><fcel>X<ecel><ecel><fcel>X<nl><fcel>15<fcel>Force Multiple Coils<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>16<fcel>Preset Multiple Registers<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>17<fcel>Report Slave ID<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<fcel>X<nl><fcel>18<fcel>Program 884/M84<ecel><ecel><ecel><fcel>X<fcel>X<ecel><nl><fcel>19<fcel>Reset Comm. Link<ecel><ecel><ecel><fcel>X<fcel>X<ecel><nl><fcel>20<fcel>Read General Reference<ecel><ecel><fcel>X<ecel><ecel><fcel>X<nl><fcel>21<fcel>Write General Reference<ecel><ecel><fcel>X<ecel><ecel><fcel>X<nl><fcel>22<fcel>Mask Write 4X Register<ecel><ecel><ecel><ecel><ecel><fcel>(1)<nl><fcel>23<fcel>Read/Write 4X Registers<ecel><ecel><ecel><ecel><ecel><fcel>(1)<nl><fcel>24<fcel>Read FIFO Queue<ecel><ecel><ecel><ecel><ecel><fcel>(1)<nl>
+@@@PaddleOCR-VL-1.6/p20.txt
+20
+Chương 2: Cơ sở kỹ thuật
+
+nhanh, mà quan trọng hơn là phải có phần ứng kịp thời đối với các yêu cầu, tác động bên ngoài. Như vậy, một hệ thống truyền thông có tính năng thời gian thực phải có khả năng truyền tải thông tin một cách tin cậy và kịp thời với yêu cầu của các đối tác truyền thông. Tính năng thời gian thực của một hệ thống điều khiển phần tán phụ thuộc rất nhiều vào hệ thống bus trường được dùng.
+
+Để đảm bảo tính năng thời gian thực, một hệ thống bus phải có những đặc điểm sau đây:
+- Độ nhanh nhạy: Tốc độ truyền thông hữu ích phải đủ nhanh để đáp ứng như cầu trao đổi dữ liệu trong một giải pháp cụ thể.
+- Tính tiền định: Dự đoán trước được về thời gian phân ứng tiêu biểu và thời gian phân ứng chậm nhất với yêu cầu của từng trạm.
+- Độ tín cây, kịp thời: Đảm bảo tổng thời gian cần cho việc vận chuyển dữ liệu một cách tin cậy giữa các trạm nằm trong một khoảng xác định.
+- Tính bền vững: Có khả năng xử lý sự cố một cách thích hợp để không gây hại thêm cho toàn bộ hệ thống.
+
+Rõ ràng, khả năng thỏa mãn yêu cầu về thời gian thực phụ thuộc vào bài toán ứng dụng cụ thể. Một mạng công nghiệp có tính năng thời gian thực không có nghĩa là sẽ thích ứng với mọi ứng dụng đòi hỏi yêu cầu về thời gian thực. Nhiệm vụ của người tích hợp hệ thống là phải lựa chọn và thiết kế một giải pháp thích hợp để thỏa mãn yêu cầu này trên cơ sở phân tích các tính năng kỹ thuật liên quan, dưới điều kiện ràng buộc là giá thành chỉ phí.
+
+2.2 Chế độ truyền tải
+
+Chế độ truyền tải được hiểu là phương thức các bit dữ liệu được chuyển giữa các đối tác truyền thông. Nhin nhận từ các góc độ khác nhau ta có thể phân biệt các chế độ truyền tải như sau:
+- Truyền bit song song hoặc truyền bit nối tiếp
+- Truyền động bộ hoặc không động bộ
+- Truyền một chiều hay đơn công (simplex), hai chiều toàn phần, hai chiều động thời hay song công (duplex, full-duplex) hoặc hai chiều gián đoạn hay bán song công (half-duplex)
+- Truyền tải dài cơ sở, truyền tải dài mang và truyền tải dài rộng.
+@@@PaddleOCR-VL-1.6/p240.txt
+240 Chương 5: Một số vấn đề trong tích hợp hệ thống
+pháp bus hệ thống và bus trường “ăn ý” với nhau, như sẽ trình bày chỉ tiết trong mục 5.2.
+Lựa chọn cơ chế giao tiếp: Cơ chế hối đáp tuần tự, vào/ra tuần hoàn hay không tuần hoàn, chào hàng/đặt hàng, lập lịch hoặc không lập lịch, vào/ra theo sự kiện hoặc thông báo theo yêu cầu.
+Lựa chọn thiết bị: Đánh giá hiệu suất làm việc của các thiết bị trên cơ sở thời gian cấp nhất từ liệu vào/ra, độ rung của chủ kỳ điều khiển và hiệu suất thực hiện thuật toán điều khiển. Khảo sát các đặc tính truyền thông của các thiết bị như tốc độ truyền, cơ chế giao tiếp, kiểu giao tiếp, chứng chỉ tương thích giao thức.
+Thiết kế cấu trúc mạng: Sử dụng cấu trúc mạng thích hợp như đường trực/dường nhánh, mạch vòng, hình sao hoặc cây, đảm bảo được các yêu cầu về số trạm, tốc độ truyền và khoảng cách truyền.
+Chọn cấu hình các bộ nguồn cho mạng: Đánh giá và tính toán công suất các bộ nguồn cấp sao cho phù hợp với số trạm, kiểu thiết bị và cấp nổi/bộ nổi cũng như thỏa mãn các yêu cầu về chống nhiều, chống cháy nổ.
+Đặt cấu hình mạng: Sử dụng các máy tính với phần mềm cấu hình mạng, các công cụ cấu hình chuyên dụng, các công tác và chốt tại thiết bị để đặt địa chỉ, tốc độ truyền, quan hệ giao tiếp,... Đối với nhiều hệ thống, việc đặt cấu hình mạng liên quan trực tiếp tới lập trình ứng dụng.
+Tiếp đất: Nói các đường dây trung tính của nguồn DC cũng như vỏ bọc với đất có trở kháng thấp. Nếu sử dụng nhiều nguồn cấp, chỉ sử dụng đường tiếp đất tại một nguồn, tốt nhất là gần với trung tâm của mạng.
+Chạy thử: Kiểm tra hoạt động truyền thông với nhiều sách lược thử khác nhau, có thể với một số hoặc toàn bộ các thiết bị bặt nguồn. Lưu ý rằng hầu hết các lỗi truyền thông liên quan tới cấp truyền, trở đầu cuối, tiếp đất, nguồn cho mạng, địa chỉ và tốc độ truyền.
+Chấn đoán lối: Lối thiết bị, lối hở mạch, nhiều điện tử, tín hiệu méo hoặc suy giảm có thể nhận biết bằng nhiều phương pháp. Một số lối có thể phát hiện bằng cách tách một phần mạng ra và quan sát phần còn lại. Có thể sử dụng các công cụ chuyên dụng như bus monitor hoặc các máy lập trình với các phần mềm cấu hình mạng để chấn đoán. Phần trình bày trong chương 2 chính là các kiến thức cơ sở quan trọng giúp ích cho việc phân tích và chấn đoán lối.
+@@@PaddleOCR-VL-1.6/p45.txt
+2.4 Kiến trúc giao thức
+45
+một mạng khác có thể qua nhiều đường khác nhau, thời gian, quảng dường vận chuyển và chất lượng đường truyền vì thế cũng khác nhau. Lớp mạng có trách nhiệm tìm đường đi tối ưu (routing) cho việc vận chuyển dữ liệu, giải phóng sự phụ thuộc của các lớp bên trên vào phương thức chuyển giao dữ liệu và công nghệ chuyển mạch dùng để kết nối các hệ thống khác nhau. Tiêu chuẩn tối ưu ở đây hoàn toàn dựa trên yêu cầu của các đối tác, ví dụ yêu cầu về thời gian, quảng đường, về giá thành dịch vụ hay yêu cầu về chất lượng dịch vụ. Việc xây dựng và hủy bỏ các quan hệ liên kết giữa các nút mạng cũng thuộc trách nhiệm của lớp mạng.
+Có thể nhận thấy, lớp mạng không có ý nghĩa đối với một hệ thống truyền thông công nghiệp, bởi ở đây hoặc không có nhu cầu trao đổi dữ liệu giữa hai trạm thuộc hai mạng khác nhau, hoặc việc trao đổi được thực hiện gián tiếp thông qua chương trình ứng dụng (không thuộc lớp nào trong mô hình OSI). Việc thực hiện trao đổi dữ liệu thông qua chương trình ứng dụng xuất phát từ lý do là người sử dụng (lập trình) muốn có sự kiểm soát trực tiếp tới đường đi của một bức điện để đảm bảo tính năng thời gian thực, chứ không muốn phụ thuộc vào thuật toán tìm đường đi tới ưu của các bộ router. Cũng vì vậy, các bộ router thông dụng trong liên kết mạng hoàn toàn không có vai trò gì trong các hệ thống bus trường.
+Lớp liên kết dữ liệu (data link layer)
+Lớp liên kết dữ liệu có trách nhiệm truyền dẫn dữ liệu một cách tin cậy trong qua mối liên kết vật lý, trong đó bao gồm việc điều khiển việc truyền hợp môi trường truyền dẫn và bảo toàn dữ liệu. Lớp liên kết dữ liệu cũng thường được chia thành hai lớp con tương ứng với hai chức năng nói trên: Lớp điều khiển truyền nhập môi trường (medium access control, MAC) và lớp điều khiển liên kết logic (logical link control, LLC). Trong một số hệ thống, lớp liên kết dữ liệu có thể đảm nhiệm thêm các chức năng khác như kiểm soát lưu thông và đồng bộ hóa việc chuyển giao các khung dữ liệu.
+Để thực hiện chức năng bảo toàn dữ liệu, thông tin nhận được từ lớp phía trên được đóng gói thành các bức điện có chiều dài hợp lý (frame). Các khung dữ liệu này chứa các thông tin bổ sung phục vụ mục đích kiểm lỗi, kiểm soát lưu thông và đồng bộ hóa. Lớp liên kết dữ liệu bên phía nhận thông tin sẽ dựa vào các thông tin này để xác định tính chính xác của dữ liệu, sắp xếp các khung lại theo đúng trình tự và khôi phục lại thông tin để chuyển tiếp lên lớp trên nó.
+@@@PaddleOCR-VL-1.6/p58.txt
+58
+Chương 2: Có sở kỹ thuật
+
+được một cách tương đối chắc chắn. Đây chính là một trong những yếu tố thể hiện tính năng thời gian thực của hệ thống.
+
+Phương pháp chủ/tổ có một ưu điểm là việc kết nối mạng các trạm tố đơn giản, đồ tốn kém bởi gần như toàn bộ “tri tuệ” tập trung tại trạm chủ. Một trạm chủ thường lại là một thiết bị điều khiển, vì vậy việc tích hợp thêm chức năng xử lý truyền thông là điều không khó khăn.
+
+Một nước điểm của phương pháp kiểm soát tập trung chủ/tổ là hiệu suất trao đổi thông tin giữa các trạm tổ bị giảm do phải dữ liệu phải di qua khâu trung gian là trạm chủ, dẫn đến giảm hiệu suất sử dụng đường truyền. Nếu hai trạm tổ cần trao đổi một biến dữ liệu đơn giản với nhau (một PLC có thể là trạm tố), thì trong trường hợp xấu nhất thời gian đáp ứng vấn có thể kéo dài tới hơn một chu kỳ bus. Một biện pháp để cải thiện tình huống này là cho phép các trạm tố trao đổi dữ liệu trực tiếp trong một chứng mục được kiểm soát, như Hình 2.21 minh họa. Tình huống ở đây là trạm tố 2 muốn gửi dữ liệu cho trạm tố 1, trong khi trạm tố 2 lại được trạm chủ hỏi tới sau trạm tố 1. Sau khi trạm chủ yêu cầu trạm tố 1 nhận dữ liệu (receive_request) và trạm tố 2 gửi dữ liệu (send_request), trạm tố 2 có thể gửi trực tiếp tới trạm tố 1 (send_data). Nhận được lệnh kết thúc từ trạm tố 2 (send_completed), trạm tố 1 sẽ có trách nhiệm thông báo ngược trở lại trạm chủ (recetve_completed). Như vậy, việc truy nhập đường truyền cũng không bị chồng chéo lên nhau, mà hai trạm tố vẫn trao đổi được dữ liệu nội trong một chu kỳ bus.
+
+Master
+Slave 1
+Slave 2
+1: receive_request
+2: send_request
+3: send_data
+4: send_completed
+5: receive_completed
+
+Hình 2.21: Cái thiện trao đổi dữ liệu giữa hai trạm tố
+@@@PaddleOCR-VL-1.6/p64.txt
+64
+Chương 2: Cơ sở kỹ thuật
+
+Nhược điểm của CSMA/CD là tính bất định của thời gian phân ứng. Các trạm đều bình đẳng như nhau nên quá trình chờ ở một trạm có thể lặp đi lặp lại, không xác định được tương đối chính xác thời gian. Hiệu suất sử dụng đường truyền vì thể cũng thấp. Rõ ràng, nếu như không kết hợp thêm với các kỹ thuật khác thì phương pháp này không thích hợp với các cấp thấp, đòi hỏi trao đổi dữ liệu định kỳ, thời gian thực.
+
+Điều kiện ràng buộc
+
+Khả năng thực hiện phương pháp CSMA/CD bị hạn chế bởi một điều kiện ràng buộc giữa chiều dài dày dặn, tốc độ truyền thông và chiều dài bức điện. Chỉ khi một trạm phát hiện được xung đột xảy ra trong khi bức điện chưa gửi xong mới có khả năng hủy bỏ bức điện (có thể chỉ đơn giản bằng cách không gửi tiếp có hiệu kết thúc). Còn nếu bức điện đã được gửi đi xong rồi mới phát hiện xảy ra xung đột thì đã quá muộn, một trạm khác có thể đã nhận được và xử lý bức điện với nội dung sai lệch.
+
+Trong trường hợp xấu nhất hai trạm cùng gửi thông tin có thể ở hai đầu của dây dẫn, trạm thứ hai chỉ gửi điện trước khi tín hiệu từ trạm thứ nhất tới một chút. Tín hiệu bị xung đột xảy ra ở đây phải mất thêm một khoảng thời gian nữa đúng bằng thời gian lan truyền tín hiệu Tₛ mới quay trở lại tới trạm thứ nhất. Như vậy điều kiện thực hiện phương pháp CSMA/CD là thời gian gửi một bức điện phải lớn hơn hai lần thời gian lan truyền tín hiệu, tức:
+
+(Chiều dài bức điện n / Tốc độ truyền v) > 2Tₛ
+
+<=> n/v > 2l/(0,66*300.000.000),
+
+với l là chiều dài dây dẫn và hệ số k = 0,67
+
+<=> lv < 100.000.000n
+
+Đây chính là điều kiện ràng buộc trong việc nâng cao tổc độ và tăng chiều dài dây dẫn. Ví dụ đối với một mạng Fast Ethernet (100Mbit/s) có chiều dài 100m thì một bức điện không thể ngắn hơn 100 bit. Hệ quả của điều kiện ràng buộc này là hiệu suất truyền thông sẽ rất thấp nếu như dữ liệu cần trao đổi không lớn. Một lần nữa, ta thấy rằng phương pháp này không thích hợp lắm cho các hệ thống mạng cấp thấp.

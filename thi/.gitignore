@@ -1,0 +1,16 @@
+# Trọng số mô hình (~6,4 GB — tải lại bằng: python3 thi/scripts/prepare_assets.py)
+assets/
+
+# Docker image xuất offline (~4,2 GB — đóng gói bằng docker save)
+*.tar
+*.tar.gz
+
+# Notebook thử nghiệm (không đẩy lên GitHub)
+notebooks/
+*.ipynb
+.ipynb_checkpoints/
+
+# Tệp nén tạm & cache Python
+*.zip
+__pycache__/
+*.py[cod]

@@ -1,0 +1,9 @@
+{"query_id": "CDX26R11-C-000002", "seed_id": "CDX26R11-C-000001", "expected_relation": "equivalent", "case": "M01"}
+{"query_id": "CDX26R11-C-000003", "seed_id": "CDX26R11-C-000001", "expected_relation": "equivalent", "case": "M03"}
+{"query_id": "CDX26R11-C-000004", "seed_id": "CDX26R11-C-000001", "expected_relation": "equivalent", "case": "exact_repeat"}
+{"query_id": "CDX26R11-C-000005", "seed_id": "CDX26R11-C-000001", "expected_relation": "not_equivalent", "case": "M12"}
+{"query_id": "CDX26R11-C-000006", "seed_id": "CDX26R11-C-000001", "expected_relation": "not_equivalent", "case": "M13"}
+{"query_id": "CDX26R11-C-000008", "seed_id": "CDX26R11-C-000007", "expected_relation": "not_equivalent", "case": "M11"}
+{"query_id": "CDX26R11-C-000009", "seed_id": "CDX26R11-C-000007", "expected_relation": "not_equivalent", "case": "M18"}
+{"query_id": "CDX26R11-C-000010", "seed_id": null, "expected_relation": null, "case": "novel"}
+{"query_id": "CDX26R11-C-000011", "seed_id": "CDX26R11-C-000007", "expected_relation": "not_equivalent", "case": "M14"}

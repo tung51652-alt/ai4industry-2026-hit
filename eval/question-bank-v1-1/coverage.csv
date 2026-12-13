@@ -1,0 +1,841 @@
+knowledge_id,rule_id,question_format,status,question_ids,reason
+CDX26R11-KU-ASI-COUNT,C01,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,C09,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,D10,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,D13,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,K01,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,K04,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,L3.11,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-COUNT,R22,multiple_choice,pending_review,CDX26R11-Q-000082,Chờ duyệt độc lập
+CDX26R11-KU-ASI-RETRY,D06,single_choice,pending_review,CDX26R11-Q-000081,Chờ duyệt độc lập
+CDX26R11-KU-ASI-RETRY,D08,single_choice,pending_review,CDX26R11-Q-000081,Chờ duyệt độc lập
+CDX26R11-KU-ASI-RETRY,K01,single_choice,pending_review,CDX26R11-Q-000081,Chờ duyệt độc lập
+CDX26R11-KU-ASI-RETRY,K02,single_choice,pending_review,CDX26R11-Q-000081,Chờ duyệt độc lập
+CDX26R11-KU-ASI-RETRY,L1.03,single_choice,pending_review,CDX26R11-Q-000081,Chờ duyệt độc lập
+CDX26R11-KU-ASI-RETRY,R06,single_choice,pending_review,CDX26R11-Q-000081,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,D06,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,D07,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,D09,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,K01,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,K08,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,L5.03,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-ASIC-MEMORY,R06,single_choice,pending_review,CDX26R11-Q-000040,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,D07,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,D09,true_false,pending_review,CDX26R11-Q-000011,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,D14,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,K01,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,K01,true_false,pending_review,CDX26R11-Q-000011,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,K03,true_false,pending_review,CDX26R11-Q-000011,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,K07,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,K09,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,L1.04,true_false,pending_review,CDX26R11-Q-000011,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,L4.09,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,R05,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BASE-ONE,R06,true_false,pending_review,CDX26R11-Q-000011,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,D06,single_choice,pending_review,CDX26R11-Q-000015,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,D08,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,D10,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,K01,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,K01,single_choice,pending_review,CDX26R11-Q-000015,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,K04,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,K08,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,K08,single_choice,pending_review,CDX26R11-Q-000015,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,L2.04,single_choice,pending_review,CDX26R11-Q-000015,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,L5.09,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,R15,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,R15,single_choice,pending_review,CDX26R11-Q-000015,Chờ duyệt độc lập
+CDX26R11-KU-BAUD-CHANGE,R22,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,C01,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000016,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,C03,single_choice,pending_review,CDX26R11-Q-000016,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,C07,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,C09,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,D03,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000016,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,D08,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,D10,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,D10,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000012 CDX26R11-Q-000016 CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,K01,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,K01,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000012 CDX26R11-Q-000016 CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,K04,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,K04,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000012 CDX26R11-Q-000016 CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,K08,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,K09,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,L1.06,single_choice,pending_review,CDX26R11-Q-000012,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,L3.03,single_choice,pending_review,CDX26R11-C-000001 CDX26R11-C-000002 CDX26R11-C-000003 CDX26R11-C-000004 CDX26R11-C-000005 CDX26R11-C-000006 CDX26R11-Q-000016,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,L4.07,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,L5.09,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,M01,single_choice,pending_review,CDX26R11-C-000002,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,M03,single_choice,pending_review,CDX26R11-C-000003,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,M12,single_choice,pending_review,CDX26R11-C-000005,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,M13,single_choice,pending_review,CDX26R11-C-000006,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,R15,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,R22,multiple_choice,pending_review,CDX26R11-Q-000019,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,S14,single_choice,pending_review,CDX26R11-C-000004,Chờ duyệt độc lập
+CDX26R11-KU-BIT-CLOCK,V07,single_choice,pending_review,CDX26R11-Q-000012,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,D06,multiple_choice,pending_review,CDX26R11-Q-000014,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,D07,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,D09,multiple_choice,pending_review,CDX26R11-Q-000014,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,D14,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,K01,multiple_choice,pending_review,CDX26R11-Q-000014,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,K01,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,K02,multiple_choice,pending_review,CDX26R11-Q-000014,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,K07,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,K09,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,L2.08,multiple_choice,pending_review,CDX26R11-Q-000014,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,L4.09,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,R05,single_choice,pending_review,CDX26R11-Q-000018,Chờ duyệt độc lập
+CDX26R11-KU-BROAD-MUX,R22,multiple_choice,pending_review,CDX26R11-Q-000014,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,C08,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,C09,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,D04,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,D10,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,K01,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,K04,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CABLE-DELAY,L3.08,single_choice,pending_review,CDX26R11-Q-000020,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,C07,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,C09,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,D04,multiple_choice,pending_review,CDX26R11-Q-000062,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,D05,multiple_choice,pending_review,CDX26R11-Q-000062,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,D10,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,K01,multiple_choice,pending_review,CDX26R11-Q-000062,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,K01,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,K02,multiple_choice,pending_review,CDX26R11-Q-000062,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,K06,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,K09,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,L2.08,multiple_choice,pending_review,CDX26R11-Q-000062,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,L4.06,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,L4.10,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-ARBITRATION,R22,multiple_choice,pending_review,CDX26R11-Q-000062,Chờ duyệt độc lập
+CDX26R11-KU-CAN-EOF,D02,single_choice,pending_review,CDX26R11-Q-000061,Chờ duyệt độc lập
+CDX26R11-KU-CAN-EOF,D13,single_choice,pending_review,CDX26R11-Q-000061,Chờ duyệt độc lập
+CDX26R11-KU-CAN-EOF,K01,single_choice,pending_review,CDX26R11-Q-000061,Chờ duyệt độc lập
+CDX26R11-KU-CAN-EOF,K03,single_choice,pending_review,CDX26R11-Q-000061,Chờ duyệt độc lập
+CDX26R11-KU-CAN-EOF,L1.02,single_choice,pending_review,CDX26R11-Q-000061,Chờ duyệt độc lập
+CDX26R11-KU-CAN-EOF,R14,single_choice,pending_review,CDX26R11-Q-000061,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,C07,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,C09,single_choice,pending_review,CDX26R11-Q-000063 CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,D10,single_choice,pending_review,CDX26R11-Q-000063 CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,D14,single_choice,pending_review,CDX26R11-Q-000063,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,K01,single_choice,pending_review,CDX26R11-Q-000063 CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,K06,single_choice,pending_review,CDX26R11-Q-000063 CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,K09,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,L3.11,single_choice,pending_review,CDX26R11-Q-000063,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,L4.06,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,L4.10,single_choice,pending_review,CDX26R11-Q-000064,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,V04,single_choice,pending_review,CDX26R11-Q-000063,Chờ duyệt độc lập
+CDX26R11-KU-CAN-TAIL,V09,single_choice,pending_review,CDX26R11-Q-000063,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,D03,single_choice,pending_review,CDX26R11-Q-000041 CDX26R11-Q-000046,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,D13,single_choice,pending_review,CDX26R11-Q-000041 CDX26R11-Q-000046,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,K01,single_choice,pending_review,CDX26R11-Q-000041 CDX26R11-Q-000046,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,K06,single_choice,pending_review,CDX26R11-Q-000041 CDX26R11-Q-000046,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,L1.08,single_choice,pending_review,CDX26R11-Q-000041,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,L3.01,single_choice,pending_review,CDX26R11-Q-000046,Chờ duyệt độc lập
+CDX26R11-KU-COAX-CHART,V06,single_choice,pending_review,CDX26R11-Q-000041 CDX26R11-Q-000046,Chờ duyệt độc lập
+CDX26R11-KU-COMMISSION,D08,true_false,pending_review,CDX26R11-Q-000080,Chờ duyệt độc lập
+CDX26R11-KU-COMMISSION,K01,true_false,pending_review,CDX26R11-Q-000080,Chờ duyệt độc lập
+CDX26R11-KU-COMMISSION,K08,true_false,pending_review,CDX26R11-Q-000080,Chờ duyệt độc lập
+CDX26R11-KU-COMMISSION,L5.03,true_false,pending_review,CDX26R11-Q-000080,Chờ duyệt độc lập
+CDX26R11-KU-COMMISSION,R15,true_false,pending_review,CDX26R11-Q-000080,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,D01,single_choice,pending_review,CDX26R11-Q-000005,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,D06,multiple_choice,pending_review,CDX26R11-Q-000002,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,K01,multiple_choice,pending_review,CDX26R11-Q-000002,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,K01,single_choice,pending_review,CDX26R11-Q-000005,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,K02,multiple_choice,pending_review,CDX26R11-Q-000002,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,K02,single_choice,pending_review,CDX26R11-Q-000005,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,L1.03,multiple_choice,pending_review,CDX26R11-Q-000002,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,L2.03,single_choice,pending_review,CDX26R11-Q-000005,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,R02,single_choice,pending_review,CDX26R11-Q-000005,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-FUNCTION,R22,multiple_choice,pending_review,CDX26R11-Q-000002,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-PHYSICAL,D08,true_false,pending_review,CDX26R11-Q-000004,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-PHYSICAL,K01,true_false,pending_review,CDX26R11-Q-000004,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-PHYSICAL,K08,true_false,pending_review,CDX26R11-Q-000004,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-PHYSICAL,L2.08,true_false,pending_review,CDX26R11-Q-000004,Chờ duyệt độc lập
+CDX26R11-KU-COMPANY-PHYSICAL,R15,true_false,pending_review,CDX26R11-Q-000004,Chờ duyệt độc lập
+CDX26R11-KU-CONFIG-CHOICES,D06,multiple_choice,pending_review,CDX26R11-Q-000079,Chờ duyệt độc lập
+CDX26R11-KU-CONFIG-CHOICES,K01,multiple_choice,pending_review,CDX26R11-Q-000079,Chờ duyệt độc lập
+CDX26R11-KU-CONFIG-CHOICES,K02,multiple_choice,pending_review,CDX26R11-Q-000079,Chờ duyệt độc lập
+CDX26R11-KU-CONFIG-CHOICES,L3.11,multiple_choice,pending_review,CDX26R11-Q-000079,Chờ duyệt độc lập
+CDX26R11-KU-CONFIG-CHOICES,R22,multiple_choice,pending_review,CDX26R11-Q-000079,Chờ duyệt độc lập
+CDX26R11-KU-CONNECTOR-SWITCH,D04,true_false,pending_review,CDX26R11-Q-000044,Chờ duyệt độc lập
+CDX26R11-KU-CONNECTOR-SWITCH,K01,true_false,pending_review,CDX26R11-Q-000044,Chờ duyệt độc lập
+CDX26R11-KU-CONNECTOR-SWITCH,K06,true_false,pending_review,CDX26R11-Q-000044,Chờ duyệt độc lập
+CDX26R11-KU-CONNECTOR-SWITCH,L2.08,true_false,pending_review,CDX26R11-Q-000044,Chờ duyệt độc lập
+CDX26R11-KU-CONNECTOR-SWITCH,V08,true_false,pending_review,CDX26R11-Q-000044,Chờ duyệt độc lập
+CDX26R11-KU-CRC-DEGREE,C01,single_choice,pending_review,CDX26R11-Q-000032,Chờ duyệt độc lập
+CDX26R11-KU-CRC-DEGREE,D10,single_choice,pending_review,CDX26R11-Q-000032,Chờ duyệt độc lập
+CDX26R11-KU-CRC-DEGREE,K01,single_choice,pending_review,CDX26R11-Q-000032,Chờ duyệt độc lập
+CDX26R11-KU-CRC-DEGREE,K04,single_choice,pending_review,CDX26R11-Q-000032,Chờ duyệt độc lập
+CDX26R11-KU-CRC-DEGREE,L3.03,single_choice,pending_review,CDX26R11-Q-000032,Chờ duyệt độc lập
+CDX26R11-KU-CRC-DEGREE,V07,single_choice,pending_review,CDX26R11-Q-000032,Chờ duyệt độc lập
+CDX26R11-KU-CRC-TEST,D12,true_false,pending_review,CDX26R11-Q-000039,Chờ duyệt độc lập
+CDX26R11-KU-CRC-TEST,K01,true_false,pending_review,CDX26R11-Q-000039,Chờ duyệt độc lập
+CDX26R11-KU-CRC-TEST,K08,true_false,pending_review,CDX26R11-Q-000039,Chờ duyệt độc lập
+CDX26R11-KU-CRC-TEST,L5.11,true_false,pending_review,CDX26R11-Q-000039,Chờ duyệt độc lập
+CDX26R11-KU-CRC-TEST,R15,true_false,pending_review,CDX26R11-Q-000039,Chờ duyệt độc lập
+CDX26R11-KU-DESIGN-PHYSICAL,D06,single_choice,pending_review,CDX26R11-Q-000076,Chờ duyệt độc lập
+CDX26R11-KU-DESIGN-PHYSICAL,K01,single_choice,pending_review,CDX26R11-Q-000076,Chờ duyệt độc lập
+CDX26R11-KU-DESIGN-PHYSICAL,K02,single_choice,pending_review,CDX26R11-Q-000076,Chờ duyệt độc lập
+CDX26R11-KU-DESIGN-PHYSICAL,L1.04,single_choice,pending_review,CDX26R11-Q-000076,Chờ duyệt độc lập
+CDX26R11-KU-DESIGN-PHYSICAL,R06,single_choice,pending_review,CDX26R11-Q-000076,Chờ duyệt độc lập
+CDX26R11-KU-DN-ADDRESS-STRUCT,D06,single_choice,pending_review,CDX26R11-Q-000065,Chờ duyệt độc lập
+CDX26R11-KU-DN-ADDRESS-STRUCT,K01,single_choice,pending_review,CDX26R11-Q-000065,Chờ duyệt độc lập
+CDX26R11-KU-DN-ADDRESS-STRUCT,K02,single_choice,pending_review,CDX26R11-Q-000065,Chờ duyệt độc lập
+CDX26R11-KU-DN-ADDRESS-STRUCT,L1.04,single_choice,pending_review,CDX26R11-Q-000065,Chờ duyệt độc lập
+CDX26R11-KU-DN-ADDRESS-STRUCT,R01,single_choice,pending_review,CDX26R11-Q-000065,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,D12,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,D13,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,K01,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,K05,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,L5.12,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,R15,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-ID-TABLE,V02,single_choice,pending_review,CDX26R11-Q-000067,Chờ duyệt độc lập
+CDX26R11-KU-DN-MSG,D09,multiple_choice,pending_review,CDX26R11-Q-000066,Chờ duyệt độc lập
+CDX26R11-KU-DN-MSG,K01,multiple_choice,pending_review,CDX26R11-Q-000066,Chờ duyệt độc lập
+CDX26R11-KU-DN-MSG,K07,multiple_choice,pending_review,CDX26R11-Q-000066,Chờ duyệt độc lập
+CDX26R11-KU-DN-MSG,L2.08,multiple_choice,pending_review,CDX26R11-Q-000066,Chờ duyệt độc lập
+CDX26R11-KU-DN-MSG,R21,multiple_choice,pending_review,CDX26R11-Q-000066,Chờ duyệt độc lập
+CDX26R11-KU-DN-MSG,R22,multiple_choice,pending_review,CDX26R11-Q-000066,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,D06,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,D09,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,K01,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,K07,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,L3.02,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,R21,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-DUPLEX-PATH,R22,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,C08,single_choice,pending_review,CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,D06,single_choice,pending_review,CDX26R11-Q-000089,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,D07,single_choice,pending_review,CDX26R11-Q-000089 CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,D10,single_choice,pending_review,CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,D12,single_choice,pending_review,CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,K01,single_choice,pending_review,CDX26R11-Q-000089 CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,K02,single_choice,pending_review,CDX26R11-Q-000089,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,K04,single_choice,pending_review,CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,L1.04,single_choice,pending_review,CDX26R11-Q-000089,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,L3.06,single_choice,pending_review,CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,R05,single_choice,pending_review,CDX26R11-Q-000094,Chờ duyệt độc lập
+CDX26R11-KU-ECONOMIC,R14,single_choice,pending_review,CDX26R11-Q-000089,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,C01,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,C09,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,D10,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,K01,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,K04,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,L3.03,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-CODE,V07,single_choice,pending_review,CDX26R11-Q-000087,Chờ duyệt độc lập
+CDX26R11-KU-FAST-FIBER,D01,single_choice,pending_review,CDX26R11-Q-000086,Chờ duyệt độc lập
+CDX26R11-KU-FAST-FIBER,D09,single_choice,pending_review,CDX26R11-Q-000086,Chờ duyệt độc lập
+CDX26R11-KU-FAST-FIBER,K01,single_choice,pending_review,CDX26R11-Q-000086,Chờ duyệt độc lập
+CDX26R11-KU-FAST-FIBER,K02,single_choice,pending_review,CDX26R11-Q-000086,Chờ duyệt độc lập
+CDX26R11-KU-FAST-FIBER,L1.04,single_choice,pending_review,CDX26R11-Q-000086,Chờ duyệt độc lập
+CDX26R11-KU-FAST-FIBER,R06,single_choice,pending_review,CDX26R11-Q-000086,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,D09,multiple_choice,pending_review,CDX26R11-Q-000084,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,D14,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,K01,multiple_choice,pending_review,CDX26R11-Q-000084,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,K01,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,K07,multiple_choice,pending_review,CDX26R11-Q-000084,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,K09,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,L2.08,multiple_choice,pending_review,CDX26R11-Q-000084,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,L4.08,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,R18,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,R21,multiple_choice,pending_review,CDX26R11-Q-000084,Chờ duyệt độc lập
+CDX26R11-KU-FF-FAS,R22,multiple_choice,pending_review,CDX26R11-Q-000084,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,D06,single_choice,pending_review,CDX26R11-C-000009 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,D07,single_choice,pending_review,CDX26R11-C-000008,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,D08,single_choice,pending_review,CDX26R11-C-000008,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,D09,single_choice,pending_review,CDX26R11-C-000008 CDX26R11-C-000009 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,D14,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,K01,single_choice,pending_review,CDX26R11-C-000008 CDX26R11-C-000009 CDX26R11-C-000011 CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,K09,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,L2.06,single_choice,pending_review,CDX26R11-C-000008 CDX26R11-C-000009 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,L4.08,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,M11,single_choice,pending_review,CDX26R11-C-000008,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,M14,single_choice,pending_review,CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,M18,single_choice,pending_review,CDX26R11-C-000009,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,R15,single_choice,pending_review,CDX26R11-C-000008 CDX26R11-C-000009 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-LINK-MESSAGES,R18,single_choice,pending_review,CDX26R11-Q-000085,Chờ duyệt độc lập
+CDX26R11-KU-FF-ROLE,D08,true_false,pending_review,CDX26R11-Q-000083,Chờ duyệt độc lập
+CDX26R11-KU-FF-ROLE,K01,true_false,pending_review,CDX26R11-Q-000083,Chờ duyệt độc lập
+CDX26R11-KU-FF-ROLE,K08,true_false,pending_review,CDX26R11-Q-000083,Chờ duyệt độc lập
+CDX26R11-KU-FF-ROLE,L1.03,true_false,pending_review,CDX26R11-Q-000083,Chờ duyệt độc lập
+CDX26R11-KU-FF-ROLE,R06,true_false,pending_review,CDX26R11-Q-000083,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,D06,single_choice,pending_review,CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,D07,single_choice,pending_review,CDX26R11-C-000007 CDX26R11-C-000008,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,D08,single_choice,pending_review,CDX26R11-C-000007 CDX26R11-C-000008,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,D09,single_choice,pending_review,CDX26R11-C-000007 CDX26R11-C-000008 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,K01,single_choice,pending_review,CDX26R11-C-000007 CDX26R11-C-000008 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,L2.06,single_choice,pending_review,CDX26R11-C-000007 CDX26R11-C-000008 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,M11,single_choice,pending_review,CDX26R11-C-000008,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,M14,single_choice,pending_review,CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FF-TOKEN-RETURN,R15,single_choice,pending_review,CDX26R11-C-000007 CDX26R11-C-000008 CDX26R11-C-000011,Chờ duyệt độc lập
+CDX26R11-KU-FIBER-EMI,D04,multiple_choice,pending_review,CDX26R11-Q-000042,Chờ duyệt độc lập
+CDX26R11-KU-FIBER-EMI,D08,multiple_choice,pending_review,CDX26R11-Q-000042,Chờ duyệt độc lập
+CDX26R11-KU-FIBER-EMI,K01,multiple_choice,pending_review,CDX26R11-Q-000042,Chờ duyệt độc lập
+CDX26R11-KU-FIBER-EMI,K02,multiple_choice,pending_review,CDX26R11-Q-000042,Chờ duyệt độc lập
+CDX26R11-KU-FIBER-EMI,L1.03,multiple_choice,pending_review,CDX26R11-Q-000042,Chờ duyệt độc lập
+CDX26R11-KU-FIBER-EMI,R22,multiple_choice,pending_review,CDX26R11-Q-000042,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,D06,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,D07,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,K01,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,K08,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,K09,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,L4.01,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-FIELD-FUNCTION,R18,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,D06,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,D07,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,D08,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,K01,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,K08,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,L5.03,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GATEWAY-PURPOSE,R15,single_choice,pending_review,CDX26R11-Q-000050,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,D04,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,D07,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,D08,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,K01,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,K08,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,L3.06,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-GROUNDING,R15,single_choice,pending_review,CDX26R11-Q-000078,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,C07,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,C09,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,D05,single_choice,pending_review,CDX26R11-Q-000021,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,D10,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,K01,single_choice,pending_review,CDX26R11-Q-000021 CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,K04,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,K06,single_choice,pending_review,CDX26R11-Q-000021,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,K09,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,L1.08,single_choice,pending_review,CDX26R11-Q-000021,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,L4.07,single_choice,pending_review,CDX26R11-Q-000036,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FIELDS,V04,single_choice,pending_review,CDX26R11-Q-000021,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FORMS,D06,single_choice,pending_review,CDX26R11-Q-000026,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FORMS,K01,single_choice,pending_review,CDX26R11-Q-000026,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FORMS,K02,single_choice,pending_review,CDX26R11-Q-000026,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FORMS,L2.03,single_choice,pending_review,CDX26R11-Q-000026,Chờ duyệt độc lập
+CDX26R11-KU-HDLC-FORMS,R02,single_choice,pending_review,CDX26R11-Q-000026,Chờ duyệt độc lập
+CDX26R11-KU-HSE-ADDRESS,D06,single_choice,pending_review,CDX26R11-Q-000088,Chờ duyệt độc lập
+CDX26R11-KU-HSE-ADDRESS,K01,single_choice,pending_review,CDX26R11-Q-000088,Chờ duyệt độc lập
+CDX26R11-KU-HSE-ADDRESS,K02,single_choice,pending_review,CDX26R11-Q-000088,Chờ duyệt độc lập
+CDX26R11-KU-HSE-ADDRESS,L2.03,single_choice,pending_review,CDX26R11-Q-000088,Chờ duyệt độc lập
+CDX26R11-KU-HSE-ADDRESS,R01,single_choice,pending_review,CDX26R11-Q-000088,Chờ duyệt độc lập
+CDX26R11-KU-HUB-SWITCH,D04,multiple_choice,pending_review,CDX26R11-Q-000048,Chờ duyệt độc lập
+CDX26R11-KU-HUB-SWITCH,D06,multiple_choice,pending_review,CDX26R11-Q-000048,Chờ duyệt độc lập
+CDX26R11-KU-HUB-SWITCH,K01,multiple_choice,pending_review,CDX26R11-Q-000048,Chờ duyệt độc lập
+CDX26R11-KU-HUB-SWITCH,K07,multiple_choice,pending_review,CDX26R11-Q-000048,Chờ duyệt độc lập
+CDX26R11-KU-HUB-SWITCH,L3.01,multiple_choice,pending_review,CDX26R11-Q-000048,Chờ duyệt độc lập
+CDX26R11-KU-HUB-SWITCH,R22,multiple_choice,pending_review,CDX26R11-Q-000048,Chờ duyệt độc lập
+CDX26R11-KU-IB-DISTANCE,D13,multiple_choice,pending_review,CDX26R11-Q-000074,Chờ duyệt độc lập
+CDX26R11-KU-IB-DISTANCE,K01,multiple_choice,pending_review,CDX26R11-Q-000074,Chờ duyệt độc lập
+CDX26R11-KU-IB-DISTANCE,K06,multiple_choice,pending_review,CDX26R11-Q-000074,Chờ duyệt độc lập
+CDX26R11-KU-IB-DISTANCE,L3.06,multiple_choice,pending_review,CDX26R11-Q-000074,Chờ duyệt độc lập
+CDX26R11-KU-IB-DISTANCE,R22,multiple_choice,pending_review,CDX26R11-Q-000074,Chờ duyệt độc lập
+CDX26R11-KU-IB-DISTANCE,V03,multiple_choice,pending_review,CDX26R11-Q-000074,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,C07,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,C09,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,D05,single_choice,pending_review,CDX26R11-Q-000072,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,D10,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,K01,single_choice,pending_review,CDX26R11-Q-000072 CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,K06,single_choice,pending_review,CDX26R11-Q-000072 CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,K09,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,L1.08,single_choice,pending_review,CDX26R11-Q-000072,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,L4.06,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,L4.10,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-LAYOUT,V04,single_choice,pending_review,CDX26R11-Q-000072,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,D04,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,D06,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,D08,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,K01,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,K02,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,L2.04,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-RING-FAULT,R02,single_choice,pending_review,CDX26R11-Q-000073,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,C07,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,C09,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,D10,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,K01,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,K06,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,K09,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,L4.06,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IB-SERIAL,L4.10,single_choice,pending_review,CDX26R11-Q-000075,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,D04,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,D06,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,K01,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,K07,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,L2.08,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,R21,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-CONTROL,R22,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-DATA-READING,D14,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-DATA-READING,K01,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-DATA-READING,K09,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-DATA-READING,L4.03,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-DATA-READING,R18,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,D04,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,D06,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,K01,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,K07,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,L2.08,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,R21,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-INTERLOCK,R22,multiple_choice,pending_review,CDX26R11-Q-000092,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-POSITIVE,D06,multiple_choice,pending_review,CDX26R11-Q-000090,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-POSITIVE,K01,multiple_choice,pending_review,CDX26R11-Q-000090,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-POSITIVE,K02,multiple_choice,pending_review,CDX26R11-Q-000090,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-POSITIVE,L1.04,multiple_choice,pending_review,CDX26R11-Q-000090,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-POSITIVE,R22,multiple_choice,pending_review,CDX26R11-Q-000090,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,D06,single_choice,pending_review,CDX26R11-Q-000091,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,D08,single_choice,pending_review,CDX26R11-Q-000091,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,D14,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,K01,single_choice,pending_review,CDX26R11-Q-000091 CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,K08,single_choice,pending_review,CDX26R11-Q-000091,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,K09,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,L2.06,single_choice,pending_review,CDX26R11-Q-000091,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,L4.03,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,R15,single_choice,pending_review,CDX26R11-Q-000091,Chờ duyệt độc lập
+CDX26R11-KU-IEC-STATUS-SCOPE,R18,single_choice,pending_review,CDX26R11-Q-000097,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,D04,single_choice,pending_review,CDX26R11-Q-000001,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,D14,single_choice,pending_review,CDX26R11-Q-000001 CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,K01,single_choice,pending_review,CDX26R11-Q-000001 CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,K02,single_choice,pending_review,CDX26R11-Q-000001,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,K07,single_choice,pending_review,CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,L1.03,single_choice,pending_review,CDX26R11-Q-000001,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,L3.01,single_choice,pending_review,CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,R05,single_choice,pending_review,CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,R06,single_choice,pending_review,CDX26R11-Q-000001,Chờ duyệt độc lập
+CDX26R11-KU-LAN-TRAFFIC,D04,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAN-TRAFFIC,D08,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAN-TRAFFIC,K01,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAN-TRAFFIC,K07,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAN-TRAFFIC,L3.01,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAN-TRAFFIC,R05,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYER-HEADERS,D04,true_false,pending_review,CDX26R11-Q-000022,Chờ duyệt độc lập
+CDX26R11-KU-LAYER-HEADERS,K01,true_false,pending_review,CDX26R11-Q-000022,Chờ duyệt độc lập
+CDX26R11-KU-LAYER-HEADERS,K02,true_false,pending_review,CDX26R11-Q-000022,Chờ duyệt độc lập
+CDX26R11-KU-LAYER-HEADERS,L1.03,true_false,pending_review,CDX26R11-Q-000022,Chờ duyệt độc lập
+CDX26R11-KU-LAYER-HEADERS,R06,true_false,pending_review,CDX26R11-Q-000022,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,D04,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,D08,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,D14,single_choice,pending_review,CDX26R11-Q-000007 CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,K01,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,K01,single_choice,pending_review,CDX26R11-Q-000007 CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,K06,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,K07,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,K07,single_choice,pending_review,CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,K09,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,L3.01,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,L3.01,single_choice,pending_review,CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,L4.06,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,R05,multiple_choice,pending_review,CDX26R11-Q-000006,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,R05,single_choice,pending_review,CDX26R11-Q-000010,Chờ duyệt độc lập
+CDX26R11-KU-LAYERS-AMOUNT,V08,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,D13,single_choice,pending_review,CDX26R11-Q-000003,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,D14,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,K01,single_choice,pending_review,CDX26R11-Q-000003 CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,K06,single_choice,pending_review,CDX26R11-Q-000003 CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,K09,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,L1.08,single_choice,pending_review,CDX26R11-Q-000003,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,L4.06,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,V03,single_choice,pending_review,CDX26R11-Q-000003,Chờ duyệt độc lập
+CDX26R11-KU-LEVELS-COUNT,V08,single_choice,pending_review,CDX26R11-Q-000007,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-II,D05,single_choice,pending_review,CDX26R11-Q-000034,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-II,D13,single_choice,pending_review,CDX26R11-Q-000034,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-II,K01,single_choice,pending_review,CDX26R11-Q-000034,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-II,K06,single_choice,pending_review,CDX26R11-Q-000034,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-II,L3.10,single_choice,pending_review,CDX26R11-Q-000034,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-II,V05,single_choice,pending_review,CDX26R11-Q-000034,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,D07,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,D08,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,D09,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,K01,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,K07,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,K09,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,L4.03,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MANCHESTER-PROPERTIES,R05,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,C07,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,D08,true_false,pending_review,CDX26R11-Q-000068,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,D14,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,K01,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,K01,true_false,pending_review,CDX26R11-Q-000068,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,K08,true_false,pending_review,CDX26R11-Q-000068,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,K09,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,L1.03,true_false,pending_review,CDX26R11-Q-000068,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,L4.10,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,R05,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-BROADCAST,R06,true_false,pending_review,CDX26R11-Q-000068,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,C07,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,D06,single_choice,pending_review,CDX26R11-Q-000069,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,D09,single_choice,pending_review,CDX26R11-Q-000069,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,D14,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,K01,single_choice,pending_review,CDX26R11-Q-000069 CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,K02,single_choice,pending_review,CDX26R11-Q-000069,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,K09,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,L2.05,single_choice,pending_review,CDX26R11-Q-000069,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,L4.10,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,R05,single_choice,pending_review,CDX26R11-Q-000071,Chờ duyệt độc lập
+CDX26R11-KU-MB-ERROR,R15,single_choice,pending_review,CDX26R11-Q-000069,Chờ duyệt độc lập
+CDX26R11-KU-MB-TABLE,D13,multiple_choice,pending_review,CDX26R11-Q-000070,Chờ duyệt độc lập
+CDX26R11-KU-MB-TABLE,K01,multiple_choice,pending_review,CDX26R11-Q-000070,Chờ duyệt độc lập
+CDX26R11-KU-MB-TABLE,K05,multiple_choice,pending_review,CDX26R11-Q-000070,Chờ duyệt độc lập
+CDX26R11-KU-MB-TABLE,L3.11,multiple_choice,pending_review,CDX26R11-Q-000070,Chờ duyệt độc lập
+CDX26R11-KU-MB-TABLE,R22,multiple_choice,pending_review,CDX26R11-Q-000070,Chờ duyệt độc lập
+CDX26R11-KU-MB-TABLE,V02,multiple_choice,pending_review,CDX26R11-Q-000070,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,D01,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,D06,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,K01,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,K02,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,L1.05,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,R01,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-MMS-STANDARD,R22,multiple_choice,pending_review,CDX26R11-Q-000025,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,D07,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,D08,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,D09,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,K01,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,K07,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,K09,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,L4.03,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NRZNOSYNC,R05,single_choice,pending_review,CDX26R11-Q-000037,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,C02,single_choice,pending_review,CDX26R11-Q-000047,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,C07,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,C08,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,D03,single_choice,pending_review,CDX26R11-Q-000047,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,D07,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,D10,single_choice,pending_review,CDX26R11-Q-000047 CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,K01,single_choice,pending_review,CDX26R11-Q-000047 CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,K04,single_choice,pending_review,CDX26R11-Q-000047 CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,K09,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,L3.04,single_choice,pending_review,CDX26R11-Q-000047,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,L4.10,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-NYQUIST-LAW,V07,single_choice,pending_review,CDX26R11-Q-000047,Chờ duyệt độc lập
+CDX26R11-KU-OPC-ACCESS,D08,multiple_choice,pending_review,CDX26R11-Q-000096,Chờ duyệt độc lập
+CDX26R11-KU-OPC-ACCESS,K01,multiple_choice,pending_review,CDX26R11-Q-000096,Chờ duyệt độc lập
+CDX26R11-KU-OPC-ACCESS,K07,multiple_choice,pending_review,CDX26R11-Q-000096,Chờ duyệt độc lập
+CDX26R11-KU-OPC-ACCESS,L3.09,multiple_choice,pending_review,CDX26R11-Q-000096,Chờ duyệt độc lập
+CDX26R11-KU-OPC-ACCESS,R22,multiple_choice,pending_review,CDX26R11-Q-000096,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,C07,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,C08,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,D10,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,D12,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,D14,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,K01,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,K09,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,K10,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTO,L4.10,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTOMATION-TERM,D06,single_choice,pending_review,CDX26R11-C-000010,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTOMATION-TERM,D08,single_choice,pending_review,CDX26R11-C-000010,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTOMATION-TERM,D09,single_choice,pending_review,CDX26R11-C-000010,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTOMATION-TERM,K01,single_choice,pending_review,CDX26R11-C-000010,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTOMATION-TERM,L2.06,single_choice,pending_review,CDX26R11-C-000010,Chờ duyệt độc lập
+CDX26R11-KU-OPC-AUTOMATION-TERM,R15,single_choice,pending_review,CDX26R11-C-000010,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,C07,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,C08,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,D10,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,D12,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,D14,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,K01,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,K09,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,K10,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-CUSTOM,L4.10,single_choice,pending_review,CDX26R11-Q-000098,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,D06,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,D09,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,K01,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,K08,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,K10,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,L5.07,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-FUTURE,R10,single_choice,pending_review,CDX26R11-Q-000099,Chờ duyệt độc lập
+CDX26R11-KU-OPC-IDL,D01,single_choice,pending_review,CDX26R11-Q-000093,Chờ duyệt độc lập
+CDX26R11-KU-OPC-IDL,D06,single_choice,pending_review,CDX26R11-Q-000093,Chờ duyệt độc lập
+CDX26R11-KU-OPC-IDL,K01,single_choice,pending_review,CDX26R11-Q-000093,Chờ duyệt độc lập
+CDX26R11-KU-OPC-IDL,K02,single_choice,pending_review,CDX26R11-Q-000093,Chờ duyệt độc lập
+CDX26R11-KU-OPC-IDL,L2.03,single_choice,pending_review,CDX26R11-Q-000093,Chờ duyệt độc lập
+CDX26R11-KU-OPC-IDL,R03,single_choice,pending_review,CDX26R11-Q-000093,Chờ duyệt độc lập
+CDX26R11-KU-PARALLEL-SYNC,D04,single_choice,pending_review,CDX26R11-Q-000013,Chờ duyệt độc lập
+CDX26R11-KU-PARALLEL-SYNC,D06,single_choice,pending_review,CDX26R11-Q-000013,Chờ duyệt độc lập
+CDX26R11-KU-PARALLEL-SYNC,K01,single_choice,pending_review,CDX26R11-Q-000013,Chờ duyệt độc lập
+CDX26R11-KU-PARALLEL-SYNC,K08,single_choice,pending_review,CDX26R11-Q-000013,Chờ duyệt độc lập
+CDX26R11-KU-PARALLEL-SYNC,L2.04,single_choice,pending_review,CDX26R11-Q-000013,Chờ duyệt độc lập
+CDX26R11-KU-PARALLEL-SYNC,R02,single_choice,pending_review,CDX26R11-Q-000013,Chờ duyệt độc lập
+CDX26R11-KU-PARITY-DETECT,C08,multiple_choice,pending_review,CDX26R11-Q-000033,Chờ duyệt độc lập
+CDX26R11-KU-PARITY-DETECT,D10,multiple_choice,pending_review,CDX26R11-Q-000033,Chờ duyệt độc lập
+CDX26R11-KU-PARITY-DETECT,K01,multiple_choice,pending_review,CDX26R11-Q-000033,Chờ duyệt độc lập
+CDX26R11-KU-PARITY-DETECT,K04,multiple_choice,pending_review,CDX26R11-Q-000033,Chờ duyệt độc lập
+CDX26R11-KU-PARITY-DETECT,L3.08,multiple_choice,pending_review,CDX26R11-Q-000033,Chờ duyệt độc lập
+CDX26R11-KU-PARITY-DETECT,R22,multiple_choice,pending_review,CDX26R11-Q-000033,Chờ duyệt độc lập
+CDX26R11-KU-PC-ADAPTER,D14,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-PC-ADAPTER,K01,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-PC-ADAPTER,K09,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-PC-ADAPTER,L4.01,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-PC-ADAPTER,R18,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-PC-BASED,D08,multiple_choice,pending_review,CDX26R11-Q-000030,Chờ duyệt độc lập
+CDX26R11-KU-PC-BASED,K01,multiple_choice,pending_review,CDX26R11-Q-000030,Chờ duyệt độc lập
+CDX26R11-KU-PC-BASED,K02,multiple_choice,pending_review,CDX26R11-Q-000030,Chờ duyệt độc lập
+CDX26R11-KU-PC-BASED,L2.06,multiple_choice,pending_review,CDX26R11-Q-000030,Chờ duyệt độc lập
+CDX26R11-KU-PC-BASED,R22,multiple_choice,pending_review,CDX26R11-Q-000030,Chờ duyệt độc lập
+CDX26R11-KU-PC-CARD-APP,D06,single_choice,pending_review,CDX26R11-Q-000029,Chờ duyệt độc lập
+CDX26R11-KU-PC-CARD-APP,D08,single_choice,pending_review,CDX26R11-Q-000029,Chờ duyệt độc lập
+CDX26R11-KU-PC-CARD-APP,K01,single_choice,pending_review,CDX26R11-Q-000029,Chờ duyệt độc lập
+CDX26R11-KU-PC-CARD-APP,K08,single_choice,pending_review,CDX26R11-Q-000029,Chờ duyệt độc lập
+CDX26R11-KU-PC-CARD-APP,L2.06,single_choice,pending_review,CDX26R11-Q-000029,Chờ duyệt độc lập
+CDX26R11-KU-PC-CARD-APP,R15,single_choice,pending_review,CDX26R11-Q-000029,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,D06,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,D08,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,K01,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,K08,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,L2.08,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,R15,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PHY-INTERFACE,R22,multiple_choice,pending_review,CDX26R11-Q-000027,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,D07,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,D09,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,D12,single_choice,pending_review,CDX26R11-Q-000059,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,K01,single_choice,pending_review,CDX26R11-Q-000054 CDX26R11-Q-000059,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,K03,single_choice,pending_review,CDX26R11-Q-000059,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,K07,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,L1.02,single_choice,pending_review,CDX26R11-Q-000059,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,L2.06,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,R01,single_choice,pending_review,CDX26R11-Q-000059,Chờ duyệt độc lập
+CDX26R11-KU-PROF-BROADCAST,R04,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,D07,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,D14,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,K01,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,K09,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,L4.06,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,L4.09,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-DXB,V08,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,D05,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,D07,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,K01,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,K08,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,L3.09,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,R15,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-IDLE,V04,single_choice,pending_review,CDX26R11-Q-000055,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,C06,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,C08,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,D07,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,D12,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,D14,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,K01,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,K05,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,K09,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-RANGE,L4.05,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,D07,single_choice,pending_review,CDX26R11-Q-000051 CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,D09,single_choice,pending_review,CDX26R11-Q-000051 CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,K01,single_choice,pending_review,CDX26R11-Q-000051 CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,K02,single_choice,pending_review,CDX26R11-Q-000051,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,K07,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,L1.05,single_choice,pending_review,CDX26R11-Q-000051,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,L2.06,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,R01,single_choice,pending_review,CDX26R11-Q-000051,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SERVICE,R04,single_choice,pending_review,CDX26R11-Q-000054,Chờ duyệt độc lập
+CDX26R11-KU-PROF-STATIONS,D12,multiple_choice,pending_review,CDX26R11-Q-000056,Chờ duyệt độc lập
+CDX26R11-KU-PROF-STATIONS,K01,multiple_choice,pending_review,CDX26R11-Q-000056,Chờ duyệt độc lập
+CDX26R11-KU-PROF-STATIONS,K03,multiple_choice,pending_review,CDX26R11-Q-000056,Chờ duyệt độc lập
+CDX26R11-KU-PROF-STATIONS,L3.09,multiple_choice,pending_review,CDX26R11-Q-000056,Chờ duyệt độc lập
+CDX26R11-KU-PROF-STATIONS,R21,multiple_choice,pending_review,CDX26R11-Q-000056,Chờ duyệt độc lập
+CDX26R11-KU-PROF-STATIONS,R22,multiple_choice,pending_review,CDX26R11-Q-000056,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,D07,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,D07,true_false,pending_review,CDX26R11-Q-000060,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,D09,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,D14,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,K01,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,K01,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,K01,true_false,pending_review,CDX26R11-Q-000060,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,K02,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,K08,true_false,pending_review,CDX26R11-Q-000060,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,K09,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,L2.05,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,L4.06,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,L4.09,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,L5.03,true_false,pending_review,CDX26R11-Q-000060,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,R15,true_false,pending_review,CDX26R11-Q-000060,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,R22,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC,V08,single_choice,pending_review,CDX26R11-Q-000058,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC-RESET,D09,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC-RESET,K01,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC-RESET,K02,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC-RESET,L2.05,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-SYNC-RESET,R22,multiple_choice,pending_review,CDX26R11-Q-000053,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,C06,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,C08,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,D07,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,D12,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,D14,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,K01,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,K05,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,K09,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-TOPO,L4.05,single_choice,pending_review,CDX26R11-Q-000057,Chờ duyệt độc lập
+CDX26R11-KU-PROF-UART-FRAME,D05,single_choice,pending_review,CDX26R11-Q-000052,Chờ duyệt độc lập
+CDX26R11-KU-PROF-UART-FRAME,K01,single_choice,pending_review,CDX26R11-Q-000052,Chờ duyệt độc lập
+CDX26R11-KU-PROF-UART-FRAME,K06,single_choice,pending_review,CDX26R11-Q-000052,Chờ duyệt độc lập
+CDX26R11-KU-PROF-UART-FRAME,L1.08,single_choice,pending_review,CDX26R11-Q-000052,Chờ duyệt độc lập
+CDX26R11-KU-PROF-UART-FRAME,V04,single_choice,pending_review,CDX26R11-Q-000052,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-CHOICE,D08,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-CHOICE,D09,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-CHOICE,K01,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-CHOICE,K08,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-CHOICE,L2.08,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-CHOICE,R22,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,D07,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,D08,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,D08,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,D09,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,D11,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,K01,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,K01,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,K08,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,K08,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,L2.06,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,L2.08,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,R15,single_choice,pending_review,CDX26R11-Q-000043,Chờ duyệt độc lập
+CDX26R11-KU-RADIO-COST,R22,multiple_choice,pending_review,CDX26R11-Q-000045,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,D06,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,D09,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,K01,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,K07,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,L3.02,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,R21,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SERIAL-WIRE,R22,multiple_choice,pending_review,CDX26R11-Q-000017,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,C07,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,C08,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,D07,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,D10,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,K01,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,K04,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,K09,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SHANNON-LAW,L4.10,single_choice,pending_review,CDX26R11-Q-000049,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,D06,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,D07,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,K01,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,K08,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,K09,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,L4.01,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-SYSTEM-PURPOSE,R18,single_choice,pending_review,CDX26R11-Q-000008,Chờ duyệt độc lập
+CDX26R11-KU-TCP-APP,D01,multiple_choice,pending_review,CDX26R11-Q-000023,Chờ duyệt độc lập
+CDX26R11-KU-TCP-APP,K01,multiple_choice,pending_review,CDX26R11-Q-000023,Chờ duyệt độc lập
+CDX26R11-KU-TCP-APP,K02,multiple_choice,pending_review,CDX26R11-Q-000023,Chờ duyệt độc lập
+CDX26R11-KU-TCP-APP,L1.03,multiple_choice,pending_review,CDX26R11-Q-000023,Chờ duyệt độc lập
+CDX26R11-KU-TCP-APP,R01,multiple_choice,pending_review,CDX26R11-Q-000023,Chờ duyệt độc lập
+CDX26R11-KU-TCP-APP,R22,multiple_choice,pending_review,CDX26R11-Q-000023,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,C02,single_choice,pending_review,CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,D03,single_choice,pending_review,CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,D10,single_choice,pending_review,CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,D13,single_choice,pending_review,CDX26R11-Q-000024,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,K01,single_choice,pending_review,CDX26R11-Q-000024 CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,K06,single_choice,pending_review,CDX26R11-Q-000024 CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,L1.08,single_choice,pending_review,CDX26R11-Q-000024,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,L3.04,single_choice,pending_review,CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,V03,single_choice,pending_review,CDX26R11-Q-000024,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-CYCLE,V09,single_choice,pending_review,CDX26R11-Q-000031,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-POLICY,D09,single_choice,pending_review,CDX26R11-Q-000035,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-POLICY,K01,single_choice,pending_review,CDX26R11-Q-000035,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-POLICY,K08,single_choice,pending_review,CDX26R11-Q-000035,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-POLICY,L3.09,single_choice,pending_review,CDX26R11-Q-000035,Chờ duyệt độc lập
+CDX26R11-KU-TDMA-POLICY,R15,single_choice,pending_review,CDX26R11-Q-000035,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,D04,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,D07,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,D08,true_false,pending_review,CDX26R11-Q-000100,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,D12,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,K01,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,K01,true_false,pending_review,CDX26R11-Q-000100,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,K08,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,K08,true_false,pending_review,CDX26R11-Q-000100,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,L3.06,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,L5.01,true_false,pending_review,CDX26R11-Q-000100,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,R15,single_choice,pending_review,CDX26R11-Q-000095,Chờ duyệt độc lập
+CDX26R11-KU-TECHNICAL-DETERMINISM,R15,true_false,pending_review,CDX26R11-Q-000100,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,D06,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,D07,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,D08,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,K01,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,K08,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,L5.03,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-TERMINAL-BUS,R10,single_choice,pending_review,CDX26R11-Q-000009,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,D06,single_choice,pending_review,CDX26R11-Q-000028,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,D14,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,K01,single_choice,pending_review,CDX26R11-Q-000028 CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,K02,single_choice,pending_review,CDX26R11-Q-000028,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,K09,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,L2.03,single_choice,pending_review,CDX26R11-Q-000028,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,L4.01,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,R03,single_choice,pending_review,CDX26R11-Q-000028,Chờ duyệt độc lập
+CDX26R11-KU-UART-CONVERT,R18,single_choice,pending_review,CDX26R11-Q-000038,Chờ duyệt độc lập
+CDX26R11-KU-UPGRADE-RISK,D06,single_choice,pending_review,CDX26R11-Q-000077,Chờ duyệt độc lập
+CDX26R11-KU-UPGRADE-RISK,D09,single_choice,pending_review,CDX26R11-Q-000077,Chờ duyệt độc lập
+CDX26R11-KU-UPGRADE-RISK,K01,single_choice,pending_review,CDX26R11-Q-000077,Chờ duyệt độc lập
+CDX26R11-KU-UPGRADE-RISK,K08,single_choice,pending_review,CDX26R11-Q-000077,Chờ duyệt độc lập
+CDX26R11-KU-UPGRADE-RISK,L2.04,single_choice,pending_review,CDX26R11-Q-000077,Chờ duyệt độc lập
+CDX26R11-KU-UPGRADE-RISK,R02,single_choice,pending_review,CDX26R11-Q-000077,Chờ duyệt độc lập
+CDX26R11-KU-LAN-FLOW,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-COMPANY-FUNCTION,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-COMPANY-PHYSICAL,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-LAN-TRAFFIC,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-SYSTEM-PURPOSE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FIELD-FUNCTION,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-LAYERS-AMOUNT,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-TERMINAL-BUS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-BIT-CLOCK,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-BAUD-CHANGE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-SERIAL-WIRE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PARALLEL-SYNC,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-DUPLEX-PATH,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-BASE-ONE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-BROAD-MUX,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CABLE-DELAY,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-HDLC-FORMS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-LAYER-HEADERS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-TCP-APP,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-MMS-STANDARD,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-TDMA-POLICY,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PARITY-DETECT,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CRC-DEGREE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CRC-TEST,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-NRZNOSYNC,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-MANCHESTER-PROPERTIES,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PHY-INTERFACE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-UART-CONVERT,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PC-CARD-APP,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PC-BASED,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PC-ADAPTER,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-ASIC-MEMORY,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-NYQUIST-LAW,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-SHANNON-LAW,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FIBER-EMI,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-RADIO-COST,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-RADIO-CHOICE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CONNECTOR-SWITCH,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-GATEWAY-PURPOSE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-HUB-SWITCH,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-TOPO,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-STATIONS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-SERVICE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-BROADCAST,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-IDLE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-SYNC,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-PROF-SYNC-RESET,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CAN-EOF,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CAN-RTR,K01,single_choice,missing,,"KU đã ghi nhận, chưa có câu trong pilot"
+CDX26R11-KU-CAN-RTR,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CAN-ARBITRATION,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-DN-ADDRESS-STRUCT,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-DN-MSG,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-MB-BROADCAST,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-MB-ERROR,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IB-SERIAL,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IB-RING-FAULT,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-DESIGN-PHYSICAL,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-UPGRADE-RISK,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-GROUNDING,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-CONFIG-CHOICES,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-COMMISSION,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-ASI-RETRY,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-ASI-COUNT,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FF-ROLE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FF-LINK-MESSAGES,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FF-FAS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FAST-CODE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FAST-FIBER,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-HSE-ADDRESS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-ECONOMIC,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-TECHNICAL-DETERMINISM,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IEC-STATUS-POSITIVE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IEC-STATUS-SCOPE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IEC-DATA-READING,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IEC-CONTROL,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-IEC-INTERLOCK,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-OPC-IDL,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-OPC-ACCESS,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-OPC-CUSTOM,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-OPC-AUTO,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-OPC-FUTURE,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-FF-TOKEN-RETURN,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng
+CDX26R11-KU-OPC-AUTOMATION-TERM,V01,single_choice,not_applicable,,KU này không biểu diễn bằng một ô bảng

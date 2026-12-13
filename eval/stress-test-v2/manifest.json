@@ -1,0 +1,17 @@
+{
+  "schema_version": "stress-test-v2.0",
+  "source_pdf": "docs/btc/Data-AI4I-Hackathon.pdf",
+  "source_pdf_sha256": "2444f815d5a2eb1c6835d25d1c4a2a804261f146bb38c9b7ff45f3d7a3dae627",
+  "count": 30,
+  "by_type": {
+    "single_choice": 12,
+    "multiple_choice": 12,
+    "true_false": 6
+  },
+  "multiple_choice_arity": {
+    "2": 5,
+    "3": 7
+  },
+  "input_sha256": "93955e398256f53e5730cc1c921324dab1d0a6eb19dff8088867b23c5a9f1c93",
+  "gold_sha256": "fc90072bbaecbc1a232594947d099981e15319ab65b2fab0a96187be979a2aec"
+}

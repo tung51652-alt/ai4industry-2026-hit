@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1288" viewBox="0 0 1440 1288" role="img" aria-labelledby="title desc">
+<title id="title">Kiến trúc RAG hiện tại chạy trên Kaggle</title>
+<desc id="desc">Sơ đồ từ kho OCR và chỉ mục BM25 kết hợp embedding qua RRF top 4 đến ba nhánh một đáp án, nhiều đáp án và đúng sai. Nhãn gold chỉ dùng để chấm sau suy luận.</desc>
+<defs>
+  <marker id="arrow-blue" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#4777AF"/></marker>
+  <marker id="arrow-green" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#3C9078"/></marker>
+  <marker id="arrow-purple" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 Z" fill="#9861C5"/></marker>
+</defs>
+<rect width="1440" height="1288" fill="#F4F7FB"/>
+<rect x="0" y="0" width="1440" height="9" fill="#1D56A4"/>
+
+<text x="54" y="72" font-family="Noto Sans,sans-serif" font-size="53" font-weight="750" fill="#112842" text-anchor="start">Kiến trúc RAG hiện tại</text>
+<text x="56" y="110" font-family="Noto Sans,sans-serif" font-size="22" font-weight="400" fill="#395470" text-anchor="start">Lượt chạy Kaggle trên pilot v1.1 · 04/12/2026</text>
+<rect x="39" y="136" width="1362" height="176" rx="22" fill="#E8F4EF"/>
+<text x="58" y="173" font-family="Noto Sans,sans-serif" font-size="25" font-weight="700" fill="#157359" text-anchor="start">Chuẩn bị kho tài liệu</text>
+<text x="1380" y="172" font-family="Noto Sans,sans-serif" font-size="17" font-weight="600" fill="#157359" text-anchor="end">Thực hiện trước khi nhận câu hỏi</text>
+<path d="M 346 245 H 377" fill="none" stroke="#3C9078" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<path d="M 682 245 H 713" fill="none" stroke="#3C9078" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<path d="M 1018 245 H 1049" fill="none" stroke="#3C9078" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<rect x="57" y="190" width="289" height="104" rx="16" fill="#FFFFFF" stroke="#A9CFC0" stroke-width="1.5"/>
+<text x="75" y="221" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#157359" text-anchor="start">PDF sách BTC</text>
+<text x="75" y="248" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Bản scan gốc</text>
+<rect x="377" y="190" width="305" height="104" rx="16" fill="#FFFFFF" stroke="#A9CFC0" stroke-width="1.5"/>
+<text x="395" y="221" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#157359" text-anchor="start">OCR theo trang</text>
+<text x="395" y="248" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Kho đã ghép book_ghep</text>
+<text x="395" y="272" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">256 trang nội dung</text>
+<rect x="713" y="190" width="305" height="104" rx="16" fill="#FFFFFF" stroke="#A9CFC0" stroke-width="1.5"/>
+<text x="731" y="221" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#157359" text-anchor="start">Chuẩn hóa đoạn</text>
+<text x="731" y="248" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Văn bản và bảng theo hàng–cột</text>
+<text x="731" y="272" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">702 đoạn có mã trang PDF</text>
+<rect x="1049" y="190" width="332" height="104" rx="16" fill="#FFFFFF" stroke="#A9CFC0" stroke-width="1.5"/>
+<text x="1067" y="221" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#157359" text-anchor="start">Chỉ mục tài liệu</text>
+<text x="1067" y="248" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Lưu BM25, vector và nội dung đoạn</text>
+<text x="1067" y="272" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Nạp lại khi chữ ký khớp</text>
+<text x="57" y="361" font-family="Noto Sans,sans-serif" font-size="27" font-weight="700" fill="#112842" text-anchor="start">Truy xuất cho mỗi câu</text>
+<path d="M 1215 294 V 334 H 637 V 389" fill="none" stroke="#3C9078" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-green)"/>
+<text x="826" y="325" font-family="Noto Sans,sans-serif" font-size="17" font-weight="600" fill="#157359" text-anchor="start">Nạp chỉ mục</text>
+<path d="M 374 444 H 417" fill="none" stroke="#4777AF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<path d="M 857 444 H 901" fill="none" stroke="#4777AF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<rect x="57" y="389" width="317" height="110" rx="16" fill="#FFFFFF" stroke="#B9CDE3" stroke-width="1.5"/>
+<text x="75" y="420" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#1D56A4" text-anchor="start">Câu hỏi và phương án</text>
+<text x="75" y="447" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Đọc loại câu từ input.jsonl</text>
+<text x="75" y="471" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Ghép câu hỏi và các phương án</text>
+<rect x="417" y="389" width="440" height="110" rx="16" fill="#FFFFFF" stroke="#B9CDE3" stroke-width="1.5"/>
+<text x="435" y="420" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#1D56A4" text-anchor="start">Truy xuất kết hợp</text>
+<text x="435" y="447" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">BM25 theo từ khóa</text>
+<text x="435" y="471" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Vietnamese_Embedding FP16 theo ngữ nghĩa</text>
+<rect x="901" y="389" width="480" height="110" rx="16" fill="#FFFFFF" stroke="#B9CDE3" stroke-width="1.5"/>
+<text x="919" y="420" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#1D56A4" text-anchor="start">RRF chọn 4 đoạn</text>
+<text x="919" y="447" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Gộp thứ hạng của hai bộ truy xuất</text>
+<text x="919" y="471" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Dùng nội dung đoạn, lưu mã trang để đối chiếu</text>
+<path d="M 1141 499 V 533 H 720 V 553" fill="none" stroke="#4777AF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<rect x="469" y="553" width="502" height="68" rx="16" fill="#E5EFFA" stroke="#B9CDE3" stroke-width="1.5"/>
+<text x="720" y="595" font-family="Noto Sans,sans-serif" font-size="24" font-weight="700" fill="#1D56A4" text-anchor="middle">Chọn nhánh theo loại câu hỏi</text>
+<rect x="40" y="665" width="1360" height="386" rx="22" fill="#E9EFF8"/>
+<text x="57" y="707" font-family="Noto Sans,sans-serif" font-size="26" font-weight="700" fill="#112842" text-anchor="start">Suy luận</text>
+<text x="761" y="705" font-family="Noto Sans,sans-serif" font-size="19" font-weight="650" fill="#395470" text-anchor="start">Qwen3.5-4B Q8_0  ·  llama.cpp</text>
+<path d="M 720 621 V 647 H 267 V 727" fill="none" stroke="#4777AF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<path d="M 720 621 V 727" fill="none" stroke="#9861C5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+<path d="M 720 647 H 1173 V 727" fill="none" stroke="#9861C5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+<circle cx="720" cy="647" r="4.2" fill="#9861C5"/>
+<rect x="57" y="727" width="421" height="301" rx="16" fill="#FFFFFF" stroke="#B9CDE3" stroke-width="1.5"/>
+<rect x="58" y="728" width="419" height="63" rx="15" fill="#DCEAF9"/>
+<rect x="58" y="769" width="419" height="22" fill="#DCEAF9"/>
+<text x="76" y="765" font-family="Noto Sans,sans-serif" font-size="25" font-weight="700" fill="#1D56A4" text-anchor="start">Một đáp án</text>
+<text x="461" y="765" font-family="Noto Sans,sans-serif" font-size="15" font-weight="700" fill="#1D56A4" text-anchor="end">NHÁNH CŨ</text>
+<text x="76" y="818" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Thử bộ tính Python</text>
+<text x="76" y="842" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Khớp mẫu và một lựa chọn thì chốt ngay</text>
+<text x="76" y="874" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Nếu bộ tính chưa chốt</text>
+<text x="76" y="898" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Qwen chọn trực tiếp hoặc viết bước tính</text>
+<text x="76" y="930" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Đọc đáp án cuối</text>
+<text x="76" y="954" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Thiếu chữ cái thì lấy điểm A–D</text>
+<rect x="71" y="985" width="393" height="33" rx="8" fill="#EDF5FF"/>
+<text x="267.5" y="1008" font-family="Noto Sans,sans-serif" font-size="18" font-weight="650" fill="#1D56A4" text-anchor="middle">Ví dụ  [&quot;B&quot;]</text>
+<rect x="510" y="727" width="421" height="301" rx="16" fill="#FFFFFF" stroke="#CDB4E8" stroke-width="1.5"/>
+<rect x="511" y="728" width="419" height="63" rx="15" fill="#F2E8FC"/>
+<rect x="511" y="769" width="419" height="22" fill="#F2E8FC"/>
+<text x="529" y="765" font-family="Noto Sans,sans-serif" font-size="25" font-weight="700" fill="#703AA3" text-anchor="start">Nhiều đáp án</text>
+<text x="914" y="765" font-family="Noto Sans,sans-serif" font-size="15" font-weight="700" fill="#703AA3" text-anchor="end">MỚI</text>
+<text x="529" y="818" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Qwen xét từng phương án</text>
+<text x="529" y="842" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Tối đa 320 token cho lượt giải</text>
+<text x="529" y="874" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Đọc tập chữ cái ở dòng cuối</text>
+<text x="529" y="898" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Chấp nhận 2–3 chữ cái khác nhau</text>
+<text x="529" y="930" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Thiếu dòng đáp án hợp lệ</text>
+<text x="529" y="954" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Gọi lại với ràng buộc tập chữ cái</text>
+<rect x="524" y="985" width="393" height="33" rx="8" fill="#F7F0FF"/>
+<text x="720.5" y="1008" font-family="Noto Sans,sans-serif" font-size="18" font-weight="650" fill="#703AA3" text-anchor="middle">Ví dụ  [&quot;A&quot;, &quot;C&quot;]</text>
+<rect x="963" y="727" width="421" height="301" rx="16" fill="#FFFFFF" stroke="#CDB4E8" stroke-width="1.5"/>
+<rect x="964" y="728" width="419" height="63" rx="15" fill="#F2E8FC"/>
+<rect x="964" y="769" width="419" height="22" fill="#F2E8FC"/>
+<text x="982" y="765" font-family="Noto Sans,sans-serif" font-size="25" font-weight="700" fill="#703AA3" text-anchor="start">Đúng / Sai</text>
+<text x="1367" y="765" font-family="Noto Sans,sans-serif" font-size="15" font-weight="700" fill="#703AA3" text-anchor="end">MỚI</text>
+<text x="982" y="818" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Qwen chọn trực tiếp</text>
+<text x="982" y="842" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">Ràng buộc đầu ra chỉ gồm A hoặc B</text>
+<text x="982" y="874" font-family="Noto Sans,sans-serif" font-size="18" font-weight="700" fill="#112842" text-anchor="start">Giữ ánh xạ của đề</text>
+<text x="982" y="898" font-family="Noto Sans,sans-serif" font-size="17" font-weight="400" fill="#395470" text-anchor="start">A là Đúng, B là Sai</text>
+<rect x="977" y="985" width="393" height="33" rx="8" fill="#F7F0FF"/>
+<text x="1173.5" y="1008" font-family="Noto Sans,sans-serif" font-size="18" font-weight="650" fill="#703AA3" text-anchor="middle">Ví dụ  [&quot;A&quot;]</text>
+<path d="M 267 1028 V 1074 H 650 V 1103" fill="none" stroke="#4777AF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)"/>
+<path d="M 720 1028 V 1103" fill="none" stroke="#9861C5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+<path d="M 1173 1028 V 1074 H 790 V 1103" fill="none" stroke="#9861C5" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-purple)"/>
+<rect x="391" y="1103" width="591" height="100" rx="16" fill="#FFFFFF" stroke="#B9CDE3" stroke-width="1.5"/>
+<text x="409" y="1134" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#1D56A4" text-anchor="start">Xuất dự đoán JSONL</text>
+<text x="409" y="1161" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">ID, mảng đáp án, thời gian và đoạn được truy xuất</text>
+<path d="M 982 1153 H 1022" fill="none" stroke="#4777AF" stroke-width="2.6" stroke-linejoin="round" stroke-linecap="round" marker-end="url(#arrow-blue)" stroke-dasharray="6 5"/>
+<rect x="1022" y="1103" width="362" height="100" rx="16" fill="#FFFFFF" stroke="#B9CDE3" stroke-width="1.5"/>
+<text x="1040" y="1134" font-family="Noto Sans,sans-serif" font-size="22" font-weight="700" fill="#1D56A4" text-anchor="start">Chấm sau suy luận</text>
+<text x="1040" y="1161" font-family="Noto Sans,sans-serif" font-size="18" font-weight="400" fill="#395470" text-anchor="start">Đối chiếu đúng tập chữ cái với gold</text>
+<text x="57" y="1244" font-family="Noto Sans,sans-serif" font-size="18" font-weight="500" fill="#395470" text-anchor="start">Gold chỉ vào bước chấm. Cache prompt nằm trong llama.cpp. Chế độ trả lời sớm rồi rà nằm ngoài lượt pilot này.</text>
+</svg>

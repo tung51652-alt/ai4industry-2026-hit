@@ -1,0 +1,21 @@
+{
+  "splits": {
+    "build": 70,
+    "validation": 15,
+    "holdout_candidate": 15,
+    "cache_challenge/seed": 2,
+    "cache_challenge/query": 9
+  },
+  "ku": 96,
+  "verified": 0,
+  "numeric_verified_by_python": 22,
+  "stress_cases": 5,
+  "exact_duplicate_core": 0,
+  "checks": {
+    "label_gate": true,
+    "multiple_choice_exact_set": true,
+    "missing_predictions_in_denominator": true,
+    "source_validation": "author spot-check against original scan and independent fresh OCR",
+    "near_duplicates": "no core lexical candidate at Jaccard >=0.57 on normalized word sets"
+  }
+}

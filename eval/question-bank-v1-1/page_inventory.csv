@@ -1,0 +1,275 @@
+pdf_page,printed_page,section_from_toc,triage_status,ocr_characters,ocr_caption_hits,knowledge_ids
+1,,Front matter,front_matter,0,,
+2,,Front matter,front_matter,0,,
+3,,Front matter,front_matter,0,,
+4,,Front matter,front_matter,0,,
+5,,Front matter,front_matter,0,,
+6,,Front matter,front_matter,0,,
+7,,Front matter,front_matter,0,,
+8,,Front matter,front_matter,0,,
+9,,Front matter,front_matter,0,,
+10,,Front matter,front_matter,0,,
+11,,Front matter,front_matter,0,,
+12,,Front matter,front_matter,0,,
+13,,Front matter,front_matter,0,,
+14,,Front matter,front_matter,0,,
+15,,Front matter,front_matter,0,,
+16,1,1.1,ocr_triage,2407,,
+17,2,1.2,ocr_triage,2218,,
+18,3,1.2,ocr_triage,2455,Hình 7.1 Hình 1.1,
+19,4,1.3,ocr_triage,2318,Hình 1.2,
+20,5,1.3,consulted_for_pilot,2447,,CDX26R11-KU-LEVELS-COUNT CDX26R11-KU-LAYERS-AMOUNT
+21,6,1.3,consulted_for_pilot,2330,,CDX26R11-KU-FIELD-FUNCTION
+22,7,1.3,consulted_for_pilot,3093,,CDX26R11-KU-SYSTEM-PURPOSE CDX26R11-KU-TERMINAL-BUS
+23,8,1.3,consulted_for_pilot,2438,,CDX26R11-KU-LAN-FLOW CDX26R11-KU-COMPANY-FUNCTION CDX26R11-KU-COMPANY-PHYSICAL CDX26R11-KU-LAN-TRAFFIC
+24,9,1.4–1.5,ocr_triage,2781,,
+25,10,1.4–1.5,ocr_triage,1688,,
+26,11,2.1,ocr_triage,1816,Hình 2.1,
+27,12,2.1,ocr_triage,2305,,
+28,13,2.1,ocr_triage,2482,Hình 2.2,
+29,14,2.1,ocr_triage,1632,Hinh 2.2 Hình 2.2,
+30,15,2.1,ocr_triage,2564,Hinh 2.2,
+31,16,2.1,ocr_triage,1960,Hình 2.3 Hinh 2.3 Hình 2.4,
+32,17,2.1,ocr_triage,2745,Hình 2.4,
+33,18,2.1,consulted_for_pilot,2310,,CDX26R11-KU-BIT-CLOCK CDX26R11-KU-BAUD-CHANGE
+34,19,2.1,consulted_for_pilot,2563,,CDX26R11-KU-CABLE-DELAY
+35,20,2.2,ocr_triage,2025,,
+36,21,2.2,consulted_for_pilot,2264,Hình 2.5 Hình 2.6,CDX26R11-KU-SERIAL-WIRE CDX26R11-KU-PARALLEL-SYNC
+37,22,2.2,ocr_triage,1681,Hinh 2.6,
+38,23,2.2,ocr_triage,2192,Hình 2.7,
+39,24,2.2,consulted_for_pilot,2333,,CDX26R11-KU-DUPLEX-PATH CDX26R11-KU-BASE-ONE
+40,25,2.2,consulted_for_pilot,2419,,CDX26R11-KU-BROAD-MUX
+41,26,2.3,ocr_triage,2151,,
+42,27,2.3,ocr_triage,2754,,
+43,28,2.3,ocr_triage,1168,Hinh 2.8,
+44,29,2.3,ocr_triage,2651,,
+45,30,2.3,ocr_triage,1745,Hinh 2.9 Hình 2.9 Hình 2.10,
+46,31,2.3,ocr_triage,1821,Hình 2.10 Hình 2.11 Hinh 2.11,
+47,32,2.3,ocr_triage,1735,"Hình 2,12 Hình 2.13",
+48,33,2.4,ocr_triage,2010,,
+49,34,2.4,ocr_triage,2313,Hình 2.14,
+50,35,2.4,ocr_triage,2343,Hình 2.14,
+51,36,2.4,consulted_for_pilot,2028,,CDX26R11-KU-HDLC-FIELDS CDX26R11-KU-HDLC-FORMS
+52,37,2.4,ocr_triage,2496,,
+53,38,2.4,consulted_for_pilot,2506,Hình 2.15,CDX26R11-KU-LAYER-HEADERS
+54,39,2.4,ocr_triage,2414,Hình 2.15,
+55,40,2.4,ocr_triage,2595,Hình 2.16,
+56,41,2.4,ocr_triage,1803,Hình 2.16,
+57,42,2.4,ocr_triage,2386,,
+58,43,2.4,ocr_triage,3162,,
+59,44,2.4,ocr_triage,2093,,
+60,45,2.4,ocr_triage,3072,,
+61,46,2.4,consulted_for_pilot,2109,Hình 2.17,CDX26R11-KU-PHY-INTERFACE
+62,47,2.4,ocr_triage,2240,Hình 2.17,
+63,48,2.4,consulted_for_pilot,2095,Hình 2.18,CDX26R11-KU-TCP-APP
+64,49,2.4,ocr_triage,1964,Hình 2.18,
+65,50,2.4,consulted_for_pilot,2238,,CDX26R11-KU-MMS-STANDARD
+66,51,2.4,ocr_triage,2716,,
+67,52,2.4,ocr_triage,2004,,
+68,53,2.4,ocr_triage,1983,bảng 2.1 Bảng 2.1,
+69,54,2.5,ocr_triage,2016,,
+70,55,2.5,ocr_triage,3170,,
+71,56,2.5,ocr_triage,1875,Hình 2.19,
+72,57,2.5,ocr_triage,2177,Hinh 2.20,
+73,58,2.5,ocr_triage,1832,Hình 2.21 Hinh 2.27,
+74,59,2.5,consulted_for_pilot,2537,,CDX26R11-KU-TDMA-POLICY CDX26R11-KU-TDMA-CYCLE
+75,60,2.5,ocr_triage,1663,Hình 2.22 Hinh 2.23,
+76,61,2.5,ocr_triage,2617,Hình 2.22,
+77,62,2.5,ocr_triage,1126,Hình 2.24,
+78,63,2.5,ocr_triage,2100,Hình 2.25,
+79,64,2.5,ocr_triage,2012,,
+80,65,2.5,ocr_triage,2045,Hình 2.26,
+81,66,2.6,ocr_triage,1973,,
+82,67,2.6,ocr_triage,2725,,
+83,68,2.6,ocr_triage,2075,,
+84,69,2.6,ocr_triage,2150,,
+85,70,2.6,consulted_for_pilot,2171,,CDX26R11-KU-PARITY-DETECT
+86,71,2.6,ocr_triage,1780,,
+87,72,2.6,ocr_triage,1574,,
+88,73,2.6,consulted_for_pilot,2302,,CDX26R11-KU-CRC-DEGREE CDX26R11-KU-CRC-TEST
+89,74,2.6,ocr_triage,1540,,
+90,75,2.6,ocr_triage,2368,,
+91,76,2.7,ocr_triage,2009,,
+92,77,2.7,ocr_triage,2962,,
+93,78,2.7,consulted_for_pilot,1846,Hình 2.27 Hinh 2.27,CDX26R11-KU-NRZNOSYNC
+94,79,2.7,consulted_for_pilot,2574,Hình 2.27 Hình 2.28 Hinh 2.28,CDX26R11-KU-MANCHESTER-II CDX26R11-KU-MANCHESTER-PROPERTIES
+95,80,2.8,ocr_triage,1834,Hình 2.29,
+96,81,2.8,ocr_triage,2906,,
+97,82,2.8,ocr_triage,1464,Hình 2.30,
+98,83,2.8,ocr_triage,1920,Hình 2.31,
+99,84,2.8,ocr_triage,1389,Hình 2.32 Hinh 2.33,
+100,85,2.8,ocr_triage,2244,Hình 2.34,
+101,86,2.8,ocr_triage,1748,Hình 2.35 Hinh 2.35,
+102,87,2.8,ocr_triage,2052,Hình 2.36 Hình 2.37,
+103,88,2.8,ocr_triage,1518,Hinh 2.36,
+104,89,2.8,ocr_triage,1855,Hinh 2.37 Hình 2.38,
+105,90,2.8,ocr_triage,1542,Hình 2.38 bảng 2.3 Bang 2.3,
+106,91,2.8,ocr_triage,2160,bảng 2.4 Bang 2.4,
+107,92,2.8,ocr_triage,1961,Hình 2.39 Hinh 2.39 Hình 2.40 Hình 2.41,
+108,93,2.8,ocr_triage,1330,Hinh 2.40,
+109,94,2.8,ocr_triage,1890,Hình 2.42 Hinh 2.42 Hình 2.43,
+110,95,2.8,ocr_triage,2144,Hình 2.43 Hình 2.44,
+111,96,2.8,ocr_triage,1685,Hinh 2.44 Hình 2.45,
+112,97,2.8,ocr_triage,2047,Hình 2.45,
+113,98,2.8,ocr_triage,2103,,
+114,99,2.8,ocr_triage,2302,Bang 2.6 Bảng 2.6 bảng 2.7,
+115,100,2.9,ocr_triage,1722,Bảng 2.7,
+116,101,2.9,ocr_triage,992,,
+117,102,3.1,consulted_for_pilot,1798,,CDX26R11-KU-NYQUIST-LAW
+118,103,3.1,consulted_for_pilot,2126,Hình 3.1,CDX26R11-KU-SHANNON-LAW
+119,104,3.1,ocr_triage,2108,Hinh 3.2 Hình 3.2 Hình 3.3,
+120,105,3.1,ocr_triage,2351,Hình 3.3 Bảng 3.1 Bang 3.1 Hình 3.4,
+121,106,3.1,ocr_triage,1463,Hinh 3.4 Hình 3.5,
+122,107,3.1,consulted_for_pilot,2034,Hình 3.6,CDX26R11-KU-COAX-CHART
+123,108,3.1,consulted_for_pilot,1741,Hình 3.7 Hình 3.8,CDX26R11-KU-FIBER-EMI
+124,109,3.1,ocr_triage,2237,Hinh 3.8 Bang 3.2 Hình 3.9 Hình 3.8,
+125,110,3.1,ocr_triage,605,Bảng 3.2 Hinh 3.9,
+126,111,3.1,consulted_for_pilot,2378,,CDX26R11-KU-RADIO-COST CDX26R11-KU-RADIO-CHOICE
+127,112,3.2,ocr_triage,2351,Hình 3.10,
+128,113,3.2,consulted_for_pilot,2162,Hình 3.10 Hình 3.11,CDX26R11-KU-UART-CONVERT
+129,114,3.2,ocr_triage,1371,Hinh 3.11,
+130,115,3.2,ocr_triage,2379,Hình 3.12 Hình 3.13,
+131,116,3.2,ocr_triage,1377,Hình 3.13 Hình 3.14,
+132,117,3.2,ocr_triage,1987,Hinh 3.14 Hình 3.15,
+133,118,3.2,consulted_for_pilot,1859,Hình 3.16,CDX26R11-KU-PC-CARD-APP
+134,119,3.2,consulted_for_pilot,2031,Hình 3.16 Hinh 3.77,CDX26R11-KU-PC-BASED CDX26R11-KU-PC-ADAPTER
+135,120,3.2,ocr_triage,1613,Hình 3.17 Hình 3.18,
+136,121,3.2,ocr_triage,1865,Hình 3.18 Hình 3.19 Hình 3.20 Hinh 3.19,
+137,122,3.2,ocr_triage,1162,"Hình 3.20 Hình
+3.21 Hinh 3.21",
+138,123,3.3,ocr_triage,1659,Hình 3.22 Hinh 3.22,
+139,124,3.3,consulted_for_pilot,2166,,CDX26R11-KU-ASIC-MEMORY
+140,125,3.3,ocr_triage,2810,,
+141,126,3.4,ocr_triage,2202,,
+142,127,3.4,ocr_triage,2257,Hình 3.23 Hinh 3.23,
+143,128,3.4,ocr_triage,1556,Hình 3.24 Hinh 3.24,
+144,129,3.4,ocr_triage,1985,Hình 3.26 Hình 3.25,
+145,130,3.4,ocr_triage,1368,Hình 3.26 Hinh 3.26,
+146,131,3.5,consulted_for_pilot,2178,Hình 3.27 Hinh 3.27,CDX26R11-KU-CONNECTOR-SWITCH CDX26R11-KU-GATEWAY-PURPOSE
+147,132,3.5,consulted_for_pilot,1896,Hình 3.28,CDX26R11-KU-HUB-SWITCH
+148,133,3.6,ocr_triage,2095,Hình 3.28,
+149,134,4.1,ocr_triage,2048,,
+150,135,4.1,ocr_triage,2274,Hình 4.1 Hinh 4.1,
+151,136,4.1,ocr_triage,2177,,
+152,137,4.1,consulted_for_pilot,2493,bang 4.1 Bang 4.1,CDX26R11-KU-PROF-RANGE CDX26R11-KU-PROF-TOPO CDX26R11-KU-PROF-STATIONS
+153,138,4.1,ocr_triage,2318,,
+154,139,4.1,ocr_triage,2433,Hình 4.2,
+155,140,4.1,consulted_for_pilot,2327,Hình 4.3,CDX26R11-KU-PROF-SERVICE CDX26R11-KU-PROF-BROADCAST
+156,141,4.1,ocr_triage,2434,"Hình 4.3 Hình 4,3",
+157,142,4.1,ocr_triage,1566,Bang 4.2,
+158,143,4.1,consulted_for_pilot,2271,Hình 4.4,CDX26R11-KU-PROF-UART-FRAME CDX26R11-KU-PROF-IDLE
+159,144,4.1,ocr_triage,1739,Hinh 4.5,
+160,145,4.1,ocr_triage,2596,,
+161,146,4.1,ocr_triage,2062,bảng 4.3,
+162,147,4.1,ocr_triage,2259,Bang 4.3,
+163,148,4.1,ocr_triage,1214,Hình 4.6 bảng 4.4,
+164,149,4.1,ocr_triage,2367,Bang 4.4,
+165,150,4.1,ocr_triage,2014,,
+166,151,4.1,ocr_triage,2268,,
+167,152,4.1,ocr_triage,2186,,
+168,153,4.1,ocr_triage,2857,Hình 4.7,
+169,154,4.1,ocr_triage,1421,,
+170,155,4.1,consulted_for_pilot,2571,,CDX26R11-KU-PROF-SYNC CDX26R11-KU-PROF-SYNC-RESET
+171,156,4.1,consulted_for_pilot,1723,Hình 4.8,CDX26R11-KU-PROF-DXB
+172,157,4.1,ocr_triage,2711,,
+173,158,4.1,ocr_triage,1347,Hình 4.9 Hinh 4.9,
+174,159,4.1,ocr_triage,2443,Hình 4.9,
+175,160,4.1,ocr_triage,2058,,
+176,161,4.2,ocr_triage,2458,,
+177,162,4.2,ocr_triage,1492,Hinh 4.10,
+178,163,4.2,ocr_triage,2686,,
+179,164,4.2,ocr_triage,2063,,
+180,165,4.2,consulted_for_pilot,2345,Hình 4.11,CDX26R11-KU-CAN-TAIL
+181,166,4.2,consulted_for_pilot,2146,,CDX26R11-KU-CAN-EOF CDX26R11-KU-CAN-RTR
+182,167,4.2,ocr_triage,2149,Hình 4.12,
+183,168,4.2,consulted_for_pilot,1828,Hinh 4.13,CDX26R11-KU-CAN-ARBITRATION
+184,169,4.2,ocr_triage,2092,,
+185,170,4.2,ocr_triage,2069,,
+186,171,4.2,ocr_triage,2798,,
+187,172,4.2,ocr_triage,2432,,
+188,173,4.2,ocr_triage,1673,,
+189,174,4.3,ocr_triage,1876,,
+190,175,4.3,ocr_triage,2652,Hình 4.14,
+191,176,4.3,consulted_for_pilot,999,Hinh 4.14,CDX26R11-KU-DN-ADDRESS-STRUCT
+192,177,4.3,ocr_triage,1279,Hinh 4.15 bảng 4.5,
+193,178,4.3,consulted_for_pilot,1795,Bang 4.5,CDX26R11-KU-DN-MSG CDX26R11-KU-DN-ID-TABLE
+194,179,4.3,ocr_triage,2437,bang 4.6 Bang 4.6,
+195,180,4.3,ocr_triage,1728,bang 4.7 Bảng 4.7,
+196,181,4.3,ocr_triage,1326,,
+197,182,4.4,ocr_triage,2029,,
+198,183,4.4,consulted_for_pilot,2608,Hình 4.16,CDX26R11-KU-MB-BROADCAST
+199,184,4.4,ocr_triage,1295,Hình 4.16,
+200,185,4.4,ocr_triage,2012,,
+201,186,4.4,ocr_triage,2155,Hình 4.17 Hinh 4.17,
+202,187,4.4,ocr_triage,2539,Hình 4.18,
+203,188,4.4,consulted_for_pilot,1848,bảng 4.8,CDX26R11-KU-MB-ERROR
+204,189,4.4,consulted_for_pilot,1771,,CDX26R11-KU-MB-TABLE
+205,190,4.4,ocr_triage,2062,,
+206,191,4.4,ocr_triage,2086,Hình 4.19,
+207,192,4.4,ocr_triage,1792,,
+208,193,4.5,ocr_triage,2655,Hình 4.20,
+209,194,4.5,ocr_triage,1702,Hinh 4.20 Hình 4.21,
+210,195,4.5,consulted_for_pilot,1920,Hinh 4.21,CDX26R11-KU-IB-DISTANCE
+211,196,4.5,consulted_for_pilot,2335,,CDX26R11-KU-IB-RING-FAULT
+212,197,4.5,ocr_triage,2157,Hình 4.22 Hinh 4.22,
+213,198,4.5,ocr_triage,1811,Hình 4.23,
+214,199,4.5,consulted_for_pilot,2609,Hình 4.24,CDX26R11-KU-IB-LAYOUT CDX26R11-KU-IB-SERIAL
+215,200,4.5,ocr_triage,2017,Hinh 4.25,
+216,201,4.5,ocr_triage,2473,,
+217,202,4.5,ocr_triage,1087,,
+218,203,4.6,ocr_triage,2322,Hình 4.26,
+219,204,4.6,ocr_triage,1457,Hinh 4.26,
+220,205,4.6,ocr_triage,1954,Hình 4.27,
+221,206,4.6,ocr_triage,1538,Hinh 4.28,
+222,207,4.6,consulted_for_pilot,2523,Hình 4.29,CDX26R11-KU-ASI-RETRY CDX26R11-KU-ASI-COUNT
+223,208,4.6,ocr_triage,1626,Hình 4.29 Hình 4.30 Hinh 4.30,
+224,209,4.6,ocr_triage,1858,Hình 4.31 Hình 4.30 Hinh 4.31,
+225,210,4.6,ocr_triage,2422,,
+226,211,4.6,ocr_triage,2165,,
+227,212,4.7,ocr_triage,2211,Hình 4.32,
+228,213,4.7,ocr_triage,2303,Hinh 4.32 Bảng 4.9,
+229,214,4.7,ocr_triage,1028,Bảng 4.9 Hình 4.33 Hinh 4.33,
+230,215,4.7,ocr_triage,1889,Hình 4.34,
+231,216,4.7,consulted_for_pilot,2395,"Hình 4.35 Hình
+4,356",CDX26R11-KU-FF-ROLE CDX26R11-KU-FF-LINK-MESSAGES CDX26R11-KU-FF-TOKEN-RETURN
+232,217,4.7,ocr_triage,2012,Hinh 4.35 Hình 4.36,
+233,218,4.7,ocr_triage,1022,Hinh 4.37 Hinh 4.36,
+234,219,4.7,consulted_for_pilot,2341,Hình 4.37,CDX26R11-KU-FF-FAS
+235,220,4.7,ocr_triage,1361,"Hình
+4.38 Hình 4.38",
+236,221,4.7,ocr_triage,2170,Hình 4.39,
+237,222,4.7,ocr_triage,1270,Hinh 4.39,
+238,223,4.7,ocr_triage,1669,Hình 4.40,
+239,224,4.8,ocr_triage,1916,Hình 4.41,
+240,225,4.8,ocr_triage,2534,bảng 4.10 Bang 4.10 Hình 4.42,
+241,226,4.8,ocr_triage,1960,Hinh 4.42,
+242,227,4.8,ocr_triage,2903,,
+243,228,4.8,ocr_triage,2119,Hình 4.43,
+244,229,4.8,ocr_triage,2799,,
+245,230,4.8,ocr_triage,2392,Hình 4.44,
+246,231,4.8,ocr_triage,2358,Hinh 4.44,
+247,232,4.8,ocr_triage,1823,Hình 4.45,
+248,233,4.8,consulted_for_pilot,2639,Bang 4.77,CDX26R11-KU-FAST-CODE
+249,234,4.8,consulted_for_pilot,2076,Hình 4.46,CDX26R11-KU-FAST-FIBER CDX26R11-KU-HSE-ADDRESS
+250,235,4.8,ocr_triage,2418,Hình 4.46 Hình 4.47,
+251,236,4.8,ocr_triage,1474,Hình 4.47 Bảng 4.12,
+252,237,4.8,ocr_triage,1220,Bang 4.12,
+253,238,5.1,consulted_for_pilot,1662,,CDX26R11-KU-DESIGN-PHYSICAL
+254,239,5.1,consulted_for_pilot,2557,,CDX26R11-KU-UPGRADE-RISK
+255,240,5.1,consulted_for_pilot,2367,,CDX26R11-KU-GROUNDING CDX26R11-KU-CONFIG-CHOICES CDX26R11-KU-COMMISSION
+256,241,5.2,ocr_triage,3120,,
+257,242,5.2,ocr_triage,1947,,
+258,243,5.2,ocr_triage,2909,,
+259,244,5.2,ocr_triage,2182,,
+260,245,5.2,consulted_for_pilot,2689,,CDX26R11-KU-ECONOMIC CDX26R11-KU-TECHNICAL-DETERMINISM
+261,246,5.3,consulted_for_pilot,1586,,CDX26R11-KU-IEC-STATUS-POSITIVE
+262,247,5.3,consulted_for_pilot,1016,bang 5.1 bang 5.2 Bang 5.1,CDX26R11-KU-IEC-STATUS-SCOPE
+263,248,5.3,consulted_for_pilot,1552,,CDX26R11-KU-IEC-DATA-READING CDX26R11-KU-IEC-CONTROL
+264,249,5.3,consulted_for_pilot,2561,,CDX26R11-KU-IEC-INTERLOCK
+265,250,5.3,consulted_for_pilot,1901,,CDX26R11-KU-OPC-ACCESS CDX26R11-KU-OPC-FUTURE
+266,251,5.3,consulted_for_pilot,2227,Hình 5.2,CDX26R11-KU-OPC-IDL
+267,252,5.3,consulted_for_pilot,1899,Hình 5.3 Hinh 5.3,CDX26R11-KU-OPC-CUSTOM CDX26R11-KU-OPC-AUTOMATION-TERM
+268,253,5.4,consulted_for_pilot,2788,,CDX26R11-KU-OPC-AUTO
+269,254,5.4,ocr_triage,844,,
+270,255,Glossary,ocr_triage,1762,,
+271,256,Glossary,ocr_triage,1980,,

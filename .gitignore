@@ -1,0 +1,22 @@
+# Trọng số mô hình & Docker image offline (dung lượng lớn)
+thi/assets/
+*.gguf
+*.safetensors
+*.tar
+*.tar.gz
+*.zip
+
+# Tài liệu gốc có bản quyền của BTC (không công khai)
+docs/btc/*.pdf
+Sample-AI4I-Hackathon.docx
+
+# Notebook thử nghiệm (không đẩy lên GitHub)
+thi/notebooks/
+*.ipynb
+.ipynb_checkpoints/
+
+# Python cache & môi trường cục bộ
+__pycache__/
+*.py[cod]
+.venv/
+venv/

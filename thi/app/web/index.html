@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff6ef">
+  <title>HIT · Bàn trả lời AI4Industry</title>
+  <link rel="icon" href="/hit-logo.png" type="image/png">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div class="shell topbar-inner">
+      <div class="brand"><img src="/hit-logo.png" width="42" height="42" alt="CLB Tin học HIT"><span>AI4Industry</span></div>
+      <div class="connection" id="connection" data-state="loading" role="status">
+        <span class="status-dot" aria-hidden="true"></span><span id="connection-text">Đang kết nối</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="shell">
+    <header class="page-header">
+      <h1>Bàn trả lời</h1>
+      <p class="mode-note" id="mode-note" hidden></p>
+    </header>
+    <div class="workspace">
+      <section class="panel editor" aria-labelledby="editor-title">
+        <form id="question-form" novalidate>
+          <div class="panel-header">
+            <h2 id="editor-title">Nhập đề</h2>
+            <button class="button button-quiet" type="button" id="new-question">Câu mới <kbd>Alt N</kbd></button>
+          </div>
+          <div class="question-field">
+            <label for="question">Câu hỏi và phương án</label>
+            <textarea id="question" rows="11" maxlength="17000" autofocus spellcheck="false"
+                      aria-describedby="input-help" placeholder="Gõ hoặc dán nguyên câu hỏi vào đây…"></textarea>
+            <p class="helper" id="input-help">Gõ các phương án trên từng dòng. Giữ nguyên lời dẫn như “Chọn tất cả” hoặc “Đúng hay sai?”.</p>
+          </div>
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <div class="form-footer">
+            <button class="button button-primary" type="submit" id="send-question" disabled><span id="send-label">Gửi đề</span> <kbd>Ctrl ↵</kbd></button>
+            <button class="button button-quiet" type="button" id="fill-example" hidden>Điền câu mẫu</button>
+          </div>
+        </form>
+      </section>
+
+      <aside class="panel result" aria-labelledby="answer-title">
+        <div class="panel-header result-header">
+          <h2 id="answer-title">Đáp án</h2>
+          <button class="button button-quiet copy" type="button" id="copy-answer" disabled>Sao chép</button>
+        </div>
+        <div class="answer-display" id="answer-display" data-state="empty" aria-live="polite">
+          <p class="answer-kind" id="answer-kind" hidden></p>
+          <output id="answer-letters" aria-label="Đáp án">—</output>
+          <p id="answer-detail">Đáp án sẽ hiện ở đây.</p>
+        </div>
+        <dl class="timings">
+          <div><dt>Nhập đề</dt><dd id="typing-time">—</dd></div>
+          <div><dt>Chờ kết quả</dt><dd id="waiting-time">—</dd></div>
+          <div><dt>RAG</dt><dd id="rag-time">—</dd></div>
+        </dl>
+        <p class="sources" id="sources" hidden></p>
+      </aside>
+    </div>
+    <footer class="shortcuts" aria-label="Phím tắt">
+      <span><kbd>Ctrl</kbd> <kbd>Enter</kbd> <span id="send-shortcut">Gửi đề</span></span>
+      <span><kbd>Alt</kbd> <kbd>N</kbd> Câu mới</span>
+    </footer>
+  </main>
+</body>
+</html>
