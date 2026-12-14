@@ -11,6 +11,9 @@ RUN mkdir -p /opt/llama \
  && test -x /usr/local/bin/llama-server
 WORKDIR /app
 ENV PYTHONPATH=/app/tools PYTHONDONTWRITEBYTECODE=1 PYTHONUNBUFFERED=1
+COPY thi/assets/models /assets/models
+COPY thi/assets/gguf-source /assets/gguf-source
+COPY thi/assets/Qwen3.5-4B-Q8_0.gguf /assets/Qwen3.5-4B-Q8_0.gguf
 COPY tools/calc_rag_ab.py tools/calc_rag_rules.py tools/ocr_rag_ab.py tools/rag_cache_eval.py tools/rag_cache_index.py tools/rag_pilot_eval.py tools/rag_exam_policy.py tools/rag_numeric_probe.py /app/tools/
 COPY thi/app/server.py thi/app/live_rag.py thi/app/bridge.py /app/
 COPY thi/app/web /app/web

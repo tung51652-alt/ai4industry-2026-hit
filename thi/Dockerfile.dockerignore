@@ -15,6 +15,11 @@
 !thi/app/bridge.py
 !thi/app/web/
 !thi/app/web/**
+!thi/assets/
+!thi/assets/**
+thi/assets/**/*.partial
+thi/assets/**/*.ranges.json
+thi/assets/**/corpus_index*.zip
 !ocr/
 !ocr/book_ghep.jsonl
 !ocr/structured_cards.jsonl

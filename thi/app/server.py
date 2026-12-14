@@ -201,7 +201,8 @@ class Handler(BaseHTTPRequestHandler):
             self.json_reply(415, {"error": "Dữ liệu phải ở định dạng JSON."})
             return
         origin = self.headers.get("Origin")
-        if origin and origin != f"http://{self.headers.get('Host')}":
+        host = self.headers.get("Host")
+        if origin and origin not in (f"http://{host}", f"https://{host}"):
             self.json_reply(403, {"error": "Yêu cầu phải gửi từ giao diện hiện tại."})
             return
         try:

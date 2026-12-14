@@ -1,0 +1,43 @@
+name: ai4i-hit-9002
+services:
+  ui:
+    image: trantung2006/ai4industry-rag:final
+    pull_policy: missing
+    init: true
+    restart: unless-stopped
+    command: ["python", "/app/server.py", "--host", "0.0.0.0", "--internal-relay"]
+    ports:
+      - "9002:8765"
+    networks: [frontend, offline]
+    depends_on: [rag]
+  rag:
+    image: trantung2006/ai4industry-rag:final
+    pull_policy: missing
+    init: true
+    restart: unless-stopped
+    environment:
+      HF_HUB_OFFLINE: "1"
+      TRANSFORMERS_OFFLINE: "1"
+      HF_HUB_DISABLE_TELEMETRY: "1"
+    volumes:
+      - cache:/cache
+    networks: [offline]
+    deploy:
+      resources:
+        reservations:
+          devices:
+            - driver: nvidia
+              count: 1
+              capabilities: [gpu]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8765/api/ready', timeout=2)"]
+      interval: 10s
+      timeout: 3s
+      retries: 6
+      start_period: 240s
+volumes:
+  cache:
+networks:
+  frontend:
+  offline:
+    internal: true

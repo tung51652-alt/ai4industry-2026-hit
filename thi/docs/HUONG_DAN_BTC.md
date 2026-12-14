@@ -4,19 +4,20 @@ Tài liệu dành cho Ban Tổ chức (BTC) và Ban Giám khảo (BGK) cuộc th
 
 ---
 
-## 1. Thành phần gói nộp (thư mục `thi/`)
+## 1. Thành phần triển khai
 
-Gói triển khai offline nằm trọn trong thư mục `thi/` (tổng dung lượng **~10,6 GB**):
+Hệ thống được đóng gói **trọn gói (all-in-one)** trong Docker image `trantung2006/ai4industry-rag:final` (đã tích hợp sẵn môi trường CUDA 12.8, `llama.cpp b12946`, mã nguồn, dữ liệu OCR 256 trang, 33 thẻ cấu trúc và **cả hai tệp trọng số mô hình** trong `/assets`):
 
-| Tệp / Thư mục | Dung lượng | Vai trò & mã kiểm tra SHA-256 |
-| :--- | ---: | :--- |
-| `ai4industry-rag-image.tar.gz` | 4,2 GB | Docker image `ai4industry-rag:offline` đóng gói sẵn Python 3.13, PyTorch CUDA 12.8, `llama.cpp b12946`, toàn bộ mã nguồn, OCR 256 trang và 33 thẻ cấu trúc.<br>SHA-256: `3bc47f31bf1c9996294cb83cabe36cb75bf5b1ac5bcdaa3b5f7caa9780712c3e` |
-| `compose.yaml` | 1,2 KB | Cấu hình Docker Compose tách 2 container: `ui` (loopback `127.0.0.1:8765`) và `rag` (GPU, mạng nội bộ `internal: true` không kết nối Internet). |
-| `assets/Qwen3.5-4B-Q8_0.gguf` | 4,2 GB | Trọng số LLM sinh đáp án `Qwen3.5-4B` lượng tử hóa `Q8_0`.<br>SHA-256: `1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5` |
-| `assets/models/Vietnamese_Embedding/` | 2,2 GB | Trọng số mô hình nhúng `AITeamVN/Vietnamese_Embedding` (nạp FP16).<br>`model.safetensors` SHA-256: `1f2debafdf03659e8273022a3e902b94deec73cd20c2b7262ab7e21630163f6d` |
-| `assets/models/Qwen3.5-4B/` | ~11 MB | Tokenizer & chat template của `Qwen3.5-4B` (chạy offline). |
-| `docs/HUONG_DAN_BTC.md` | — | Tài liệu hướng dẫn triển khai & sử dụng này. |
-| `docs/Kien_Truc_He_Thong_RAG_Doi_HIT.pdf` | — | Báo cáo kiến trúc hệ thống, kiểm toán tổng tham số ≤ 7B và số liệu đo đạc. |
+| Thành phần | Vai trò & mã kiểm tra SHA-256 |
+| :--- | :--- |
+| `compose.yaml` (gốc repo & `thi/compose.yaml`) | Khởi động 2 container `ai4i-hit-9002`: `ui` mở cổng **`9002`** (`9002:8765`) và `rag` (GPU NVIDIA, mạng nội bộ `internal: true` không kết nối Internet). |
+| Image `trantung2006/ai4industry-rag:final` | Đóng gói đầy đủ môi trường + mã nguồn + dữ liệu + trọng số trong `/assets` để chạy ngay bằng đúng 1 lệnh `docker compose up -d`. |
+| `/assets/Qwen3.5-4B-Q8_0.gguf` (4,2 GB) | Trọng số LLM `Qwen3.5-4B` lượng tử hóa `Q8_0`.<br>SHA-256: `1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5` |
+| `/assets/models/Vietnamese_Embedding/` (2,2 GB) | Trọng số `AITeamVN/Vietnamese_Embedding` (nạp FP16).<br>`model.safetensors` SHA-256: `1f2debafdf03659e8273022a3e902b94deec73cd20c2b7262ab7e21630163f6d` |
+| `/assets/models/Qwen3.5-4B/` (~11 MB) | Tokenizer & chat template của `Qwen3.5-4B` (chạy offline). |
+| `thi/docs/HUONG_DAN_BTC.md` | Tài liệu hướng dẫn triển khai & sử dụng này. |
+| `thi/docs/Kien_Truc_He_Thong_RAG_Doi_HIT.pdf` | Báo cáo kiến trúc hệ thống, kiểm toán tổng tham số ≤ 7B và số liệu đo đạc. |
+| `thi/docs/LICENSES.md` | Danh mục giấy phép mã nguồn mở đầy đủ của mô hình và thư viện. |
 
 ---
 
@@ -45,42 +46,28 @@ Toàn bộ mô hình sử dụng khi suy luận đều là **open-weight**, có 
 
 ---
 
-## 4. Hướng dẫn cài đặt & khởi chạy offline
+## 4. Hướng dẫn cài đặt & khởi chạy (cổng `9002`)
 
-### Cách A: Từ gói USB offline (không cần Internet ngay từ đầu)
+### Cách A: Triển khai nhanh bằng 1 lệnh từ GitHub + Docker Hub (khuyên dùng)
 
-Chép thư mục `thi/` lên máy chủ GPU của BTC (đã ngắt Internet), sau đó thực hiện:
+Image `trantung2006/ai4industry-rag:final` đã đóng gói **trọn bộ** môi trường CUDA 12.8, `llama.cpp`, mã nguồn, dữ liệu OCR, 33 thẻ cấu trúc **và cả hai tệp trọng số mô hình** trong `/assets` (không cần cài Python hay tải thêm tệp rời trên máy chủ):
 
 ```bash
 # Bước 1: Kiểm tra máy nhận GPU NVIDIA
 nvidia-smi
 
-# Bước 2: Nạp Docker image từ tệp nén (chỉ cần chạy 1 lần)
-cd thi
-docker load -i ai4industry-rag-image.tar.gz
-
-# Bước 3: Khởi động hệ thống
+# Bước 2: Clone repo và khởi chạy ngay dịch vụ trên cổng 9002
+git clone https://github.com/tung51652-alt/ai4industry-2026-hit.git
+cd ai4industry-2026-hit
 docker compose up -d
 ```
 
-### Cách B: Từ GitHub + Docker Hub (nếu cài đặt trước khi ngắt mạng)
+*(Sau khi máy đã kéo xong image ở lần đầu, BTC có thể ngắt hoàn toàn Internet — mọi lần `docker compose up -d` tiếp theo đều chạy 100% offline. Có thể chạy `docker compose up -d` ở thư mục gốc repo hoặc trong `thi/`.)*
 
-Image `trantung2006/ai4industry-rag:final` đã đóng gói sẵn môi trường CUDA, `llama.cpp`, mã nguồn, dữ liệu OCR và 33 thẻ cấu trúc. Trên máy chủ GPU (trước khi ngắt mạng):
+### Cách B: Từ tệp nén image ngoại tuyến (không cần Internet ngay từ đầu)
 
 ```bash
-# Bước 1: Clone repo để lấy thi/compose.yaml, script tải trọng số và tài liệu
-git clone https://github.com/tung51652-alt/ai4industry-2026-hit.git
-cd ai4industry-2026-hit
-
-# Bước 2: Kéo image dựng sẵn từ Docker Hub và gắn thẻ khớp compose.yaml
-docker pull trantung2006/ai4industry-rag:final
-docker tag trantung2006/ai4industry-rag:final ai4industry-rag:offline
-
-# Bước 3: Tải trọng số mô hình chuẩn SHA-256 vào thi/assets/
-python3 thi/scripts/prepare_assets.py
-
-# Bước 4: Ngắt hoàn toàn Internet rồi khởi động
-cd thi
+docker load -i thi/ai4industry-rag-image.tar.gz
 docker compose up -d
 ```
 
@@ -93,7 +80,7 @@ docker compose logs -f rag
 - Lần khởi động đầu tiên mất khoảng **1–2 phút** để dựng chỉ mục vào volume `/cache/corpus_index.zip` và chạy 1 câu làm nóng GPU. Các lần khởi động sau chỉ nạp lại cache chỉ mục (~0,08 giây).
 - Kiểm tra nhanh bằng lệnh hoặc trình duyệt:
   ```bash
-  curl -i http://127.0.0.1:8765/api/ready
+  curl -i http://127.0.0.1:9002/api/ready
   ```
   Khi hệ thống trả **HTTP 200** với `"state": "ready"` là đã sẵn sàng thi đấu.
 
@@ -101,15 +88,13 @@ docker compose logs -f rag
 
 ## 5. Cách sử dụng giao diện thi & kết nối từ máy trạm
 
-### 5.1 Mở giao diện nhập đề
-- **Ngồi trực tiếp trên máy chủ GPU:** Mở trình duyệt truy cập `http://127.0.0.1:8765`.
-- **Dùng laptop của đội kết nối sang server GPU của BTC qua SSH:**
-  Trên laptop, chạy 1 lệnh chuyển tiếp cổng (không cần mở firewall trên server BTC):
+### 5.1 Mở giao diện nhập đề (cổng `9002`)
+- **Truy cập trực tiếp trên máy chủ GPU hoặc mạng phòng thi (LAN):** Mở trình duyệt tại `http://<ip-server-btc>:9002` (hoặc `http://127.0.0.1:9002`).
+- **Hoặc kết nối từ laptop của đội qua SSH tunnel:**
   ```bash
-  ssh -N -L 8765:127.0.0.1:8765 <user>@<ip-server-btc>
+  ssh -N -L 9002:127.0.0.1:9002 <user>@<ip-server-btc>
   ```
-  Sau đó mở trình duyệt trên laptop tại `http://127.0.0.1:8765`.
-- **Nếu mở qua mạng LAN phòng thi (không dùng SSH):** Sửa dòng `- "127.0.0.1:8765:8765"` trong `compose.yaml` thành `- "0.0.0.0:8765:8765"` rồi chạy lại `docker compose up -d`.
+  Sau đó mở trình duyệt trên laptop tại `http://127.0.0.1:9002`.
 
 ### 5.2 Thao tác nhập đề
 - Đợi góc giao diện hiển thị trạng thái **GPU sẵn sàng**.
@@ -117,8 +102,8 @@ docker compose logs -f rag
 - Phím tắt: **`Ctrl+Enter`** (hoặc `Cmd+Enter`) để gửi đề; **`Alt+N`** để xóa nhanh và nhập câu mới.
 
 ### 5.3 Giao tiếp HTTP API (nếu BTC chấm tự động)
-- `GET http://127.0.0.1:8765/api/ready` — Trả `200` khi GPU đã sẵn sàng, `503` khi đang khởi động.
-- `POST http://127.0.0.1:8765/api/answer` (`Content-Type: application/json`):
+- `GET http://<ip-server-btc>:9002/api/ready` — Trả `200` khi GPU đã sẵn sàng, `503` khi đang khởi động.
+- `POST http://<ip-server-btc>:9002/api/answer` (`Content-Type: application/json`):
   - Nhập văn bản thô: `{"text": "Câu 1. ...\nA. ...\nB. ...\nC. ...\nD. ..."}`
   - Hoặc JSON có cấu trúc: `{"id": "Q1", "question": "...", "question_type": "single_choice", "options": {"A": "...", "B": "...", "C": "...", "D": "..."}}`
   - Phản hồi JSON gồm `answers` (danh sách chữ cái đã chọn), `answer_texts`, `question_type`, `path`, `pages` (trang PDF căn cứ), `retrieval_ms` và `rag_ms`.

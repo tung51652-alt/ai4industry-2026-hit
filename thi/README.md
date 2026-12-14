@@ -40,28 +40,24 @@ thi/
 
 ---
 
-## Khởi chạy gói thi đấu trên máy chủ GPU
+## Khởi chạy gói thi đấu trên máy chủ GPU (cổng `9002`)
 
-### Cách 1: Cài nhanh từ GitHub + Docker Hub (trước giờ ngắt mạng)
+### Cách 1: Chạy trực tiếp 1 lệnh từ GitHub + Docker Hub (khuyên dùng)
+
+Image `trantung2006/ai4industry-rag:final` đã đóng gói **trọn bộ** môi trường CUDA, `llama.cpp`, mã nguồn, dữ liệu OCR, 33 thẻ cấu trúc **và cả hai tệp trọng số mô hình** trong `/assets`:
 
 ```bash
-# 1. Clone repo để lấy thi/compose.yaml, scripts và docs
+# 1. Clone repo về máy chủ GPU
 git clone https://github.com/tung51652-alt/ai4industry-2026-hit.git
 cd ai4industry-2026-hit
 
-# 2. Kéo Docker image dựng sẵn (đã gồm môi trường, mã nguồn, OCR và 33 thẻ)
-docker pull trantung2006/ai4industry-rag:final
-docker tag trantung2006/ai4industry-rag:final ai4industry-rag:offline
-
-# 3. Tải trọng số chuẩn SHA-256 (~6,4 GB) vào thi/assets/
-python3 thi/scripts/prepare_assets.py
-
-# 4. Ngắt Internet và khởi chạy
-cd thi
+# 2. Khởi chạy dịch vụ trên cổng 9002 (tự kéo image nếu máy chưa có)
 docker compose up -d
 ```
 
-### Cách 2: Cài trực tiếp từ gói USB offline (không cần Internet)
+*(Có thể chạy `docker compose up -d` từ thư mục gốc repo hoặc bên trong thư mục `thi/`. Sau lần tải image đầu tiên, ngắt hoàn toàn Internet hệ thống vẫn chạy 100% offline.)*
+
+### Cách 2: Cài từ tệp image ngoại tuyến (không cần Internet ngay từ đầu)
 
 ```bash
 cd thi
@@ -73,11 +69,11 @@ Theo dõi trạng thái làm nóng GPU và mở giao diện:
 
 ```bash
 docker compose logs -f rag
-curl -i http://127.0.0.1:8765/api/ready
+curl -i http://127.0.0.1:9002/api/ready
 ```
 
-- Mở trực tiếp trên server BTC: `http://127.0.0.1:8765`
-- Hoặc mở từ laptop qua SSH tunnel: `ssh -N -L 8765:127.0.0.1:8765 <user>@<ip-server-btc>` rồi truy cập `http://127.0.0.1:8765`
+- Mở trực tiếp trên server BTC hoặc qua LAN: `http://<ip-server-btc>:9002` (hoặc `http://127.0.0.1:9002`)
+- Hoặc mở từ laptop qua SSH tunnel: `ssh -N -L 9002:127.0.0.1:9002 <user>@<ip-server-btc>` rồi truy cập `http://127.0.0.1:9002`
 - Dừng phiên: `docker compose down`
 
 ## Thao tác nhanh trên giao diện

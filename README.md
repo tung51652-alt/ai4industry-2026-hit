@@ -61,48 +61,41 @@ Báo cáo phân rã chi tiết theo từng dạng câu hỏi (Một đáp án **
 
 ## 4. Hướng dẫn triển khai bằng Docker
 
-### Phương án 1: Tải nhanh từ kho mã & Docker Hub (trước khi ngắt mạng)
+### Phương án 1: Chạy ngay bằng một lệnh (tự kéo image trọn gói từ Docker Hub)
 
-> Image dựng sẵn `trantung2006/ai4industry-rag:final` đã tích hợp đầy đủ môi trường chạy (Python 3.13, CUDA 12.8, `llama.cpp`), mã nguồn ứng dụng và kho dữ liệu đã số hóa. Kho mã này cung cấp tệp cấu hình `thi/compose.yaml`, script tải trọng số `thi/scripts/prepare_assets.py` và bộ tài liệu hướng dẫn; trọng số mô hình (`thi/assets/`, ~6,4 GB) được tải tách biệt để kiểm tra mã băm SHA-256 độc lập.
+> Image dựng sẵn `trantung2006/ai4industry-rag:final` đã đóng gói **trọn bộ** môi trường chạy (Python 3.13, CUDA 12.8, `llama.cpp`), mã nguồn ứng dụng, dữ liệu đã số hóa, 33 thẻ cấu trúc và **cả hai tệp trọng số mô hình** trong `/assets`. Không cần chạy script tải thêm hay cài Python trên máy chủ.
 
 ```bash
 # Bước 1: Sao chép kho mã về máy chủ GPU
 git clone https://github.com/tung51652-alt/ai4industry-2026-hit.git
 cd ai4industry-2026-hit
 
-# Bước 2: Kéo image dựng sẵn và gắn thẻ khớp với cấu hình Compose
-docker pull trantung2006/ai4industry-rag:final
-docker tag trantung2006/ai4industry-rag:final ai4industry-rag:offline
-
-# Bước 3: Tải bộ trọng số chuẩn SHA-256 vào thi/assets/
-python3 thi/scripts/prepare_assets.py
-
-# Bước 4: Ngắt hoàn toàn kết nối mạng và khởi chạy dịch vụ
-cd thi
+# Bước 2: Khởi chạy dịch vụ trên cổng 9002 (tự kéo image nếu máy chưa có)
 docker compose up -d
 ```
 
-### Phương án 2: Khởi chạy trực tiếp từ gói lưu trữ ngoại tuyến (không cần mạng)
+*(Sau khi image đã tải về máy ở lần đầu, có thể ngắt hoàn toàn Internet — mọi lần `docker compose up -d` tiếp theo đều chạy 100% cục bộ.)*
+
+### Phương án 2: Khởi chạy từ tệp image lưu trữ ngoại tuyến (không cần mạng từ đầu)
 
 ```bash
-cd thi
-docker load -i ai4industry-rag-image.tar.gz
+docker load -i thi/ai4industry-rag-image.tar.gz
 docker compose up -d
 ```
 
 ### Truy cập giao diện & dừng dịch vụ
-- Mở trực tiếp trên máy chủ GPU: `http://127.0.0.1:8765`
-- Hoặc mở từ máy trạm qua chuyển tiếp cổng SSH:
+- Mở trực tiếp trên máy chủ GPU hoặc mạng nội bộ: `http://<ip-server>:9002` (hoặc `http://127.0.0.1:9002`)
+- Kiểm tra trạng thái sẵn sàng của GPU: `curl -i http://127.0.0.1:9002/api/ready` (trả `HTTP 200` khi sẵn sàng)
+- Hoặc mở qua chuyển tiếp cổng SSH:
   ```bash
-  ssh -N -L 8765:127.0.0.1:8765 <user>@<ip-server>
+  ssh -N -L 9002:127.0.0.1:9002 <user>@<ip-server>
   ```
 - Dừng dịch vụ và giải phóng bộ nhớ GPU: `docker compose down`
 
-### Tự build lại image từ mã nguồn
+### Tự build lại image trọn gói từ mã nguồn
 ```bash
 python3 thi/scripts/prepare_assets.py
-docker build -t ai4industry-rag:offline -f thi/Dockerfile .
-docker save ai4industry-rag:offline | gzip -1 > thi/ai4industry-rag-image.tar.gz
+docker build -t trantung2006/ai4industry-rag:final -t ai4industry-rag:offline -f thi/Dockerfile .
 ```
 
 ---
