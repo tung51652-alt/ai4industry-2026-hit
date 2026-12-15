@@ -10,7 +10,7 @@ Hệ thống được đóng gói **trọn gói (all-in-one)** trong Docker imag
 
 | Thành phần | Vai trò & mã kiểm tra SHA-256 |
 | :--- | :--- |
-| `compose.yaml` (gốc repo & `thi/compose.yaml`) | Khởi động 2 container `ai4i-hit-9002`: `ui` mở cổng **`9002`** (`9002:8765`) và `rag` (GPU NVIDIA, mạng nội bộ `internal: true` không kết nối Internet). |
+| `compose.yaml` (gốc repo & `thi/compose.yaml`) | Khởi động một service `rag` dùng GPU NVIDIA. Cùng một container phục vụ giao diện và API trên cổng **`9002`** (`9002:8765`) và thực hiện suy luận. |
 | Image `trantung2006/ai4industry-rag:final` | Đóng gói đầy đủ môi trường + mã nguồn + dữ liệu + trọng số trong `/assets` để chạy ngay bằng đúng 1 lệnh `docker compose up -d`. |
 | `/assets/Qwen3.5-4B-Q8_0.gguf` (4,2 GB) | Trọng số LLM `Qwen3.5-4B` lượng tử hóa `Q8_0`.<br>SHA-256: `1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5` |
 | `/assets/models/Vietnamese_Embedding/` (2,2 GB) | Trọng số `AITeamVN/Vietnamese_Embedding` (nạp FP16).<br>`model.safetensors` SHA-256: `1f2debafdf03659e8273022a3e902b94deec73cd20c2b7262ab7e21630163f6d` |
@@ -18,6 +18,8 @@ Hệ thống được đóng gói **trọn gói (all-in-one)** trong Docker imag
 | `thi/docs/HUONG_DAN_BTC.md` | Tài liệu hướng dẫn triển khai & sử dụng này. |
 | `thi/docs/Kien_Truc_He_Thong_RAG_Doi_HIT.pdf` | Báo cáo kiến trúc hệ thống, kiểm toán tổng tham số ≤ 7B và số liệu đo đạc. |
 | `thi/docs/LICENSES.md` | Danh mục giấy phép mã nguồn mở đầy đủ của mô hình và thư viện. |
+
+Báo cáo PDF lưu kiến trúc của bản khóa ngày 13/12. Cấu hình triển khai hiện tại dùng một service theo hướng dẫn này.
 
 ---
 
@@ -33,7 +35,7 @@ Toàn bộ mô hình sử dụng khi suy luận đều là **open-weight**, có 
 | BM25 & Bộ tính Python | Thuật toán thuần CPU | Python | **0** | Tự phát triển |
 | **Tổng tham số suy luận** | **LLM + Embedding** | — | **4.773.506.048 (`4,77B`) ≤ `7,00B`** | **Hợp lệ** |
 
-- **Vận hành offline:** Biến môi trường `HF_HUB_OFFLINE=1`, `TRANSFORMERS_OFFLINE=1`, `HF_HUB_DISABLE_TELEMETRY=1`; container `rag` gắn duy nhất vào mạng Docker nội bộ `offline` (`internal: true`), không có tuyến định tuyến ra Internet.
+- **Vận hành offline.** Docker image chứa sẵn trọng số, tokenizer và dữ liệu. Service bật `HF_HUB_OFFLINE=1`, `TRANSFORMERS_OFFLINE=1` và `HF_HUB_DISABLE_TELEMETRY=1`. Docker dùng mạng bridge mặc định để mở cổng `9002` cho máy trạm. Khi cần cô lập Internet, BTC ngắt đường ra Internet của máy chủ GPU ở cấp mạng phòng thi và giữ kết nối LAN.
 - **Dữ liệu tri thức:** Chỉ sử dụng duy nhất *Giáo trình Mạng truyền thông công nghiệp* (Hoàng Minh Sơn, NXB KH&KT, 2006) do BTC cung cấp (`book_ghep.jsonl` + 33 thẻ cấu trúc đối chiếu từ chính PDF gốc). Không chứa bộ câu hỏi hay đáp án mẫu trong chỉ mục.
 
 ---
@@ -64,10 +66,13 @@ docker compose up -d
 
 *(Sau khi máy đã kéo xong image ở lần đầu, BTC có thể ngắt hoàn toàn Internet — mọi lần `docker compose up -d` tiếp theo đều chạy 100% offline. Có thể chạy `docker compose up -d` ở thư mục gốc repo hoặc trong `thi/`.)*
 
+Nếu máy đã chạy cấu hình hai service, dùng `docker compose up -d --remove-orphans` một lần để dọn container `ui` cũ và giải phóng cổng `9002`.
+
 ### Cách B: Từ tệp nén image ngoại tuyến (không cần Internet ngay từ đầu)
 
 ```bash
 docker load -i thi/ai4industry-rag-image.tar.gz
+docker tag ai4industry-rag:offline trantung2006/ai4industry-rag:final
 docker compose up -d
 ```
 
@@ -112,11 +117,7 @@ docker compose logs -f rag
 
 ## 6. Kiểm tra cô lập mạng & dừng hệ thống
 
-- **Kiểm chứng container `rag` không có Internet:**
-  ```bash
-  docker compose exec rag python -c "import urllib.request; urllib.request.urlopen('https://1.1.1.1', timeout=3)"
-  ```
-  Lệnh trên phải báo lỗi không thể kết nối mạng.
+- **Kiểm tra suy luận offline.** Sau khi ngắt đường ra Internet của máy chủ GPU, đợi `/api/ready` trả HTTP 200 rồi gửi một câu hỏi từ giao diện.
 - **Dừng phiên và giải phóng GPU:**
   ```bash
   docker compose down

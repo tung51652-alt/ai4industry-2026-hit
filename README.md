@@ -8,7 +8,7 @@
 | **Tổng số tham số nạp khi suy luận** | **4,77 tỷ ≤ 7,00 tỷ** (`4.205.751.296` + `567.754.752`) |
 | **Độ chính xác tổng hợp (4 tập · 475 câu · Tesla T4)** | **451 / 475 (94,95%)** — **10/10** bộ mẫu chuẩn, **336/350 (96,0%)** tập mở rộng |
 | **Thời gian phản hồi (tập 350 câu)** | Trung vị **0,96 giây** · 95% câu **≤ 4,23 giây** · **93,1%** đúng trong **≤ 5 giây** |
-| **Môi trường triển khai** | **Hoàn toàn tách mạng** qua Docker Compose (`internal: true`) |
+| **Môi trường triển khai** | **Một service Docker Compose** cho giao diện và RAG. Suy luận offline từ tài nguyên trong image. |
 
 > **Tài liệu vận hành, kiến trúc & pháp lý:**
 > - Hướng dẫn cài đặt và kiểm thử dành cho đơn vị vận hành: [thi/docs/HUONG_DAN_BTC.md](thi/docs/HUONG_DAN_BTC.md)
@@ -76,10 +76,13 @@ docker compose up -d
 
 *(Sau khi image đã tải về máy ở lần đầu, có thể ngắt hoàn toàn Internet — mọi lần `docker compose up -d` tiếp theo đều chạy 100% cục bộ.)*
 
+Nếu máy đã chạy cấu hình hai service, dùng `docker compose up -d --remove-orphans` một lần để dọn container `ui` cũ và giải phóng cổng `9002`.
+
 ### Phương án 2: Khởi chạy từ tệp image lưu trữ ngoại tuyến (không cần mạng từ đầu)
 
 ```bash
 docker load -i thi/ai4industry-rag-image.tar.gz
+docker tag ai4industry-rag:offline trantung2006/ai4industry-rag:final
 docker compose up -d
 ```
 

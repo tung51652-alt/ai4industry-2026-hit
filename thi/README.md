@@ -15,7 +15,7 @@ Hệ thống RAG trả lời trắc nghiệm **Mạng truyền thông công nghi
 ```text
 thi/
 ├── README.md                          # Tổng quan & hướng dẫn nhanh
-├── compose.yaml                       # Docker Compose 2 container (ui + rag cô lập mạng offline)
+├── compose.yaml                       # Một service rag chạy giao diện và suy luận offline
 ├── Dockerfile                         # Build Docker image offline (Python 3.13 + CUDA 12.8 + llama.cpp)
 ├── Dockerfile.dockerignore            # Lọc ngữ cảnh build Docker
 ├── .gitignore                         # Bỏ qua trọng số (>6 GB) & file .tar.gz (>4 GB) khi đẩy GitHub
@@ -62,6 +62,7 @@ docker compose up -d
 ```bash
 cd thi
 docker load -i ai4industry-rag-image.tar.gz
+docker tag ai4industry-rag:offline trantung2006/ai4industry-rag:final
 docker compose up -d
 ```
 

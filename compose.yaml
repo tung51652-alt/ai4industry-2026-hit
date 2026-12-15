@@ -1,27 +1,18 @@
 name: ai4i-hit-9002
 services:
-  ui:
-    image: trantung2006/ai4industry-rag:final
-    pull_policy: missing
-    init: true
-    restart: unless-stopped
-    command: ["python", "/app/server.py", "--host", "0.0.0.0", "--internal-relay"]
-    ports:
-      - "9002:8765"
-    networks: [frontend, offline]
-    depends_on: [rag]
   rag:
     image: trantung2006/ai4industry-rag:final
     pull_policy: missing
     init: true
     restart: unless-stopped
+    ports:
+      - "9002:8765"
     environment:
       HF_HUB_OFFLINE: "1"
       TRANSFORMERS_OFFLINE: "1"
       HF_HUB_DISABLE_TELEMETRY: "1"
     volumes:
       - cache:/cache
-    networks: [offline]
     deploy:
       resources:
         reservations:
@@ -37,7 +28,3 @@ services:
       start_period: 240s
 volumes:
   cache:
-networks:
-  frontend:
-  offline:
-    internal: true
