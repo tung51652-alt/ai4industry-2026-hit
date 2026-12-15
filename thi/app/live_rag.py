@@ -7,6 +7,7 @@ from time import monotonic
 import logging
 import os
 import site
+import subprocess
 
 
 def llama_environment(binary):
@@ -20,6 +21,49 @@ def llama_environment(binary):
     if inherited:
         library_dirs.append(inherited)
     return dict(os.environ, LD_LIBRARY_PATH=":".join(library_dirs))
+
+
+def probe_gpus():
+    """Query visible NVIDIA GPUs via nvidia-smi without creating a CUDA context."""
+    try:
+        out = subprocess.check_output(
+            ["nvidia-smi", "--query-gpu=index,name,memory.free,memory.total", "--format=csv,noheader,nounits"],
+            stderr=subprocess.DEVNULL, text=True, timeout=5,
+        )
+    except Exception:
+        return []
+    gpus = []
+    for line in out.strip().splitlines():
+        parts = [part.strip() for part in line.split(",")]
+        if len(parts) < 4:
+            continue
+        try:
+            gpus.append((int(parts[0]), parts[1], int(float(parts[2])), int(float(parts[3]))))
+        except ValueError:
+            continue
+    return gpus
+
+
+def llama_plans(gpus):
+    """Build ordered (device, ngl, label) launch plans that adapt to shared-GPU VRAM."""
+    if not gpus:
+        return [("none", 0, "CPU (no GPU detected)")]
+    # Use visible order index (0..N-1) for llama.cpp CUDA<pos>, sorted by most free VRAM.
+    ranked = sorted(enumerate(gpus), key=lambda item: item[1][2], reverse=True)
+    cuda_pos, (_, name, free_mb, total_mb) = ranked[0]
+    dev = f"CUDA{cuda_pos}"
+    plans = []
+    if free_mb >= 5600:
+        plans.append((dev, 99, f"{name} ({dev}, ngl=99, free={free_mb}/{total_mb}MB)"))
+        plans.append((dev, 20, f"{name} ({dev}, ngl=20, free={free_mb}/{total_mb}MB)"))
+    elif free_mb >= 1800:
+        ngl = max(6, min(32, int((free_mb - 900) / 145)))
+        plans.append((dev, ngl, f"{name} ({dev}, ngl={ngl}, free={free_mb}/{total_mb}MB)"))
+        if ngl > 8:
+            half = max(4, ngl // 2)
+            plans.append((dev, half, f"{name} ({dev}, ngl={half}, free={free_mb}/{total_mb}MB)"))
+    plans.append(("none", 0, f"CPU fallback ({name} free={free_mb}/{total_mb}MB)"))
+    return plans
 
 
 class LiveRag:
@@ -39,47 +83,91 @@ class LiveRag:
             from rag_cache_index import prepare_index
 
             models = self.args.assets / "models"
-            with TemporaryDirectory(prefix="ai4i-llama-") as directory:
-                runtime = Namespace(
-                    output=Path(directory), server=self.args.llama.resolve(), port=self.args.llama_port,
-                    model=self.args.assets / "Qwen3.5-4B-Q8_0.gguf",
-                    llama_env=llama_environment(self.args.llama.resolve()),
-                )
-                embedding_path, self.embedding, gpu = load_embedding(models)
-                self.args.index.parent.mkdir(parents=True, exist_ok=True)
-                cards = getattr(self.args, "cards", None)
-                if cards is not None and not cards.read_bytes().strip():
-                    cards = None
-                self.baseline_index = None
-                index_path = self.args.index
-                if cards is not None:
-                    self.baseline_index, _ = prepare_index(
-                        self.args.pages, embedding_path, self.embedding, index_path, np
-                    )
-                    index_path = index_path.with_name(index_path.name + ".cards.zip")
-                self.index, status = prepare_index(
-                    self.args.pages, embedding_path, self.embedding, index_path, np, structured_cards=cards,
-                )
-                self.np = np
-                self.tokenizer = AutoTokenizer.from_pretrained(models / "Qwen3.5-4B", local_files_only=True)
-                try:
-                    with llama_server(runtime, "live") as (self.session, self.url, _):
-                        self.state = {"state": "loading", "mode": self.args.mode, "message": "Đang làm nóng GPU."}
-                        self._answer({"id": "warmup", "question": "Địa chỉ gửi đồng loạt trong Modbus RTU là gì?",
-                                      "question_type": "single_choice",
-                                      "options": {"A": "0", "B": "15", "C": "127", "D": "247"}})
-                        self.state = {"state": "ready", "mode": self.args.mode, "gpu": gpu, "index": status,
-                                      "message": "Sẵn sàng nhận đề."}
-                        self.stop.wait()
-                except Exception:
-                    log = runtime.output / "server_live.log"
-                    if log.exists():
-                        logging.error("llama-server log:\n%s", log.read_text(errors="replace")[-3000:])
+            gpus = probe_gpus()
+            best_cuda_pos, best_free_mb = 0, 0
+            if gpus:
+                best_cuda_pos, best_info = max(enumerate(gpus), key=lambda item: item[1][2])
+                best_free_mb = best_info[2]
+
+            # Auto-select embedding device: use GPU FP16 when plenty of VRAM is free (>=7.5GB),
+            # otherwise fall back to CPU (0 MB GPU VRAM) so shared-GPU servers never OOM.
+            embed_pref = os.getenv("AI4I_EMBED_DEVICE", "auto").strip().lower() or "auto"
+            if embed_pref == "auto":
+                target_embed = f"cuda:{best_cuda_pos}" if best_free_mb >= 7500 else "cpu"
+            else:
+                target_embed = embed_pref
+            try:
+                embedding_path, self.embedding, embed_dev_name = load_embedding(models, device=target_embed)
+            except Exception as exc:
+                if target_embed == "cpu":
                     raise
-        except Exception:
+                logging.warning("Embedding on %s failed (%s); falling back to CPU.", target_embed, exc)
+                embedding_path, self.embedding, embed_dev_name = load_embedding(models, device="cpu")
+            logging.info("Embedding loaded on %s (free_vram_before=%dMB)", embed_dev_name, best_free_mb)
+
+            self.args.index.parent.mkdir(parents=True, exist_ok=True)
+            cards = getattr(self.args, "cards", None)
+            if cards is not None and not cards.read_bytes().strip():
+                cards = None
+            self.baseline_index = None
+            index_path = self.args.index
+            if cards is not None:
+                self.baseline_index, _ = prepare_index(
+                    self.args.pages, embedding_path, self.embedding, index_path, np
+                )
+                index_path = index_path.with_name(index_path.name + ".cards.zip")
+            self.index, status = prepare_index(
+                self.args.pages, embedding_path, self.embedding, index_path, np, structured_cards=cards,
+            )
+            self.np = np
+            self.tokenizer = AutoTokenizer.from_pretrained(models / "Qwen3.5-4B", local_files_only=True)
+
+            # Re-probe free VRAM AFTER embedding is loaded so llama-server picks an exact safe ngl.
+            gpus = probe_gpus()
+            plans = llama_plans(gpus)
+            ctx_size = int(os.getenv("AI4I_CTX_SIZE", "4096"))
+            n_parallel = int(os.getenv("AI4I_N_PARALLEL", "1"))
+            last_error = None
+
+            for attempt, (device, ngl, gpu_label) in enumerate(plans, start=1):
+                with TemporaryDirectory(prefix="ai4i-llama-") as directory:
+                    runtime = Namespace(
+                        output=Path(directory),
+                        server=self.args.llama.resolve(),
+                        port=self.args.llama_port,
+                        model=self.args.assets / "Qwen3.5-4B-Q8_0.gguf",
+                        llama_env=llama_environment(self.args.llama.resolve()),
+                        device=device,
+                        n_gpu_layers=ngl,
+                        ctx_size=ctx_size,
+                        n_parallel=n_parallel,
+                    )
+                    logging.info("Starting llama-server attempt %d/%d: %s (c=%d, np=%d)",
+                                 attempt, len(plans), gpu_label, ctx_size, n_parallel)
+                    try:
+                        with llama_server(runtime, "live") as (self.session, self.url, _):
+                            self.state = {"state": "loading", "mode": self.args.mode, "gpu": gpu_label,
+                                          "message": "Đang làm nóng mô hình."}
+                            self._answer({"id": "warmup", "question": "Địa chỉ gửi đồng loạt trong Modbus RTU là gì?",
+                                          "question_type": "single_choice",
+                                          "options": {"A": "0", "B": "15", "C": "127", "D": "247"}})
+                            self.state = {"state": "ready", "mode": self.args.mode, "gpu": gpu_label, "index": status,
+                                          "message": "Sẵn sàng nhận đề."}
+                            self.stop.wait()
+                            return
+                    except Exception as exc:
+                        last_error = exc
+                        log = runtime.output / "server_live.log"
+                        if log.exists():
+                            logging.error("llama-server attempt %d failed (%s). Log tail:\n%s",
+                                          attempt, gpu_label, log.read_text(errors="replace")[-2000:])
+                        else:
+                            logging.exception("llama-server attempt %d failed (%s)", attempt, gpu_label)
+            raise last_error or RuntimeError("Không thể khởi động llama-server với mọi cấu hình GPU/CPU.")
+        except Exception as exc:
             logging.exception("RAG startup failed")
             self.state = {"state": "error", "mode": self.args.mode,
-                          "message": "Khởi động RAG thất bại. Xem log để kiểm tra GPU và tài nguyên."}
+                          "message": f"Khởi động RAG thất bại ({type(exc).__name__}: {exc})."}
 
     def status(self):
         return self.state

@@ -47,17 +47,20 @@ def jsonl(path, rows):
             handle.write(json.dumps(row, ensure_ascii=False) + "\n")
 
 
-def load_embedding(models):
+def load_embedding(models, device="cuda"):
     import torch
     from sentence_transformers import SentenceTransformer
 
+    model = models / "Vietnamese_Embedding"
+    if device == "cpu":
+        embedding = SentenceTransformer(str(model), device="cpu", local_files_only=True)
+        return model, embedding, "CPU"
     if not torch.cuda.is_available():
         raise RuntimeError("Enable a GPU in the Kaggle notebook")
-    model = models / "Vietnamese_Embedding"
     embedding = SentenceTransformer(
-        str(model), device="cuda", model_kwargs={"dtype": torch.float16}, local_files_only=True,
+        str(model), device=device, model_kwargs={"dtype": torch.float16}, local_files_only=True,
     )
-    return model, embedding, torch.cuda.get_device_name(0)
+    return model, embedding, torch.cuda.get_device_name(device)
 
 
 def retrieval(args):
@@ -112,12 +115,19 @@ def llama_server(args, mode):
     import requests
 
     url = f"http://127.0.0.1:{args.port}"
+    ctx_size = str(getattr(args, "ctx_size", 18432))
+    n_parallel = str(getattr(args, "n_parallel", 3))
+    n_gpu_layers = int(getattr(args, "n_gpu_layers", 99))
+    device = "none" if n_gpu_layers <= 0 else str(getattr(args, "device", "CUDA0"))
+    cmd = [
+        str(args.server), "-m", str(args.model),
+        "--device", device, "-ngl", str(max(0, n_gpu_layers)),
+        "-c", ctx_size, "-np", n_parallel,
+        "--host", "127.0.0.1", "--port", str(args.port),
+    ]
     with (args.output / f"server_{mode}.log").open("w", encoding="utf-8") as log, requests.Session() as session:
         started = monotonic()
-        server = subprocess.Popen([
-            str(args.server), "-m", str(args.model), "--device", "CUDA0", "-ngl", "99", "-c", "18432", "-np", "3",
-            "--host", "127.0.0.1", "--port", str(args.port),
-        ], stdout=log, stderr=subprocess.STDOUT, env=getattr(args, "llama_env", None))
+        server = subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT, env=getattr(args, "llama_env", None))
         try:
             for _ in range(120):
                 if server.poll() is not None:
