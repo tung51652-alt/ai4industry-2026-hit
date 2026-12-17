@@ -1,7 +1,7 @@
 name: ai4i-hit-9002
 services:
   rag:
-    image: trantung2006/ai4industry-rag:final
+    image: trantung2006/ai4industry-rag:v2.0
     pull_policy: missing
     init: true
     restart: unless-stopped
