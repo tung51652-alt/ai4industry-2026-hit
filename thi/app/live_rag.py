@@ -109,12 +109,8 @@ class LiveRag:
             cards = getattr(self.args, "cards", None)
             if cards is not None and not cards.read_bytes().strip():
                 cards = None
-            self.baseline_index = None
             index_path = self.args.index
             if cards is not None:
-                self.baseline_index, _ = prepare_index(
-                    self.args.pages, embedding_path, self.embedding, index_path, np
-                )
                 index_path = index_path.with_name(index_path.name + ".cards.zip")
             self.index, status = prepare_index(
                 self.args.pages, embedding_path, self.embedding, index_path, np, structured_cards=cards,
@@ -125,7 +121,7 @@ class LiveRag:
             # Re-probe free VRAM AFTER embedding is loaded so llama-server picks an exact safe ngl.
             gpus = probe_gpus()
             plans = llama_plans(gpus)
-            ctx_size = int(os.getenv("AI4I_CTX_SIZE", "4096"))
+            ctx_size = int(os.getenv("AI4I_CTX_SIZE", "6144"))
             n_parallel = int(os.getenv("AI4I_N_PARALLEL", "1"))
             last_error = None
 
@@ -183,18 +179,12 @@ class LiveRag:
             self.query_lock.release()
 
     def _answer(self, item):
-        from rag_cache_eval import CONTEXT_LIMIT, fit_context_budget
         from rag_exam_policy import answer_exam_item
         from requests import Timeout
 
         started = monotonic()
         deadline = started + 82
-        if self.baseline_index is None:
-            contexts = self.index.query(item, self.embedding, self.np)
-        else:
-            baseline = self.baseline_index.query(item, self.embedding, self.np, limit=CONTEXT_LIMIT)
-            ranked = self.index.query(item, self.embedding, self.np, limit=CONTEXT_LIMIT)
-            contexts = fit_context_budget(ranked, baseline, self.tokenizer)
+        contexts = self.index.query_v2(item, self.embedding, self.np, limit=6, char_cap=12000)
         retrieved_at = monotonic()
         try:
             result = answer_exam_item(item, contexts, self.tokenizer, self.session, self.url, deadline=deadline,

@@ -108,6 +108,79 @@ def bm25_terms(text):
     return re.findall(r"\w+", text.lower())
 
 
+TECH_TOKEN_RE = re.compile(r"[0-9A-Za-zÀ-ỹ]+(?:[-./][0-9A-Za-zÀ-ỹ]+)*")
+TECH_STOPWORDS = {
+    "la", "cua", "va", "cac", "co", "trong", "duoc", "cho", "voi", "mot", "nhung",
+    "sau", "day", "nao", "nhu", "the", "ve", "tu", "den", "tai", "bang", "theo",
+    "hay", "hoac", "khi", "thi", "ma", "de", "nay", "do", "cau", "chon", "dap", "an",
+}
+
+
+def _fold_vi_lex(text):
+    import unicodedata
+
+    folded = "".join(ch for ch in unicodedata.normalize("NFD", text) if unicodedata.category(ch) != "Mn")
+    return folded.replace("đ", "d").replace("Đ", "D").lower()
+
+
+def tech_tokenize(text, *, fold=False):
+    source = _fold_vi_lex(text) if fold else text.lower()
+    out = []
+    for tok in TECH_TOKEN_RE.findall(source):
+        ftok = _fold_vi_lex(tok) if not fold else tok
+        if ftok in TECH_STOPWORDS:
+            continue
+        out.append(tok)
+        if any(sep in tok for sep in ("-", "/", ".")):
+            for sub in re.split(r"[-/.]", tok):
+                if len(sub) >= 2 and (_fold_vi_lex(sub) if not fold else sub) not in TECH_STOPWORDS:
+                    out.append(sub)
+    return out
+
+
+@dataclass
+class DualTechBM25:
+    acc_lengths: list
+    acc_postings: dict
+    fld_lengths: list
+    fld_postings: dict
+
+    @classmethod
+    def _build_view(cls, corpus, *, fold):
+        lengths, postings = [], {}
+        for idx, text in enumerate(corpus):
+            count = Counter(tech_tokenize(text, fold=fold))
+            lengths.append(sum(count.values()))
+            for term, freq in count.items():
+                postings.setdefault(term, []).append((idx, freq))
+        return lengths, postings
+
+    @classmethod
+    def build(cls, corpus):
+        acc_lengths, acc_postings = cls._build_view(corpus, fold=False)
+        fld_lengths, fld_postings = cls._build_view(corpus, fold=True)
+        return cls(acc_lengths, acc_postings, fld_lengths, fld_postings)
+
+    @staticmethod
+    def _score_view(query, lengths, postings, np, *, fold):
+        size = len(lengths)
+        average = sum(lengths) / max(1, size)
+        scores = np.zeros(size, dtype=np.float32)
+        for term in sorted(set(tech_tokenize(query, fold=fold))):
+            matches = postings.get(term, ())
+            if not matches:
+                continue
+            idf = math.log(1 + (size - len(matches) + 0.5) / (len(matches) + 0.5))
+            for idx, freq in matches:
+                scores[idx] += idf * freq * 2.2 / (freq + 1.2 * (0.25 + 0.75 * lengths[idx] / average))
+        return scores
+
+    def score(self, query, np):
+        s_acc = self._score_view(query, self.acc_lengths, self.acc_postings, np, fold=False)
+        s_fld = self._score_view(query, self.fld_lengths, self.fld_postings, np, fold=True)
+        return 0.65 * s_acc + 0.35 * s_fld
+
+
 @dataclass
 class BM25Index:
     lengths: list

@@ -55,10 +55,18 @@ def old_route(question):
     ))
 
 
+RATIO_CALC_RE = re.compile(
+    r"\b(?:giam|tang|gap)\s+(?:dung\s+)?(?:trong\s+khoang\s+)?\d+(?:[.,]\d+)?(?:\s*[-–]\s*\d+(?:[.,]\d+)?)?\s*lan\b",
+    re.I,
+)
+
+
 def extended_route(question, options):
     if old_route(question):
         return True
     text = strip_question_prefix(question)
+    if RATIO_CALC_RE.search(text):
+        return True
     numeric_answers = sum(
         bool(re.match(rf"^\s*(?:{NUMBER}(?:\s|$|%|[a-zμΩ]|[-x×])|[0-9a-f]{{2,4}}\s*hex\b)", fold_vi(s)))
         for s in options.values()
@@ -130,7 +138,7 @@ def bit_operation(text, options):
             return match_literal(options, "lrc8", f"{(-sum(values)) % 256:02X}", basis)
     mode = re.search(r"\bparity\s+(chẵn|lẻ)", text)
     if mode:
-        payload = re.search(r"\bdãy(?:\s+bit)?\s+([01]{3,256})\b", text)
+        payload = re.search(r"\bdãy(?:\s+bit)?(?:\s+(?:nguyên bản|nguồn|gốc|dữ liệu))?(?:\s+là)?\s+([01]{3,256})\b", text)
         if payload and re.search(r"gửi|truyền", text):
             bit = (payload[1].count("1") % 2) ^ (mode[1] == "lẻ")
             return match_literal(options, "append_parity", payload[1] + str(bit))

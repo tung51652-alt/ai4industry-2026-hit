@@ -1,10 +1,12 @@
 """Evidence-bound calculations for industrial bus questions."""
 
 from collections import defaultdict
+from decimal import Decimal, localcontext
 import re
 
 from calc_rag_rules import (
-    Answer, NUMBER, RATE_SCALE, RATE_UNIT, match_literal, mbp_cable_length, norm, number, stuff_bits, unique_option,
+    Answer, NUMBER, RATE_SCALE, RATE_UNIT, TIME_SCALE, TIME_UNIT,
+    fold_vi, match_literal, match_time, mbp_cable_length, norm, number, stuff_bits, unique_option,
 )
 
 PAYLOAD = re.compile(
@@ -385,6 +387,132 @@ def signal_propagation_ratio(stem, options, contexts):
     return None
 
 
+MBP_CARD_TABLE = {
+    ("i", Decimal("0.8")): [(110, 900)],
+    ("i", Decimal("1.5")): [(110, 1000)],
+    ("ii", Decimal("0.8")): [(110, 900)],
+    ("ii", Decimal("1.5")): [(110, 1500)],
+    ("iii", Decimal("0.8")): [(250, 400)],
+    ("iii", Decimal("1.5")): [(250, 500)],
+    ("iv", Decimal("0.8")): [(110, 1900), (250, 1300), (500, 650)],
+    ("iv", Decimal("1.5")): [(110, 1900), (250, 1900), (500, 1900)],
+}
+
+
+def mbp_card_fde(stem, options, contexts):
+    ftext = fold_vi(stem)
+    if not re.search(r"\bmbp\b|iec\s+1158-2", ftext) or "chieu dai" not in ftext:
+        return None
+    station = re.search(
+        rf"\b(\d+)\s+(?:tram|thiet bi truong)\b.{{0,45}}\bmoi (?:tram|thiet bi)"
+        rf"(?: tieu thu| tieu hao)?\s*({NUMBER})\s*ma\b",
+        ftext,
+    )
+    cable = re.search(rf"\b(?:cap|tiet dien)\s*(?:tiet dien\s*)?({NUMBER})\s*mm", ftext)
+    supply = re.search(r"\bkieu\s+(iv|iii|ii|i)\b", ftext)
+    if not (station and cable and supply):
+        return None
+    res_q = re.search(rf"({NUMBER})\s*ma\s*(?:cho|du tru cho)\s*(?:thiet bi ngat loi\s+)?fde\b", ftext)
+    has_card = any("bảng 2.7" in norm(c["text"]) or "card:mbp:cable-length" in c["key"] for c in contexts)
+    fde_ctx = any("9 ma" in fold_vi(c["text"]) and "fde" in fold_vi(c["text"]) for c in contexts)
+    if not (has_card and (res_q or ("fde" in ftext and fde_ctx))):
+        return None
+    fde = number(res_q[1]) if res_q else Decimal(9)
+    curr = int(station[1]) * number(station[2]) + fde
+    rows = MBP_CARD_TABLE.get((supply[1], number(cable[1])), [])
+    valid = [(lim, dist) for lim, dist in rows if lim >= curr]
+    if not valid:
+        return None
+    dist = min(valid, key=lambda x: x[0])[1]
+    choice = unique_option(
+        options,
+        lambda s: bool(m := re.fullmatch(rf"({NUMBER})\s*m", s)) and number(m[1]) == Decimal(dist),
+    )
+    return Answer("mbp_card_fde", choice, f"{curr} mA -> {dist} m", "card:mbp:cable-length") if choice else None
+
+
+def encoding_4b5b(stem, options, contexts):
+    ftext = fold_vi(stem)
+    if "4b5b" not in ftext or re.search(r"giai ma|nguoc", ftext):
+        return None
+    match = re.search(r"\b(\d+)\s*bit\b", ftext)
+    has_4b5b = any(
+        "4b5b" in fold_vi(c["text"]) and ("5 bit" in fold_vi(c["text"]) or "16 trong 32" in fold_vi(c["text"]))
+        for c in contexts
+    )
+    if not (match and has_4b5b):
+        return None
+    in_bits = int(match[1])
+    if in_bits <= 0 or in_bits % 4 != 0:
+        return None
+    out_bits = (in_bits // 4) * 5
+    choice = unique_option(options, lambda s: bool(mm := re.fullmatch(r"(\d+)\s*bit", s)) and int(mm[1]) == out_bits)
+    return Answer("encoding_4b5b", choice, f"{in_bits} -> {out_bits} bit", "4B5B") if choice else None
+
+
+def hdlc_frame_time(stem, options, contexts):
+    ftext = fold_vi(stem)
+    if "hdlc" not in ftext or not re.search(r"thoi gian|mat bao lau", ftext):
+        return None
+    if not re.search(r"bo qua nhoi bit|khong tinh.*nhoi bit", ftext):
+        return None
+    addr_m = re.search(r"dia chi\s*(\d+)\s*bit", ftext)
+    fcs_m = re.search(r"fcs\s*(\d+)\s*bit", ftext)
+    data_b = re.search(r"du lieu\s*(\d+)\s*byte", ftext)
+    data_bit = re.search(r"du lieu\s*(\d+)\s*bit", ftext)
+    ctrl_m = re.search(r"dieu khien\s*(\d+)\s*bit", ftext)
+    rate_m = re.search(rf"({NUMBER})\s*({RATE_UNIT})\b", stem)
+    hz_m = re.search(rf"({NUMBER})\s*([kmg]?)hz\b", ftext)
+    has_hdlc = any("hdlc" in fold_vi(c["text"]) and re.search(r"flag|co|fcs", fold_vi(c["text"])) for c in contexts)
+    if not (has_hdlc and addr_m and fcs_m and (data_b or data_bit)
+            and (rate_m or (hz_m and re.search(r"mot bit moi nhip|1 bit moi nhip", ftext)))):
+        return None
+    flags_bits = 16 if re.search(r"hai co|2 co|ca hai co", ftext) else (8 if re.search(r"mot co|1 co", ftext) else 16)
+    ctrl_bits = int(ctrl_m[1]) if ctrl_m else 8
+    payload_bits = int(data_b[1]) * 8 if data_b else int(data_bit[1])
+    total_bits = flags_bits + int(addr_m[1]) + ctrl_bits + payload_bits + int(fcs_m[1])
+    with localcontext() as lctx:
+        lctx.prec = 40
+        if rate_m:
+            prefix = re.sub(r"(?:bit/s|bps)$", "", rate_m[2])
+            bps = number(rate_m[1]) * RATE_SCALE[prefix]
+        else:
+            bps = number(hz_m[1]) * RATE_SCALE[hz_m[2]]
+        if bps <= 0:
+            return None
+        return match_time(options, "hdlc_frame_time", (Decimal(total_bits) / bps,), "HDLC")
+
+
+def modbus_rtu_silence(stem, options, contexts):
+    ftext = fold_vi(stem)
+    if "modbus" not in ftext or "rtu" not in ftext or not re.search(r"3[.,]5|1[.,]5", ftext):
+        return None
+    mult_m = re.search(r"\b(3[.,]5|1[.,]5)\s*(?:thoi gian ky tu|ky tu)", ftext)
+    rate_m = re.search(rf"({NUMBER})\s*({RATE_UNIT})\b", stem)
+    has_rtu = any("rtu" in fold_vi(c["text"]) and re.search(r"3[.,]5|1[.,]5", fold_vi(c["text"])) for c in contexts)
+    if not (mult_m and rate_m and has_rtu):
+        return None
+    bits_m = re.search(r"(\d+)\s*bit(?:\s*/\s*ky tu|\s+moi ky tu)?", ftext)
+    with localcontext() as lctx:
+        lctx.prec = 40
+        prefix = re.sub(r"(?:bit/s|bps)$", "", rate_m[2])
+        bps = number(rate_m[1]) * RATE_SCALE[prefix]
+        bpc = Decimal(bits_m[1]) if bits_m and 8 <= int(bits_m[1]) <= 12 else Decimal(11)
+        if bps <= 0 or bps > 19200:
+            return None
+        sec = number(mult_m[1]) * bpc / bps
+
+        def matches(text):
+            m = re.fullmatch(rf"({NUMBER})\s*({TIME_UNIT})", text)
+            if not m:
+                return False
+            val = number(m[1]) * TIME_SCALE[m[2]]
+            return abs(val - sec) <= max(Decimal("1e-5"), Decimal("0.015") * sec)
+
+        choice = unique_option(options, matches)
+        return Answer("modbus_rtu_silence", choice, f"{sec:.6f} s", "Modbus RTU") if choice else None
+
+
 FRAME_SOLVERS = {"modbus": modbus_frame_size, "profibus": profibus_sd2_uart_bits, "can": can_frame_bits}
 
 
@@ -407,4 +535,8 @@ def solve_exam_numeric(question, contexts):
         or profibus_speed(stem, options, pages)
         or interbus_wire_bits(stem, options, pages)
         or mbp_cable_length(stem, options, contexts)
+        or mbp_card_fde(stem, options, contexts)
+        or encoding_4b5b(stem, options, contexts)
+        or hdlc_frame_time(stem, options, contexts)
+        or modbus_rtu_silence(stem, options, contexts)
     )
