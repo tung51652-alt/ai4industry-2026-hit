@@ -1,0 +1,75 @@
+{"id": "CDX26R11-Q-000047", "model": "tessdata_fast", "valid": true, "ms": 319, "rag": 943, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000047", "model": "tessdata", "valid": true, "ms": 550, "rag": 1053, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000047", "model": "tessdata_best", "valid": true, "ms": 573, "rag": 1053, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000036", "model": "tessdata_fast", "valid": true, "ms": 347, "rag": 66, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000036", "model": "tessdata", "valid": true, "ms": 640, "rag": 66, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000036", "model": "tessdata_best", "valid": true, "ms": 738, "rag": 66, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000013", "model": "tessdata_fast", "valid": true, "ms": 425, "rag": 196, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000013", "model": "tessdata", "valid": true, "ms": 742, "rag": 196, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000013", "model": "tessdata_best", "valid": true, "ms": 914, "rag": 196, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000092", "model": "tessdata_fast", "valid": true, "ms": 411, "rag": 894, "correct": true, "answers": ["A", "D"], "gold": ["A", "D"]}
+{"id": "CDX26R11-Q-000092", "model": "tessdata", "valid": true, "ms": 739, "rag": 806, "correct": true, "answers": ["A", "D"], "gold": ["A", "D"]}
+{"id": "CDX26R11-Q-000092", "model": "tessdata_best", "valid": true, "ms": 961, "rag": 806, "correct": true, "answers": ["A", "D"], "gold": ["A", "D"]}
+{"id": "CDX26R11-Q-000090", "model": "tessdata_fast", "valid": true, "ms": 305, "rag": 857, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "CDX26R11-Q-000090", "model": "tessdata", "valid": true, "ms": 580, "rag": 857, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "CDX26R11-Q-000090", "model": "tessdata_best", "valid": true, "ms": 602, "rag": 857, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "CDX26R11-Q-000049", "model": "tessdata_fast", "valid": true, "ms": 354, "rag": 1016, "correct": true, "answers": ["C"], "gold": ["C"]}
+{"id": "CDX26R11-Q-000049", "model": "tessdata", "valid": true, "ms": 647, "rag": 935, "correct": true, "answers": ["C"], "gold": ["C"]}
+{"id": "CDX26R11-Q-000049", "model": "tessdata_best", "valid": true, "ms": 711, "rag": 1631, "correct": false, "answers": ["A"], "gold": ["C"]}
+{"id": "CDX26R11-Q-000068", "model": "tessdata_fast", "valid": true, "ms": 216, "rag": 344, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000068", "model": "tessdata", "valid": true, "ms": 469, "rag": 220, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000068", "model": "tessdata_best", "valid": true, "ms": 413, "rag": 173, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000025", "model": "tessdata_fast", "valid": true, "ms": 368, "rag": 869, "correct": true, "answers": ["B", "D"], "gold": ["B", "D"]}
+{"id": "CDX26R11-Q-000025", "model": "tessdata", "valid": true, "ms": 676, "rag": 869, "correct": true, "answers": ["B", "D"], "gold": ["B", "D"]}
+{"id": "CDX26R11-Q-000025", "model": "tessdata_best", "valid": true, "ms": 820, "rag": 869, "correct": true, "answers": ["B", "D"], "gold": ["B", "D"]}
+{"id": "CDX26R11-Q-000062", "model": "tessdata_fast", "valid": true, "ms": 415, "rag": 3562, "correct": false, "answers": ["A", "B", "C"], "gold": ["A", "C"]}
+{"id": "CDX26R11-Q-000062", "model": "tessdata", "valid": true, "ms": 726, "rag": 3544, "correct": false, "answers": ["A", "B", "C"], "gold": ["A", "C"]}
+{"id": "CDX26R11-Q-000062", "model": "tessdata_best", "valid": true, "ms": 897, "rag": 3544, "correct": false, "answers": ["A", "B", "C"], "gold": ["A", "C"]}
+{"id": "CDX26R11-Q-000043", "model": "tessdata_fast", "valid": true, "ms": 349, "rag": 425, "correct": true, "answers": ["C"], "gold": ["C"]}
+{"id": "CDX26R11-Q-000043", "model": "tessdata", "valid": true, "ms": 650, "rag": 361, "correct": true, "answers": ["C"], "gold": ["C"]}
+{"id": "CDX26R11-Q-000043", "model": "tessdata_best", "valid": true, "ms": 774, "rag": 361, "correct": true, "answers": ["C"], "gold": ["C"]}
+{"id": "CDX26R11-Q-000051", "model": "tessdata_fast", "valid": true, "ms": 259, "rag": 178, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000051", "model": "tessdata", "valid": true, "ms": 519, "rag": 113, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000051", "model": "tessdata_best", "valid": true, "ms": 496, "rag": 113, "correct": true, "answers": ["D"], "gold": ["D"]}
+{"id": "CDX26R11-Q-000046", "model": "tessdata_fast", "valid": true, "ms": 399, "rag": 301, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000046", "model": "tessdata", "valid": true, "ms": 716, "rag": 301, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000046", "model": "tessdata_best", "valid": true, "ms": 854, "rag": 301, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000070", "model": "tessdata_fast", "valid": true, "ms": 261, "rag": 775, "correct": true, "answers": ["A", "D"], "gold": ["A", "D"]}
+{"id": "CDX26R11-Q-000070", "model": "tessdata", "valid": true, "ms": 528, "rag": 679, "correct": true, "answers": ["A", "D"], "gold": ["A", "D"]}
+{"id": "CDX26R11-Q-000070", "model": "tessdata_best", "valid": true, "ms": 519, "rag": 679, "correct": true, "answers": ["A", "D"], "gold": ["A", "D"]}
+{"id": "CDX26R11-Q-000009", "model": "tessdata_fast", "valid": true, "ms": 502, "rag": 193, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000009", "model": "tessdata", "valid": true, "ms": 864, "rag": 193, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000009", "model": "tessdata_best", "valid": true, "ms": 1158, "rag": 193, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "CDX26R11-Q-000096", "model": "tessdata_fast", "valid": true, "ms": 376, "rag": 887, "correct": true, "answers": ["B", "C", "D"], "gold": ["B", "C", "D"]}
+{"id": "CDX26R11-Q-000096", "model": "tessdata", "valid": true, "ms": 673, "rag": 887, "correct": true, "answers": ["B", "C", "D"], "gold": ["B", "C", "D"]}
+{"id": "CDX26R11-Q-000096", "model": "tessdata_best", "valid": true, "ms": 786, "rag": 887, "correct": true, "answers": ["B", "C", "D"], "gold": ["B", "C", "D"]}
+{"id": "BTC-01", "model": "tessdata_fast", "valid": true, "ms": 417, "rag": 184, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-01", "model": "tessdata", "valid": false, "ms": 746, "rag": null, "correct": false, "answers": null, "gold": ["A"]}
+{"id": "BTC-01", "model": "tessdata_best", "valid": true, "ms": 957, "rag": 180, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-02", "model": "tessdata_fast", "valid": true, "ms": 344, "rag": 3521, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "BTC-02", "model": "tessdata", "valid": true, "ms": 637, "rag": 3459, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "BTC-02", "model": "tessdata_best", "valid": true, "ms": 729, "rag": 3459, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "BTC-03", "model": "tessdata_fast", "valid": true, "ms": 266, "rag": 174, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-03", "model": "tessdata", "valid": true, "ms": 525, "rag": 300, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-03", "model": "tessdata_best", "valid": true, "ms": 502, "rag": 232, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-04", "model": "tessdata_fast", "valid": true, "ms": 444, "rag": 1055, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-04", "model": "tessdata", "valid": true, "ms": 774, "rag": 1059, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-04", "model": "tessdata_best", "valid": true, "ms": 1027, "rag": 991, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-05", "model": "tessdata_fast", "valid": true, "ms": 274, "rag": 293, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-05", "model": "tessdata", "valid": true, "ms": 539, "rag": 222, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-05", "model": "tessdata_best", "valid": true, "ms": 529, "rag": 222, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-06", "model": "tessdata_fast", "valid": true, "ms": 392, "rag": 856, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "BTC-06", "model": "tessdata", "valid": true, "ms": 701, "rag": 856, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "BTC-06", "model": "tessdata_best", "valid": true, "ms": 828, "rag": 856, "correct": true, "answers": ["A", "B", "C"], "gold": ["A", "B", "C"]}
+{"id": "BTC-07", "model": "tessdata_fast", "valid": true, "ms": 239, "rag": 680, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-07", "model": "tessdata", "valid": true, "ms": 496, "rag": 800, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-07", "model": "tessdata_best", "valid": true, "ms": 454, "rag": 800, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-08", "model": "tessdata_fast", "valid": true, "ms": 362, "rag": 489, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-08", "model": "tessdata", "valid": true, "ms": 664, "rag": 418, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-08", "model": "tessdata_best", "valid": true, "ms": 778, "rag": 418, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-09", "model": "tessdata_fast", "valid": true, "ms": 259, "rag": 187, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-09", "model": "tessdata", "valid": true, "ms": 519, "rag": 187, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-09", "model": "tessdata_best", "valid": true, "ms": 507, "rag": 187, "correct": true, "answers": ["A"], "gold": ["A"]}
+{"id": "BTC-10", "model": "tessdata_fast", "valid": true, "ms": 251, "rag": 184, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "BTC-10", "model": "tessdata", "valid": true, "ms": 520, "rag": 184, "correct": true, "answers": ["B"], "gold": ["B"]}
+{"id": "BTC-10", "model": "tessdata_best", "valid": true, "ms": 522, "rag": 184, "correct": true, "answers": ["B"], "gold": ["B"]}

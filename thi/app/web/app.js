@@ -15,11 +15,13 @@ const sample = [
 ].join("\n");
 let ready = false;
 let preview = false;
+let vision = false;
 let busy = false;
 let composing = false;
 let typingStarted = null;
 let currentAnswer = "";
 let draftTimer;
+let pendingPaste = null;
 
 function seconds(ms) {
   return (ms / 1000).toLocaleString("vi-VN", {minimumFractionDigits: 2, maximumFractionDigits: 2}) + " s";
@@ -81,6 +83,7 @@ function clearError() {
 }
 
 function updateEditing() {
+  pendingPaste = null;
   if (typingStarted === null) typingStarted = performance.now();
   clearError();
   if (el("answer-display").dataset.state !== "empty") clearResult();
@@ -98,6 +101,7 @@ function setBusy(value) {
 
 function newQuestion() {
   if (busy) return;
+  pendingPaste = null;
   clearTimeout(draftTimer);
   question.value = "";
   typingStarted = null;
@@ -116,7 +120,9 @@ async function refreshStatus() {
   } catch {
     status = {state: "error", message: "Mất kết nối với backend."};
   }
+  if (busy) return;
   ready = status.state === "ready";
+  vision = Boolean(status.vision);
   const modeChanged = preview !== (status.mode === "preview");
   preview = status.mode === "preview";
   if (modeChanged && el("answer-display").dataset.state === "empty") clearResult();
@@ -124,8 +130,12 @@ async function refreshStatus() {
   connection.dataset.state = status.state;
   connection.title = status.message || "";
   el("connection-text").textContent = ready
-    ? ({preview: "Chưa nối GPU", kaggle: "GPU Kaggle", offline: "GPU sẵn sàng"}[status.mode] || "Sẵn sàng")
+    ? ({preview: "Chưa nối GPU", kaggle: "GPU Kaggle", colab: "GPU Colab", offline: "GPU sẵn sàng"}[status.mode] || "Sẵn sàng")
     : (status.state === "loading" ? "Đang làm nóng GPU" : "Backend chưa sẵn sàng");
+  if (ready && vision) el("connection-text").textContent += " · Qwen Vision";
+  el("input-help").textContent = (status.mode === "colab" || status.mode === "kaggle") && vision
+    ? "Dán ảnh hoặc văn bản để thay đề và tự gửi tới GPU " + (status.mode === "colab" ? "Colab" : "Kaggle") + ". Bỏ thông tin riêng tư trước khi dán."
+    : "Dán ảnh hoặc văn bản để thay đề và tự trả lời. Nhấn Ctrl + Enter nếu gõ hoặc sửa đề.";
   el("fill-example").hidden = !preview;
   const label = preview ? "Kiểm tra đề" : "Gửi đề";
   el("send-label").textContent = label;
@@ -136,6 +146,14 @@ async function refreshStatus() {
   note.hidden = !message;
   note.textContent = message || "";
   el("send-question").disabled = !ready || busy;
+  if (pendingPaste && !composing) {
+    if (ready) submitPaste();
+    else if (status.state !== "loading") {
+      pendingPaste = null;
+      clearResult();
+      inputError("Chưa kết nối được GPU. Hãy dán lại khi hệ thống sẵn sàng.");
+    }
+  }
 }
 
 function inputError(message) {
@@ -198,6 +216,67 @@ async function send() {
     setBusy(false);
   }
 }
+
+async function readImage(file) {
+  clearError();
+  clearResult();
+  if (file.size > 8 * 1024 * 1024) return inputError("Ảnh vượt quá 8 MiB.");
+  setBusy(true);
+  answerState("pending", "", vision ? "Qwen đang đọc câu hỏi và các phương án…" : "Đang đọc ảnh tiếng Việt…");
+  try {
+    const response = await fetch("/api/ocr", {
+      method: "POST", body: file, signal: AbortSignal.timeout(55000),
+    });
+    const result = await response.json();
+    if (!response.ok) throw new Error(result.error || "Không đọc được ảnh.");
+    replaceQuestion(result.text);
+  } catch (err) {
+    clearResult();
+    inputError(err.name === "TimeoutError" ? "Đọc ảnh quá lâu." : err.message);
+    return;
+  } finally {
+    setBusy(false);
+  }
+  if (!ready) return inputError("Đã đọc ảnh. Hãy gửi đề khi hệ thống sẵn sàng.");
+  await send();
+}
+
+function replaceQuestion(text) {
+  question.value = text;
+  question.scrollTop = 0;
+  typingStarted = null;
+  updateEditing();
+  saveDraft();
+}
+
+function submitPaste() {
+  const {image} = pendingPaste;
+  pendingPaste = null;
+  if (image) void readImage(image);
+  else void send();
+}
+
+document.addEventListener("paste", (event) => {
+  const clipboard = event.clipboardData;
+  if (!clipboard || composing) return;
+  // Some apps put both a screenshot and its caption on the clipboard.
+  const image = Array.from(clipboard.files).find(file => file.type.startsWith("image/"));
+  const text = image ? "" : clipboard.getData("text/plain").trim();
+  if (!image && !text) return;
+  event.preventDefault();
+  if (busy) return;
+  pendingPaste = null;
+  clearError();
+  clearResult();
+  if (text.length > question.maxLength) {
+    inputError("Đề vượt quá 17.000 ký tự. Hãy dán riêng một câu.");
+    return;
+  }
+  if (text) replaceQuestion(text);
+  pendingPaste = {image};
+  if (ready) submitPaste();
+  else answerState("pending", "", "Đang chờ kết nối để tự gửi đề…");
+});
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();

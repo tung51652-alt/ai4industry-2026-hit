@@ -1,0 +1,12 @@
+FROM trantung2006/ai4industry-rag:v2.0
+RUN apt-get update && apt-get install -y --no-install-recommends tesseract-ocr curl ca-certificates \
+ && rm -rf /var/lib/apt/lists/* && pip install --no-cache-dir 'Pillow>=11.3,<13'
+ENV TESSDATA_PREFIX=/opt/hit-ocr
+RUN mkdir -p "$TESSDATA_PREFIX" \
+ && curl -fsSL --retry 3 https://raw.githubusercontent.com/tesseract-ocr/tessdata_fast/main/vie.traineddata -o "$TESSDATA_PREFIX/vie.traineddata" \
+ && echo "79df64caf7bcfb2a27df5042ecb6121e196eada34da774956995747636d5bfa1  $TESSDATA_PREFIX/vie.traineddata" | sha256sum -c -
+RUN curl -fsSL --retry 3 https://huggingface.co/ggml-org/Qwen3.5-4B-GGUF/resolve/8d43d974efc48399cb58957ad49c8b26bf5a109c/mmproj-Qwen3.5-4B-BF16.gguf -o /assets/mmproj-Qwen3.5-4B-BF16.gguf \
+ && echo "aebc8a348f0be53d0eb7efc28fd2a42aa224c800a6c83fc9d42d5b96c7fa47c0  /assets/mmproj-Qwen3.5-4B-BF16.gguf" | sha256sum -c -
+COPY tools/rag_cache_eval.py /app/tools/
+COPY thi/app/server.py thi/app/live_rag.py thi/app/image_ocr.py thi/app/vision_ocr.py thi/app/bridge.py /app/
+COPY thi/app/web/ /app/web/

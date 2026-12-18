@@ -123,6 +123,8 @@ class LiveRag:
             plans = llama_plans(gpus)
             ctx_size = int(os.getenv("AI4I_CTX_SIZE", "6144"))
             n_parallel = int(os.getenv("AI4I_N_PARALLEL", "1"))
+            projector = self.args.assets / "mmproj-Qwen3.5-4B-BF16.gguf"
+            self.projector = projector if projector.is_file() else None
             last_error = None
 
             for attempt, (device, ngl, gpu_label) in enumerate(plans, start=1):
@@ -137,6 +139,7 @@ class LiveRag:
                         n_gpu_layers=ngl,
                         ctx_size=ctx_size,
                         n_parallel=n_parallel,
+                        projector=self.projector,
                     )
                     logging.info("Starting llama-server attempt %d/%d: %s (c=%d, np=%d)",
                                  attempt, len(plans), gpu_label, ctx_size, n_parallel)
@@ -147,7 +150,7 @@ class LiveRag:
                             self._answer({"id": "warmup", "question": "Địa chỉ gửi đồng loạt trong Modbus RTU là gì?",
                                           "question_type": "single_choice",
                                           "options": {"A": "0", "B": "15", "C": "127", "D": "247"}})
-                            self.state = {"state": "ready", "mode": self.args.mode, "gpu": gpu_label, "index": status,
+                            self.state = {"state": "ready", "mode": self.args.mode, "gpu": gpu_label, "index": status, "vision": self.projector is not None,
                                           "message": "Sẵn sàng nhận đề."}
                             self.stop.wait()
                             return
@@ -167,6 +170,17 @@ class LiveRag:
 
     def status(self):
         return self.state
+
+    def read_image(self, data):
+        from vision_ocr import read_slide
+        if self.state["state"] != "ready" or self.projector is None:
+            raise RuntimeError("Qwen Vision chưa sẵn sàng.")
+        if not self.query_lock.acquire(blocking=False):
+            raise BlockingIOError
+        try:
+            return read_slide(self.url, data, "image/png")
+        finally:
+            self.query_lock.release()
 
     def answer(self, item):
         if self.state["state"] != "ready":

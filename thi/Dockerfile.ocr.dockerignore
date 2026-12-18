@@ -1,0 +1,12 @@
+**
+!thi/
+!thi/app/
+!thi/app/server.py
+!thi/app/image_ocr.py
+!thi/app/web/
+!thi/app/web/**
+!thi/app/vision_ocr.py
+!thi/app/bridge.py
+!thi/app/live_rag.py
+!tools/
+!tools/rag_cache_eval.py

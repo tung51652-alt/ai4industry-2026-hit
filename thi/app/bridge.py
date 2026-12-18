@@ -1,4 +1,5 @@
 """Keep the UI on loopback and forward its requests to the Kaggle worker."""
+import base64
 import getpass
 import json
 import os
@@ -49,12 +50,19 @@ class KaggleBridge:
                 self._open()
             msg = uuid4().hex
             target = f"http://127.0.0.1:{self.port}{path}"
-            data = json.dumps(payload, ensure_ascii=False).encode() if payload is not None else None
+            is_image = isinstance(payload, bytes)
+            mime = "image/png" if is_image else "application/json"
+            data = payload
+            if not is_image and payload is not None:
+                data = json.dumps(payload, ensure_ascii=False).encode()
+            encoded = base64.b64encode(data).decode("ascii") if data is not None else None
             code = (
                 "def _ai4i_proxy():\n"
                 "    from urllib.request import Request, urlopen\n"
                 "    from urllib.error import HTTPError\n"
-                f"    req = Request({target!r}, data={data!r}, headers={{'Content-Type':'application/json'}})\n"
+                "    import base64\n"
+                f"    payload = {encoded!r}\n"
+                f"    req = Request({target!r}, data=base64.b64decode(payload) if payload else None, headers={{'Content-Type':{mime!r}}})\n"
                 "    try:\n"
                 "        with urlopen(req, timeout=85) as reply:\n"
                 "            print('AI4I_REPLY ' + reply.read().decode('utf-8'))\n"
@@ -103,6 +111,17 @@ class KaggleBridge:
             self.last_status = {"state": "error", "mode": "kaggle",
                                 "message": "Chưa kết nối được worker Kaggle. Kiểm tra phiên, URL và cổng."}
         return self.last_status
+
+    def read_image(self, data):
+        try:
+            result = self._request("/api/ocr", data)
+        except (BlockingIOError, TimeoutError):
+            raise
+        except Exception as exc:
+            raise RuntimeError("Mất kết nối với GPU khi đọc ảnh.") from exc
+        if "error" in result:
+            raise ValueError(result["error"])
+        return result["text"]
 
     def answer(self, item):
         try:
