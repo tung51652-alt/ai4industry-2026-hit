@@ -1,0 +1,75 @@
+﻿Ảnh,Nhóm,Đáp án gốc,Tesseract + RAG,Qwen Vision + RAG,Tổng giây (Chrome),Trạng thái,Văn bản Qwen
+01-arena.png,Lý thuyết,C,Không tách được đề,C,4.49,Đúng,"CHỌN MỘT ĐÁP ÁN. Điều kiện nào xác định mô hình truy nhập TDMA trong sách dù không triển khai trạm chủ riêng?
+A. Chỉ phát sau khi một trạm chủ hỏi tuần tự
+B. Mỗi trạm đợi thẻ được chuyển từ trạm trước
+C. Quyền truy nhập theo các lát thời gian đã phân trước
+D. Tranh chấp và phát lại sau va chạm"
+02-column.png,Tính toán,A,Không tách được đề,A,2.8,Đúng,"CHỌN MỘT ĐÁP ÁN. Một đoạn dữ liệu 36 bit được đưa vào bộ mã 4B5B, không chèn ký hiệu điều khiển. Sau khi đổi mã, đoạn có bao nhiêu bit mã hóa?
+A. 45 bit
+B. 36 bit
+C. 48 bit
+D. 40 bit"
+03-poll.png,Nhiều đáp án,"B, C",Không tách được đề,"B, C",4.42,Đúng,"CHỌN NHIỀU ĐÁP ÁN. Chọn tất cả phương án đúng về giải pháp điều khiển dựa trên PC được sách nêu.
+A. PC chỉ được giám sát và phải đặt ngoài mạng bus trường
+B. PC trung tâm có thể làm điều khiển cơ sở và hiển thị quá trình
+C. Có thể dùng dự phòng nóng để tăng độ tin cậy
+D. Giải pháp được đánh giá mạnh vì buộc dùng hệ thống đóng"
+04-binary.png,Đúng / sai,B,B,B,5.02,Đúng,"Đúng hay sai? Theo sách, một thiết bị Foundation Fieldbus thuộc loại Basic Device có khả năng trở thành LAS giống một Link Master.
+A. Đúng
+B. Sai"
+05-meet.png,Lý thuyết,D,D,D,3.47,Đúng,"CHỌN MỘT ĐÁP ÁN. Master gửi mã hàm 06 hex. Xét hai lần: lần 1 gửi riêng, slave trả đáp ứng ngoại lệ do lỗi thực hiện lệnh. Lần 2 gửi đồng loạt. Chọn cặp kết quả về mã hàm đáp ứng ở lần 1 và việc có đáp ứng ở lần 2.
+A. 86 hex ở lần 1 và có đáp ứng ở lần 2
+B. 06 hex ở lần 1 và không có đáp ứng ở lần 2
+C. 06 hex ở lần 1 và có đáp ứng ở lần 2
+D. 86 hex ở lần 1 và không có đáp ứng ở lần 2"
+06-math.png,Lý thuyết,A,A,A,3.13,Đúng,"CHỌN MỘT ĐÁP ÁN. Thời gian bit (hay chu kỳ bit T<sub>B</sub>) được xác định như thế nào theo tốc độ bit v?
+A. T<sub>B</sub> = 1 / v
+B. T<sub>B</sub> = v<sup>2</sup>
+C. T<sub>B</sub> = 2 · v
+D. T<sub>B</sub> = √v"
+07-skew.png,Tính toán,A,B,A,5.39,Đúng,"CHỌN MỘT ĐÁP ÁN. Một tuyến cáp truyền thông công nghiệp dùng cáp cách điện Polyethylen (ε = 2,3) có chiều dài l = 600 m, tốc độ truyền bit v = 500 kbit/s (mỗi nhịp truyền 1 bit). Tỷ số giữa thời gian lan truyền tín hiệu trên toàn tuyến (TS) và chu kỳ của một bit (TB) bằng bao nhiêu?
+A. 1,5 (nghĩa là TS = 3 μs và TB = 2 μs)
+B. 0,5 (nghĩa là TS = 1 μs và TB = 2 μs)
+C. 3,0 (nghĩa là TS = 6 μs và TB = 2 μs)
+D. 0,15 (nghĩa là TS = 0,3 μs và TB = 2 μs)"
+08-code.png,Tính toán,C,Không tách được đề,C,6.78,Đúng,"CHỌN MỘT ĐÁP ÁN. Trong chế độ Modbus ASCII, phần địa chỉ, mã hàm và dữ liệu gồm các byte hex lần lượt là 02, 04, 00, 01, 00, 02. Giá trị mã LRC 8 bit (biểu diễn dạng hex) theo quy tắc trong giáo trình là bao nhiêu?
+A. 09 hex
+B. F6 hex
+C. F7 hex
+D. BD hex"
+09-fade.png,Tính toán,C,C,C,3.21,Đúng,"CHỌN MỘT ĐÁP ÁN. Một đoạn mạng MBP (IEC 1158-2) dùng bộ nguồn kiểu II, có 10 trạm, mỗi trạm tiêu thụ 10 mA. Tính thêm dòng dự trữ 9 mA cho FDE. Với cáp tiết diện 1,5 mm², chiều dài tối đa của đoạn mạng là bao nhiêu?
+A. 900 m
+B. 1000 m
+C. 1500 m
+D. 1900 m"
+10-paper.png,Lý thuyết,A,A,A,2.94,Đúng,"CHỌN MỘT ĐÁP ÁN. Trong mô hình phân cấp chức năng của một công ty sản xuất công nghiệp, thứ tự các cấp mạng đi từ dưới lên trên là gì?
+A. Bus trường → Bus hệ thống → Mạng xí nghiệp → Mạng công ty
+B. Mạng công ty → Mạng xí nghiệp → Bus hệ thống → Bus trường
+C. Bus hệ thống → Bus trường → Mạng công ty → Mạng xí nghiệp
+D. Mạng xí nghiệp → Bus trường → Mạng công ty → Bus hệ thống"
+11-check.png,Đúng / sai,B,B,B,3.17,Đúng,"Đúng hay sai? Dây nhận chia hết cho đa thức sinh CRC đảm bảo tuyệt đối rằng dây truyền đã không bị lỗi.
+A. Đúng
+B. Sai"
+12-list.png,Nhiều đáp án,"A, B, C","A, B","A, B",3.33,Sai,"CHỌN NHIỀU ĐÁP ÁN. Những hệ thống nào sau đây thuộc nhóm bus trường hoặc bus cảm biến/chấp hành được sử dụng rộng rãi?
+A. PROFIBUS, INTERBUS, CAN
+B. Foundation Fieldbus, DeviceNet, AS-i
+C. Modbus, ControlNet, WorldFIP
+D. ATM, FDDI, IPX/SPX"
+13-stamp.png,Đúng / sai,A,A,A,2.49,Đúng,"Đúng hay sai? Mạng công ty và mạng xí nghiệp có thể dùng chung hạ tầng vật lý, trong khi phạm vi làm việc vẫn được chia riêng.
+A. Đúng
+B. Sai"
+14-boxes.png,Nhiều đáp án,"A, B, D",Không tách được đề,"A, B, D",6.18,Đúng,"CHỌN NHIỀU ĐÁP ÁN. Khi dùng parity một chiều, những số lượng bit bị đảo nào sau đây chắc chắn làm phép kiểm chẵn lẻ báo lỗi?
+A. 3 bit
+B. 5 bit
+C. 4 bit
+D. 1 bit"
+15-night.png,Đúng / sai,B,Không tách được đề,B,3.28,Đúng,"Đúng hay sai? Đối tượng giao tiếp của mạng truyền thông công nghiệp bao gồm cả con người và các thiết bị kỹ thuật, trong đó tiếng nói và hình ảnh là dạng thông tin chủ yếu.
+A. Đúng
+B. Sai"
+16-matrix.png,Nhiều đáp án,"B, C",Không tách được đề,"B, C",6.75,Đúng,"CHỌN NHIỀU ĐÁP ÁN. Chọn tất cả phương án đúng về cấp lệnh điều khiển đồng bộ DP theo mô tả của sách.
+A. UNSYNC kết thúc chế độ giữ ảnh đầu vào
+B. UNFREEZE kết thúc chế độ giữ ảnh đầu vào
+C. SYNC tác động đến chế độ cập nhật đầu ra
+D. FREEZE giữ trạng thái đầu ra tới khi gặp UNSYNC"
+17-cut.png,Ảnh lỗi,,Không tách được đề,"Ảnh thiếu hoặc mờ phương án. Hãy dán lại trọn một câu, gồm tất cả lựa chọn.",1.99,Đúng,
+18-double.png,Ảnh lỗi,,Không tách được đề,Ảnh có nhiều câu. Hãy cắt riêng một câu và dán lại.,3.78,Đúng,

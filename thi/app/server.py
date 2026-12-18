@@ -140,15 +140,19 @@ class Preview:
 
 class InternalRelay:
     def _request(self, path, item=None):
-        body = json.dumps(item, ensure_ascii=False).encode() if item is not None else None
-        request = Request("http://rag:8765" + path, data=body, headers={"Content-Type": "application/json"})
+        if isinstance(item, bytes):
+            body, mime = item, "image/png"
+        else:
+            body = json.dumps(item, ensure_ascii=False).encode() if item is not None else None
+            mime = "application/json"
+        request = Request("http://rag:8765" + path, data=body, headers={"Content-Type": mime})
         try:
             with urlopen(request, timeout=88 if item else 4) as response:
                 return json.load(response)
         except HTTPError as response:
             with response:
                 message = json.load(response)["error"]
-            error = {409: BlockingIOError, 504: TimeoutError}.get(response.code, RuntimeError)
+            error = {400: ValueError, 409: BlockingIOError, 504: TimeoutError}.get(response.code, RuntimeError)
             raise error(message) from response
         except URLError as exc:
             raise RuntimeError("Dịch vụ RAG chưa kết nối được. Kiểm tra trạng thái Docker.") from exc
@@ -158,6 +162,9 @@ class InternalRelay:
             return self._request("/api/status")
         except (RuntimeError, TimeoutError):
             return {"state": "error", "mode": "offline", "message": "Chưa kết nối được dịch vụ RAG."}
+
+    def read_image(self, data):
+        return self._request("/api/ocr", data)["text"]
 
     def answer(self, item):
         return self._request("/api/answer", item)
@@ -194,10 +201,10 @@ class Handler(BaseHTTPRequestHandler):
             self.json_reply(404, {"error": "Không tìm thấy."})
 
     def do_POST(self):
-        if self.path != "/api/answer":
+        if self.path not in ("/api/answer", "/api/ocr"):
             self.json_reply(404, {"error": "Không tìm thấy."})
             return
-        if self.headers.get_content_type() != "application/json":
+        if self.path == "/api/answer" and self.headers.get_content_type() != "application/json":
             self.json_reply(415, {"error": "Dữ liệu phải ở định dạng JSON."})
             return
         origin = self.headers.get("Origin")
@@ -205,6 +212,9 @@ class Handler(BaseHTTPRequestHandler):
         if origin and origin not in (f"http://{host}", f"https://{host}"):
             self.json_reply(403, {"error": "Yêu cầu phải gửi từ giao diện hiện tại."})
             return
+        if self.path == "/api/ocr":
+            from image_ocr import handle_image
+            return handle_image(self)
         try:
             length = int(self.headers.get("Content-Length", "0"))
             if not 0 < length <= 100_000:

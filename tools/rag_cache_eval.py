@@ -125,6 +125,9 @@ def llama_server(args, mode):
         "-c", ctx_size, "-np", n_parallel,
         "--host", "127.0.0.1", "--port", str(args.port),
     ]
+    projector = getattr(args, "projector", None)
+    if projector is not None:
+        cmd.extend(["--mmproj", str(projector)])
     with (args.output / f"server_{mode}.log").open("w", encoding="utf-8") as log, requests.Session() as session:
         started = monotonic()
         server = subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT, env=getattr(args, "llama_env", None))

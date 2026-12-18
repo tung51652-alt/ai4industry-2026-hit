@@ -18,7 +18,9 @@ GENERATOR = ("ggml-org/Qwen3.5-4B-GGUF", "8d43d974efc48399cb58957ad49c8b26bf5a10
 MODEL_NAME = "Qwen3.5-4B-Q8_0.gguf"
 EMBEDDING_SHA = "1f2debafdf03659e8273022a3e902b94deec73cd20c2b7262ab7e21630163f6d"
 GENERATOR_SHA = "1b19cef95f45262988c3a82319cc0018022ef4a930ee11182425023587cd2ca5"
-WEIGHT_SIZES = {MODEL_NAME: 4_482_403_264, "model.safetensors": 2_271_064_456}
+VISION_NAME = "mmproj-Qwen3.5-4B-BF16.gguf"
+VISION_SHA = "aebc8a348f0be53d0eb7efc28fd2a42aa224c800a6c83fc9d42d5b96c7fa47c0"
+WEIGHT_SIZES = {VISION_NAME: 675_569_120, MODEL_NAME: 4_482_403_264, "model.safetensors": 2_271_064_456}
 
 
 def sha(path):
@@ -112,6 +114,7 @@ def main():
     args = parser.parse_args()
     jobs = [
         (GENERATOR, MODEL_NAME, Path(), GENERATOR_SHA),
+        (GENERATOR, VISION_NAME, Path(), VISION_SHA),
         (EMBEDDING, "model.safetensors", Path("models/Vietnamese_Embedding"), EMBEDDING_SHA),
     ]
     for name in ("1_Pooling/config.json", "config.json", "config_sentence_transformers.json", "modules.json",

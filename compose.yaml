@@ -1,8 +1,11 @@
 name: ai4i-hit-9002
 services:
   rag:
-    image: trantung2006/ai4industry-rag:v2.0
-    pull_policy: missing
+    image: ai4industry-rag:local-ocr
+    pull_policy: never
+    build:
+      context: .
+      dockerfile: thi/Dockerfile.ocr
     init: true
     restart: unless-stopped
     ports:

@@ -23,3 +23,6 @@ thi/assets/**/corpus_index*.zip
 !ocr/
 !ocr/book_ghep.jsonl
 !ocr/structured_cards.jsonl
+
+!thi/app/image_ocr.py
+!thi/app/vision_ocr.py
