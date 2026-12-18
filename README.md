@@ -1,6 +1,6 @@
 # Hệ thống Trợ lý Tra cứu Tài liệu Kỹ thuật Cục bộ
 
-**Qwen Vision · 5,107 tỷ tham số** — [Cách đóng gói và dùng Ctrl+V để tự trả lời](thi/docs/OCR_VI.md). Cần build image OCR trước khi chạy offline. Các số liệu 4,77B bên dưới mô tả bản gốc.
+**Qwen Vision · 5,107 tỷ tham số (`v3.0`)** — [Cách đóng gói và dùng Ctrl+V để tự trả lời](thi/docs/OCR_VI.md). Image Docker Hub: `trantung2006/ai4industry-rag:v3.0`. Các số liệu 4,77B bên dưới mô tả bản text-only (`v2.0`).
 
 **Nhóm thực hiện:** `HIT - 3 Claude - 2 Codex`  
 **Mô tả ngắn:** Nền tảng hỗ trợ tra cứu và giải đáp câu hỏi trắc nghiệm từ tập tài liệu chuyên ngành chuẩn hóa, vận hành **100% cục bộ không cần mạng**, giữ tổng quy mô mô hình suy luận dưới ngưỡng **7 tỷ tham số** và phản hồi nhanh trong vài giây.

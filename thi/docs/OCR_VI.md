@@ -21,14 +21,20 @@ Trong Docker offline, toàn bộ suy luận diễn ra tại máy chủ cục b�
 
 ## Đóng gói
 
-Từ thư mục gốc, trên máy chuẩn bị có mạng và Docker Compose, chạy:
+Image phát hành trên Docker Hub là `trantung2006/ai4industry-rag:v3.0` (đã đóng gói sẵn `mmproj-Qwen3.5-4B-BF16.gguf`, `Pillow`, `tesseract-ocr` và `vie.traineddata` kế thừa trực tiếp từ `v2.0`). Trên máy chủ thi đấu, chỉ cần:
 
 ```sh
-docker compose build rag
-docker compose up -d --no-build
+docker compose pull
+docker compose up -d
 ```
 
-Truy cập http://localhost:9002. Dockerfile.ocr kế thừa image v2.0 đã đóng gói trọng số. Khi tự build từ mã nguồn và thi/assets, dùng thi/Dockerfile với tag ai4industry-rag:local-ocr. Để chuyển sang máy thi, dùng docker save và docker load cho image mới. Khi chạy offline dùng docker compose up -d --no-build. Các lệnh chỉ tải image gốc ở hướng dẫn cũ không bao gồm tính năng dán ảnh.
+Truy cập http://localhost:9002. Nếu cần tự build lại từ mã nguồn trên máy có mạng:
+
+```sh
+docker build -f thi/Dockerfile.ocr -t trantung2006/ai4industry-rag:v3.0 .
+```
+
+Khi chạy hoàn toàn offline sau khi đã pull/load image, dùng `docker compose up -d` (`pull_policy: missing` không yêu cầu kết nối mạng).
 
 ## Chế độ dự phòng
 

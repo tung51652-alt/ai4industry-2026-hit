@@ -44,25 +44,37 @@ def probe_gpus():
     return gpus
 
 
-def llama_plans(gpus):
-    """Build ordered (device, ngl, label) launch plans that adapt to shared-GPU VRAM."""
+def llama_plans(gpus, *, has_projector=False):
+    """Build ordered (device, ngl, use_projector, label) launch plans that adapt to shared-GPU VRAM."""
     if not gpus:
-        return [("none", 0, "CPU (no GPU detected)")]
+        plans = []
+        if has_projector:
+            plans.append(("none", 0, True, "CPU (no GPU detected, Qwen Vision CPU)"))
+        plans.append(("none", 0, False, "CPU (no GPU detected)"))
+        return plans
     # Use visible order index (0..N-1) for llama.cpp CUDA<pos>, sorted by most free VRAM.
     ranked = sorted(enumerate(gpus), key=lambda item: item[1][2], reverse=True)
     cuda_pos, (_, name, free_mb, total_mb) = ranked[0]
     dev = f"CUDA{cuda_pos}"
     plans = []
+    if has_projector:
+        if free_mb >= 6600:
+            plans.append((dev, 99, True, f"{name} ({dev}, ngl=99, free={free_mb}/{total_mb}MB)"))
+            plans.append((dev, 20, True, f"{name} ({dev}, ngl=20, free={free_mb}/{total_mb}MB)"))
+        elif free_mb >= 2600:
+            ngl = max(6, min(32, int((free_mb - 1700) / 145)))
+            plans.append((dev, ngl, True, f"{name} ({dev}, ngl={ngl}, free={free_mb}/{total_mb}MB)"))
+    # Safety fallback without mmproj so text RAG + Tesseract CPU OCR always survive tight shared VRAM.
     if free_mb >= 5600:
-        plans.append((dev, 99, f"{name} ({dev}, ngl=99, free={free_mb}/{total_mb}MB)"))
-        plans.append((dev, 20, f"{name} ({dev}, ngl=20, free={free_mb}/{total_mb}MB)"))
+        plans.append((dev, 99, False, f"{name} ({dev}, ngl=99, text-only, free={free_mb}/{total_mb}MB)"))
+        plans.append((dev, 20, False, f"{name} ({dev}, ngl=20, text-only, free={free_mb}/{total_mb}MB)"))
     elif free_mb >= 1800:
         ngl = max(6, min(32, int((free_mb - 900) / 145)))
-        plans.append((dev, ngl, f"{name} ({dev}, ngl={ngl}, free={free_mb}/{total_mb}MB)"))
+        plans.append((dev, ngl, False, f"{name} ({dev}, ngl={ngl}, text-only, free={free_mb}/{total_mb}MB)"))
         if ngl > 8:
             half = max(4, ngl // 2)
-            plans.append((dev, half, f"{name} ({dev}, ngl={half}, free={free_mb}/{total_mb}MB)"))
-    plans.append(("none", 0, f"CPU fallback ({name} free={free_mb}/{total_mb}MB)"))
+            plans.append((dev, half, False, f"{name} ({dev}, ngl={half}, text-only, free={free_mb}/{total_mb}MB)"))
+    plans.append(("none", 0, False, f"CPU fallback ({name} free={free_mb}/{total_mb}MB)"))
     return plans
 
 
@@ -120,14 +132,16 @@ class LiveRag:
 
             # Re-probe free VRAM AFTER embedding is loaded so llama-server picks an exact safe ngl.
             gpus = probe_gpus()
-            plans = llama_plans(gpus)
             ctx_size = int(os.getenv("AI4I_CTX_SIZE", "6144"))
             n_parallel = int(os.getenv("AI4I_N_PARALLEL", "1"))
-            projector = self.args.assets / "mmproj-Qwen3.5-4B-BF16.gguf"
-            self.projector = projector if projector.is_file() else None
+            projector_file = self.args.assets / "mmproj-Qwen3.5-4B-BF16.gguf"
+            has_projector = projector_file.is_file()
+            plans = llama_plans(gpus, has_projector=has_projector)
+            self.projector = None
             last_error = None
 
-            for attempt, (device, ngl, gpu_label) in enumerate(plans, start=1):
+            for attempt, (device, ngl, use_projector, gpu_label) in enumerate(plans, start=1):
+                active_projector = projector_file if use_projector else None
                 with TemporaryDirectory(prefix="ai4i-llama-") as directory:
                     runtime = Namespace(
                         output=Path(directory),
@@ -139,12 +153,13 @@ class LiveRag:
                         n_gpu_layers=ngl,
                         ctx_size=ctx_size,
                         n_parallel=n_parallel,
-                        projector=self.projector,
+                        projector=active_projector,
                     )
-                    logging.info("Starting llama-server attempt %d/%d: %s (c=%d, np=%d)",
-                                 attempt, len(plans), gpu_label, ctx_size, n_parallel)
+                    logging.info("Starting llama-server attempt %d/%d: %s (c=%d, np=%d, vision=%s)",
+                                 attempt, len(plans), gpu_label, ctx_size, n_parallel, use_projector)
                     try:
                         with llama_server(runtime, "live") as (self.session, self.url, _):
+                            self.projector = active_projector
                             self.state = {"state": "loading", "mode": self.args.mode, "gpu": gpu_label,
                                           "message": "Đang làm nóng mô hình."}
                             self._answer({"id": "warmup", "question": "Địa chỉ gửi đồng loạt trong Modbus RTU là gì?",

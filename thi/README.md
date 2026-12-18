@@ -1,6 +1,6 @@
 # Gói triển khai thi đấu Offline — AI4Industry Challenge 2026 (Đội HIT - 3 Claude - 2 Codex)
 
-**Qwen Vision · 5,107 tỷ tham số** — [Cách đóng gói và dùng Ctrl+V để tự trả lời](docs/OCR_VI.md). Cần build image OCR trước khi chạy offline. Các số liệu 4,77B bên dưới mô tả bản gốc.
+**Qwen Vision · 5,107 tỷ tham số (`v3.0`)** — [Cách đóng gói và dùng Ctrl+V để tự trả lời](docs/OCR_VI.md). Image Docker Hub: `trantung2006/ai4industry-rag:v3.0`. Các số liệu 4,77B bên dưới mô tả bản text-only (`v2.0`).
 
 Hệ thống RAG trả lời trắc nghiệm **Mạng truyền thông công nghiệp** vận hành **100% offline** bằng Docker Compose, sử dụng kiến trúc **JEV-Hybrid + 33 Structured Cards + Bộ tính xác định Python**, với tổng tham số suy luận **4,77B ≤ 7,00B** (`Qwen3.5-4B` `Q8_0` 4,21B + `Vietnamese_Embedding` 0,57B).
 

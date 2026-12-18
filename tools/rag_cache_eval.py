@@ -128,6 +128,8 @@ def llama_server(args, mode):
     projector = getattr(args, "projector", None)
     if projector is not None:
         cmd.extend(["--mmproj", str(projector)])
+        if n_gpu_layers <= 0:
+            cmd.append("--no-mmproj-offload")
     with (args.output / f"server_{mode}.log").open("w", encoding="utf-8") as log, requests.Session() as session:
         started = monotonic()
         server = subprocess.Popen(cmd, stdout=log, stderr=subprocess.STDOUT, env=getattr(args, "llama_env", None))
